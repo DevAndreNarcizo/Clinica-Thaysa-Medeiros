@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://clinicathaysamedeiros.com.br/sitemap.xml
+Sitemap: https://clinica-thaysamedeiros.vercel.app/sitemap.xml

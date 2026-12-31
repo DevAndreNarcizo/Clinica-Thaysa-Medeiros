@@ -1,75 +1,692 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/images/logo-round.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#FFF9F4" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Thaysa Medeiros | Estética avançada em Goiânia</title>
+<meta name="description" content="Clínica Thaysa Medeiros: estética facial, corporal e terapia capilar no Parque Atheneu, Goiânia. Agende sua avaliação pelo WhatsApp.">
+<link rel="icon" type="image/png" href="/assets/icone.png">
+<link rel="apple-touch-icon" href="/assets/icone.png">
+<link rel="canonical" href="https://clinica-thaysamedeiros.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Thaysa Medeiros">
+<meta property="og:url" content="https://clinica-thaysamedeiros.vercel.app/">
+<meta property="og:title" content="Thaysa Medeiros | Estética avançada em Goiânia">
+<meta property="og:description" content="Clínica Thaysa Medeiros: estética facial, corporal e terapia capilar no Parque Atheneu, Goiânia. Agende sua avaliação pelo WhatsApp.">
+<meta property="og:image" content="https://clinica-thaysamedeiros.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dra. Thaysa Medeiros, Farmacêutica Esteta, em Goiânia">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thaysa Medeiros | Estética avançada em Goiânia">
+<meta name="twitter:description" content="Clínica Thaysa Medeiros: estética facial, corporal e terapia capilar no Parque Atheneu, Goiânia. Agende sua avaliação pelo WhatsApp.">
+<meta name="twitter:image" content="https://clinica-thaysamedeiros.vercel.app/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HealthAndBeautyBusiness", "name": "Thaysa Medeiros - Estética, Beleza e Bem-estar", "url": "https://clinica-thaysamedeiros.vercel.app/", "image": "https://clinica-thaysamedeiros.vercel.app/og-image.jpg", "telephone": "+5562985394226", "address": {"@type": "PostalAddress", "streetAddress": "Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3", "addressLocality": "Goiânia", "addressRegion": "GO", "postalCode": "74893-020", "addressCountry": "BR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00"}], "sameAs": ["https://www.instagram.com/clinicathaysamedeiros/"]}</script>
+<meta name="theme-color" content="#FFF9F4">
+<link rel="preload" href="/assets/cg.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:CG;src:url(/assets/cg.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:CG;src:url(/assets/cgi.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:Mr;src:url(/assets/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--marfim:#FFF9F4;--claro:#FFFCFA;--ouro:#C89B45;--ouro2:#E0BF79;--ourot:#855F1C;--rose:#E6A7B8;--blush:#F4DEE5;--tinta:#241A1E;--noite:#171318;--topo:3.75rem}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--claro);color:var(--tinta);font:400 1rem/1.55 Mr,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:CG,Georgia,serif;font-weight:500;line-height:1.05;color:var(--noite);text-wrap:balance}
+h2{font-size:clamp(2rem,4.4vw,3.375rem)}
+em{color:var(--ourot)}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--noite);outline-offset:3px;border-radius:0.375rem}
+.olho{font-size:0.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ourot)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.625rem;min-height:3.25rem;padding:0 1.625rem;border-radius:6.1875rem;background:var(--noite);color:var(--claro);font-weight:700;font-size:0.9375rem;text-decoration:none;border:0;box-shadow:0 0.625rem 1.5rem -0.75rem rgba(36,26,30,.55);transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:scale(.96)}
+.btn svg{width:1.1875rem;height:1.1875rem;flex:none;fill:var(--ouro2)}
 
-    <title>Thaysa Medeiros | Estética Avançada em Goiânia</title>
-    <meta
-      name="description"
-      content="Tratamentos estéticos personalizados em Goiânia. Conheça os procedimentos e agende sua avaliação pelo WhatsApp."
-    />
+header{position:fixed;inset:0 0 auto;height:var(--topo);background:var(--marfim);border-bottom:1px solid var(--blush);z-index:20;display:flex;align-items:center;gap:0.75rem;padding:0 clamp(0.75rem,3vw,2.5rem)}
+.marca{display:flex;align-items:center;gap:0.5rem;text-decoration:none;margin-right:auto;min-height:2.75rem}
+.marca img{height:2.75rem;width:auto;filter:saturate(1.35) brightness(.86)}
+.marca b{font:500 1.25rem/1 CG,serif;letter-spacing:.06em;text-transform:uppercase;display:block}
+.marca small{font-size:0.75rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-top:3px;color:#8d4459}
+header nav{display:none;gap:0.25rem}
+header nav a{min-height:2.75rem;display:flex;align-items:center;padding:0 0.75rem;text-decoration:none;font-size:0.875rem;font-weight:600}
+header .btn{display:none;min-height:2.75rem}
+.pausa{width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--blush);background:var(--claro);display:none;place-items:center;flex:none}
+.js .pausa{display:grid}
+.pausa svg{width:1rem;height:1rem;fill:var(--tinta)}
+.pausa .p2{display:none}.pausa[aria-pressed=true] .p1{display:none}.pausa[aria-pressed=true] .p2{display:block}
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
-    <meta property="og:url" content="https://clinicathaysamedeiros.com.br" />
-    <meta property="og:site_name" content="Thaysa Medeiros" />
-    <meta property="og:title" content="Thaysa Medeiros | Estética Avançada em Goiânia" />
-    <meta
-      property="og:description"
-      content="Farmacêutica Esteta | CRF-18203. Tratamentos estéticos personalizados em Goiânia."
-    />
-    <meta property="og:image" content="/images/logo-round.png" />
+/* cena: parada por padrão */
+#cena{padding-top:var(--topo);background:radial-gradient(120% 60% at 80% 0,var(--blush),transparent 70%),linear-gradient(var(--marfim),var(--claro))}
+.palco{position:relative}
+.painel{padding:1.75rem 1.125rem;max-width:var(--larg);margin:0 auto}
+.quadro{position:relative;aspect-ratio:1100/1460;width:min(100%,23.75rem);margin:0.875rem auto}
+.quadro svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fio{stroke:url(#ouro);stroke-width:12}
+.det{stroke:var(--ouro);stroke-width:6}
+.det.r{stroke:var(--rose)}
+.asa{fill:url(#rosa);stroke:var(--ouro);stroke-width:3}
+.painel h2{text-align:center}
+.tit p{text-align:center;font-size:0.875rem;margin-top:0.25rem}
+.ponto{position:absolute;width:3rem;height:3rem;margin:-1.5rem 0 0 -1.5rem;border:0;background:none;display:none;place-items:center;z-index:2}
+.js .ponto{display:grid}
+.ponto i{width:1rem;height:1rem;border-radius:50%;background:var(--claro);position:relative;display:block;border:0.25rem solid var(--ouro);box-shadow:0 0 0 0.375rem rgba(230,167,184,.38),0 0 1.375rem 0.5rem rgba(224,191,121,.55);transition:transform .4s cubic-bezier(.3,2,.5,1)}
+.ponto i::after{content:"";position:absolute;left:-0.5rem;top:-0.5rem;width:1.5rem;height:1.5rem;border-radius:50%;border:2px solid var(--rose);opacity:0}
+.anima .ativo .ponto i::after{animation:onda 1.8s ease-out 3}
+@keyframes onda{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
+.ponto span{position:absolute;top:50%;left:2.625rem;transform:translateY(-50%);white-space:nowrap;font-size:0.75rem;font-weight:700;background:var(--claro);border:1px solid var(--blush);border-radius:6.1875rem;padding:3px 0.625rem}
+.ponto.esq span{left:auto;right:2.625rem}
+.ponto[aria-pressed=true] i{transform:scale(1.35);background:var(--noite)}
+.ponto[aria-pressed=true] span{background:var(--noite);color:var(--claro);border-color:var(--noite)}
+.fichas{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;align-content:start;max-width:32.5rem;width:100%;margin:0 auto}
+.ficha{min-height:2.75rem;border-radius:0.875rem;border:1px solid var(--rose);background:var(--claro);padding:0.25rem 0.625rem;font-size:0.8125rem;font-weight:600;line-height:1.2;transition:transform .35s cubic-bezier(.3,2,.5,1)}
+.ficha:active{transform:scale(.95)}
+.ficha[aria-pressed=true]{background:var(--blush);border-color:var(--ourot);box-shadow:inset 0 0 0 1px var(--ourot)}
+.ficha[aria-pressed=true]::before{content:"✓ "}
+.nota{text-align:center;font-size:0.875rem;max-width:26.25rem;margin:0 auto}
+.envio{display:flex;flex-direction:column;align-items:center;gap:0.5rem;padding:0.5rem 1rem 1.75rem}
+.balao{background:#fff;border:1px solid var(--blush);border-radius:1.125rem 1.125rem 0.25rem 1.125rem;padding:0.5625rem 0.875rem;font-size:0.8125rem;line-height:1.4;max-width:32.5rem;width:100%;box-shadow:0 0.75rem 1.875rem -1.25rem rgba(36,26,30,.5)}
+.balao small{display:block;font-size:0.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ourot)}
+.msg{display:block;overflow-wrap:anywhere}
+.envio .btn{width:100%;max-width:32.5rem}
+.marcas{display:none}
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:0.75rem}
+.vis{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0.375rem;width:100%;max-width:32.5rem}
+.vis .quadro{width:100%;margin:0}
+.foto{position:relative;border-radius:62.4375rem 62.4375rem 1.125rem 1.125rem;padding:0.3125rem;background:linear-gradient(150deg,var(--ouro),var(--ouro2) 40%,var(--rose))}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:45% 40%;border-radius:62.4375rem 62.4375rem 0.875rem 0.875rem;aspect-ratio:506/640}
+h1{font-size:clamp(2.25rem,10.5vw,2.875rem)}
+h1 em{display:block}
+.quem{font-size:0.875rem;line-height:1.45}
+.quem b{display:block}
+.hero .btn{width:100%;max-width:22.5rem}
+.desce{font-size:0.8125rem;font-weight:700;min-height:2.75rem;display:none;align-items:center;gap:0.375rem;text-decoration:none;border-bottom:0}
+.js .desce{display:inline-flex}
 
-    <!-- Schema.org -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "MedicalBusiness",
-        "name": "Thaysa Medeiros - Estética, Beleza e Bem-estar",
-        "description": "Farmacêutica Esteta | CRF-18203. Tratamentos estéticos personalizados em Goiânia.",
-        "url": "https://clinicathaysamedeiros.com.br",
-        "telephone": "+5562985394226",
-        "priceRange": "$$",
-        "image": "https://clinicathaysamedeiros.com.br/images/logo-round.png",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Avenida Parque Atheneu Qd.07 Lt.23 Unidade 301 Sala 3",
-          "addressLocality": "Goiânia",
-          "addressRegion": "GO",
-          "postalCode": "74893-020",
-          "addressCountry": "BR"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": -16.6507,
-          "longitude": -49.2648
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
-        ],
-        "sameAs": ["https://instagram.com/clinicathaysamedeiros"]
-      }
-    </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+.vivo{display:none}
+
+/* cena animada */
+.anima #cena{padding:0;height:390svh}
+.anima .palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;overflow:clip}
+.anima .painel{position:absolute;inset:var(--topo) 0 0;padding:0.625rem 1rem 0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) var(--hf) var(--he);--hf:6.25rem;--he:9.375rem;visibility:hidden;opacity:0}
+.anima .painel.ativo{z-index:3}
+.anima .area{min-height:0;container-type:size;display:grid;place-items:center}
+.anima .area .quadro{width:min(100cqw,75.34cqh);margin:0}
+.anima .des .fio{opacity:0}
+.anima .vivo{display:block;position:absolute;left:0;top:0;transform-origin:0 0;z-index:1;pointer-events:none;overflow:visible;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.anima .envio{position:absolute;left:0;right:0;bottom:0;z-index:4;padding:0 1rem max(0.625rem,env(safe-area-inset-bottom));height:9.375rem;justify-content:flex-end;opacity:0;visibility:hidden}
+.anima .marcas{position:absolute;display:flex;gap:0.375rem;justify-content:center;left:0;right:0;top:calc(var(--topo) + 0.25rem);z-index:5;opacity:0;visibility:hidden}
+.marcas button{min-width:4.75rem;height:2.75rem;border:0;background:none;font-size:0.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-bottom:2px solid var(--blush)}
+.marcas button[aria-current=true]{border-color:var(--noite)}
+.anima .painel:not(.hero){padding-top:3.375rem}
+.anima .painel .tit{height:3.375rem;display:flex;flex-direction:column;justify-content:center}
+.anima .painel:not(.hero) h2{font-size:clamp(1.5rem,6.6vw,1.875rem)}
+.anima .tit p{font-size:0.8125rem;margin:0}
+.anima .hero{display:flex;visibility:visible;opacity:1;padding:0.625rem 1.125rem 0.875rem;gap:clamp(0.25rem,1.4svh,0.875rem);justify-content:center}
+.anima .hero .vis{flex:1;min-height:0;container-type:size;max-width:35rem;grid-template-columns:1fr 1fr;grid-template-rows:100%}
+.anima .hero .foto{height:min(100cqh,66cqw);width:auto;aspect-ratio:506/640;justify-self:end}
+.anima .hero .foto img{aspect-ratio:auto}
+.anima .hero .quadro{width:min(50cqw,75.34cqh);justify-self:start}
+.anima .hero .quadro svg .fio{opacity:0}
+
+/* seções */
+.sec{padding:3.25rem 1.125rem;max-width:70rem;margin:0 auto}
+.faixa{background:var(--marfim);border-block:1px solid var(--blush)}
+.cab{margin-bottom:1.375rem}
+.passos{list-style:none;display:grid;gap:1.125rem;position:relative}
+.passos li{display:grid;grid-template-columns:3rem 1fr;gap:0.875rem;position:relative}
+.passos li b{width:3rem;height:3rem;border-radius:50%;border:1.5px solid var(--ouro);background:var(--claro);display:grid;place-items:center;font:italic 500 1.5rem CG,serif;color:var(--ourot);z-index:1}
+.passos li:not(:last-child)::after{content:"";position:absolute;left:1.4375rem;top:3rem;bottom:-1.125rem;width:1.5px;background:var(--ouro);transform-origin:top;transform:scaleY(var(--t,1));transition:transform .9s .2s}
+.passos h3{font-size:1.4375rem}
+.passos p{font-size:0.9062rem}
+.abas{display:none;gap:0.5rem;margin-bottom:0.75rem}
+.js .abas{display:flex}
+.abas button{flex:1;max-width:11.25rem;min-height:2.875rem;border-radius:6.1875rem;border:1px solid var(--ouro);background:none;font-weight:700;font-size:0.875rem}
+.abas button[aria-selected=true]{background:var(--noite);border-color:var(--noite);color:var(--claro)}
+.lista h3{font-size:1.5rem;margin:0.875rem 0 0.25rem}
+.js .lista h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.lista ul{list-style:none;display:grid;column-gap:2rem}
+.lista li{display:flex;align-items:center;gap:0.75rem;padding:0.5625rem 0;border-bottom:1px solid var(--blush)}
+.lista li div{flex:1}
+.lista strong{font:500 1.25rem/1.15 CG,serif;display:block;color:var(--noite)}
+.lista p{font-size:0.8125rem;line-height:1.4}
+.mais{width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--ouro);background:var(--claro);font-size:1.375rem;line-height:1;flex:none;display:none;transition:transform .4s cubic-bezier(.3,2,.5,1)}
+.js .mais{display:block}
+.mais[aria-pressed=true]{background:var(--noite);color:var(--ouro2);border-color:var(--noite);transform:rotate(360deg)}
+.rodape-lista{font-size:0.8125rem;margin-top:0.875rem}
+.sobre{display:grid;gap:1.375rem;align-items:center}
+.sobre .foto{width:min(64%,18.75rem);margin:0 auto}
+.sobre p{margin-top:0.625rem}
+.crf{display:inline-block;margin-top:0.875rem;border:1px solid var(--ouro);border-radius:6.1875rem;padding:0.375rem 1rem;font-size:0.8125rem;font-weight:700}
+.vozes{display:grid;gap:0.75rem}
+.voz{background:var(--claro);border:1px solid var(--blush);border-radius:1.375rem;padding:1.375rem}
+.voz p{font:500 1.3125rem/1.35 CG,serif;color:var(--noite)}
+.voz footer{margin-top:0.75rem;font-size:0.8125rem;font-weight:700}
+.nomes{display:none;gap:0.5rem;margin-bottom:0.75rem}
+.js .nomes{display:flex}
+.nomes button{flex:1;max-width:9.375rem;min-height:2.75rem;border:0;border-bottom:2px solid var(--blush);background:none;font-weight:700;font-size:0.875rem}
+.nomes button[aria-selected=true]{border-color:var(--noite)}
+.js .vozes{grid-template-areas:"v"}
+.js .voz{grid-area:v;visibility:hidden;opacity:0;transform:translateX(1.875rem);transition:opacity .4s,transform .5s cubic-bezier(.3,1.5,.5,1),visibility .4s}
+.js .voz.on{visibility:visible;opacity:1;transform:none}
+.visita{display:grid;gap:1.75rem}
+.local{background:var(--claro);border:1px solid var(--blush);border-radius:1.5rem;overflow:hidden}
+.mapa{height:9.375rem;position:relative;background:var(--blush);display:grid;place-items:center}
+.mapa>svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--ouro);stroke-width:2}
+.mapa button{position:relative;min-height:2.75rem;padding:0 1.25rem;border-radius:6.1875rem;border:1px solid var(--noite);background:var(--claro);font-weight:700;font-size:0.875rem;margin-top:4.375rem;display:none}
+.js .mapa button{display:block}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.local address{font-style:normal;padding:1.125rem 1.25rem 0.375rem;font-size:0.9375rem}
+.local .horas{padding:0 1.25rem;font-size:0.9375rem}
+.local .rota{display:inline-flex;align-items:center;min-height:2.75rem;margin:0.25rem 1.25rem 0.625rem;font-weight:700;font-size:0.875rem}
+details{border-bottom:1px solid var(--blush)}
+summary{min-height:3.5rem;display:flex;align-items:center;justify-content:space-between;gap:0.75rem;cursor:pointer;font:500 1.3125rem/1.2 CG,serif;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:300 1.625rem Mr,sans-serif;color:var(--ourot);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 1rem;font-size:0.9062rem}
+#fim{text-align:center;background:var(--noite);color:var(--marfim);padding:2.75rem 1.125rem 1.875rem}
+#fim h2{color:var(--marfim)}
+#fim h2 em{color:var(--ouro2)}
+#fim .balao{margin:1.125rem auto 0.75rem;text-align:left;color:var(--tinta);max-width:26.25rem;display:block}
+#fim .btn{background:var(--ouro2);color:var(--noite);width:100%;max-width:26.25rem}
+#fim .btn svg{fill:var(--noite)}
+.fim-pe{margin-top:1.75rem;font-size:0.7812rem;display:flex;flex-wrap:wrap;justify-content:center;column-gap:1.125rem}
+.fim-pe a,.fim-pe span{min-height:2.75rem;display:inline-flex;align-items:center}
+#fim :focus-visible{outline-color:var(--ouro2)}
+.fixo{position:fixed;left:0.875rem;right:0.875rem;bottom:max(0.75rem,env(safe-area-inset-bottom));z-index:19;transform:translateY(160%);visibility:hidden;transition:transform .5s cubic-bezier(.3,1.4,.5,1),visibility .5s}
+.fixo.on{transform:none;visibility:visible}
+section[id]{scroll-margin-top:var(--topo)}
+#depoimentos{overflow:hidden}
+@media (min-width:700px){
+ .lista ul{grid-template-columns:1fr 1fr}
+ .passos{grid-template-columns:repeat(3,1fr)}
+ .passos li{grid-template-columns:1fr;align-content:start}
+ .passos li:not(:last-child)::after{left:3rem;right:-1.125rem;top:1.4375rem;bottom:auto;width:auto;height:1.5px;transform-origin:left;transform:scaleX(var(--t,1))}
+ .sobre{grid-template-columns:20rem 1fr;gap:3rem}
+ .sobre .foto{width:100%}
+ .visita{grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+ header .btn{display:inline-flex}
+ .fixo{display:none}
+}
+@media (min-width:700px) and (orientation:portrait){
+ .anima .painel{--hf:6.875rem;--he:10.625rem}
+ .anima .envio{height:10.625rem}
+ .balao{font-size:0.9375rem}
+ .ficha{font-size:0.9375rem}
+ .anima .hero .btn{min-height:3.625rem}
+ h1{font-size:3.75rem}
+ .anima .hero .vis{max-width:43.75rem}
+}
+@media (min-width:1080px){header nav{display:flex}}
+/* deitado: computador e celular virado */
+@media (min-width:560px) and (orientation:landscape){
+ .anima .painel{inset:var(--topo) 0 0;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:1fr auto var(--hf) var(--he) 1fr;column-gap:2.5rem;padding:0 clamp(1.25rem,4vw,3rem);--hf:7.25rem;--he:10.625rem}
+ .anima .painel:not(.hero){padding-top:0}
+ .anima .painel .area{grid-column:2;grid-row:1/-1;height:100%;padding:1.25rem 0}
+ .anima .painel .tit{grid-column:1;grid-row:2;height:6.25rem}
+ .anima .painel:not(.hero) h2{font-size:clamp(1.875rem,3.6vw,3.125rem);text-align:left}
+ .anima .tit p{text-align:left;font-size:0.9375rem}
+ .anima .painel .fichas,.anima .painel .nota{grid-column:1;grid-row:3;margin:0.5rem 0 0;text-align:left}
+ .anima .envio{left:clamp(1.25rem,4vw,3rem);right:auto;width:min(44vw,32.5rem);padding:0;bottom:calc((100% - var(--topo) - 24.125rem)/2);height:10.125rem;align-items:flex-start;margin-left:max(0px,calc((100vw - var(--larg))/2))}
+ .anima .marcas{justify-content:flex-start;left:max(clamp(1.25rem,4vw,3rem),calc((100vw - var(--larg))/2 + 3rem));top:calc(var(--topo) + 0.5rem)}
+ .anima .hero{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:0.875rem;text-align:left;padding:0 clamp(1.25rem,4vw,3rem)}
+ .anima .hero>:not(.vis){max-width:40%}
+ .anima .hero .btn{width:21.25rem}
+ .anima .hero h1{font-size:clamp(2.125rem,4.3vw,3.75rem)}
+ .anima .hero .vis{position:absolute;left:42%;right:clamp(1.25rem,4vw,3rem);top:1.5rem;bottom:1.5rem;width:auto;max-width:none;grid-template-columns:1.25fr 1fr}
+ .anima .hero .foto{height:min(100cqh,70cqw)}
+ .quem{font-size:0.9375rem}
+}
+@media (max-height:640px) and (orientation:portrait){
+ .anima .painel{--hf:6rem;--he:6.75rem}
+ .anima .envio{height:6.75rem}
+ .ponto i{width:0.8125rem;height:0.8125rem;border-width:3px}.ponto i::after{left:-0.5625rem;top:-0.5625rem}.ponto span{font-size:0.75rem;left:2.375rem;padding:2px 0.5rem}.ponto.esq span{left:auto;right:2.375rem}
+ .anima .envio .btn,.anima .hero .btn{min-height:2.875rem}
+ .anima .hero h1{font-size:2rem}
+ .anima .hero .olho,.anima .desce{display:none}
+ .quem{font-size:0.7812rem}
+ .balao{font-size:0.75rem;padding:0.375rem 0.75rem}
+ .balao small{display:none}
+}
+@media (max-height:500px) and (orientation:landscape){
+ :root{--topo:3.25rem}
+ .marca img{height:2.25rem}
+ .anima .painel{--hf:6rem;--he:6.5rem;column-gap:1.25rem;grid-template-rows:0 auto var(--hf) var(--he) 0}
+ .anima .painel .area{padding:0.5rem 0}
+ .anima .painel .tit{height:2.5rem;margin-top:2.5rem;align-self:start}
+ .anima .painel:not(.hero) h2{font-size:1.5rem}
+ .anima .tit p{display:none}
+ .anima .painel .fichas,.anima .painel .nota{margin:0}
+ .anima .envio{height:6.25rem;bottom:0.375rem;gap:0.25rem;width:46vw}
+ .anima .envio .btn{min-height:2.75rem}
+ .anima .marcas{top:var(--topo)}
+ .balao{padding:0.3125rem 0.75rem;font-size:0.75rem;line-height:1.3}
+ .balao small{display:none}
+ .anima .hero{gap:0.4375rem}
+ .anima .hero h1{font-size:2rem}
+ .anima .hero .olho,.anima .desce{display:none}
+ .anima .hero .vis{top:0.5rem;bottom:0.5rem}
+ .quem{font-size:0.75rem}
+ .anima .hero .btn{min-height:2.75rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.parado *,.parado *::before,.parado *::after{animation:none!important;transition:none!important}
+
+/* abertura */
+.anima.abrindo .hero .foto{animation:sobe 1s cubic-bezier(.2,1.25,.35,1) both}
+.anima.abrindo .hero h1,.anima.abrindo .hero .quem,.anima.abrindo .hero .btn{animation:sobe .9s .12s cubic-bezier(.2,1.25,.35,1) both}
+.anima.abrindo .hero .quem{animation-delay:.22s}
+.anima.abrindo .hero .btn{animation-delay:.32s}
+@keyframes sobe{from{opacity:0;transform:translateY(2.25rem) scale(.96)}}
+.asas path{transform-origin:32.5rem 45rem;transition:transform 1.4s cubic-bezier(.25,1.6,.4,1),opacity .8s}
+.anima .fechada .asas path{opacity:0;transform:rotate(-34deg) scale(.25,.7)}
+.asas path:nth-child(2){transition-delay:.12s}.asas path:nth-child(3){transition-delay:.24s}
+.seda{position:absolute;inset:-6% -10%;background:radial-gradient(closest-side,rgba(244,222,229,.95),rgba(224,191,121,.18) 60%,transparent);transition:opacity 1.6s,transform 1.8s cubic-bezier(.2,1,.3,1)}
+.anima .fechada .seda{opacity:0;transform:scale(.4)}
+@media (max-height:600px){
+ .anima #cena{height:350svh}
+ .sec{padding-block:2rem}
+ .lista p,.rodape-lista{display:none}
+ .lista li{padding:2px 0}
+ .lista strong{font-size:1.125rem}
+ .sobre .foto{width:min(44%,11.875rem)}
+ .voz p{font-size:1.125rem}
+ #fim{padding-top:1.75rem;padding-bottom:0.75rem}
+ .mapa{height:7.5rem}
+}
+@media (max-height:500px) and (orientation:landscape){
+ .lista ul{grid-template-columns:repeat(3,1fr);column-gap:1.125rem}
+ .passos li{grid-template-columns:1fr}
+ .sobre{grid-template-columns:11.25rem 1fr;gap:1.75rem}.sobre .foto{width:100%}
+ .cab{margin-bottom:0.75rem}.cab h2{font-size:1.75rem}
+ .visita{gap:1.5rem}.local address,.local .horas{font-size:0.8125rem}
+ summary{min-height:2.875rem}
+}
+
+@media (max-width:699px) and (orientation:portrait){
+ .fio{stroke-width:17}.det{stroke-width:8}
+ .anima .painel{--hf:6.25rem;--he:8.5rem}
+ .anima .painel:not(.hero) .tit{height:2.125rem}
+ .anima .painel:not(.hero) .tit p{display:none}
+ .anima .envio{height:8.5rem;gap:0.375rem}
+ .anima .envio .btn{min-height:3rem}
+ .anima .hero .vis{grid-template-columns:1.12fr 1fr}
+ .anima .hero .foto{height:min(100cqh,72cqw)}
+}
+
+/* mais enxuto no celular */
+@media (max-width:699px) and (orientation:portrait){
+ .anima #cena{height:350svh}
+ .sec{padding-block:2.25rem}
+ .sobre{gap:1rem}.sobre .foto{width:min(46%,11.25rem)}
+ .lista li{padding:0.3125rem 0}.lista strong{font-size:1.125rem}.lista p{font-size:0.75rem}
+}
+@media (max-height:600px){.anima #cena{height:300svh}}
+
+html{font-size:clamp(16px,min(1.111vw,2vh),40px)}
+@media (min-width:700px) and (min-height:601px) and (max-height:820px) and (orientation:landscape){.anima #cena{height:310svh}}
+:root{--larg:max(73.75rem,60vw)}
+.sec{max-width:max(70rem,56vw)}
+.foto img{max-width:100%}
+.anima .hero .foto{max-height:1000px}
+/* 21:9 e 32:9: letra um pouco maior e composição aberta */
+@media (min-aspect-ratio:2/1) and (min-height:700px){html{font-size:clamp(16px,min(1.111vw,2.25vh),44px)}:root{--larg:max(73.75rem,66vw)}.sec{max-width:max(70rem,60vw)}.anima #cena{height:330svh}}
+@media (min-aspect-ratio:3/1) and (min-height:700px){:root{--larg:max(73.75rem,72vw)}.sec{max-width:max(70rem,66vw)}}
+@media (min-width:2000px) and (min-aspect-ratio:2/1){.lista ul{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:389px){.marca small{display:none}}
+@media (orientation:landscape) and (max-height:500px){.fixo{display:none}}
+@media (orientation:landscape) and (max-height:500px) and (min-width:560px){header .btn{display:inline-flex}}
+@media (max-width:340px) and (orientation:portrait){
+ .marca b{font-size:1.05rem}
+ .anima .painel{padding-inline:10px}
+ .ponto span{left:34px;padding:2px 6px}.ponto.esq span{left:auto;right:34px}
+}
+/* a mensagem nunca cresce por cima das fichas: rola dentro do balão */
+.anima .envio .msg{max-height:4.2em;overflow:auto;overscroll-behavior:contain}
+@media (max-width:699px) and (orientation:portrait) and (min-height:601px){.anima .painel{--he:154px}.anima .envio{height:154px}}
+@media (max-height:600px){.anima .envio .msg{max-height:2.8em}}
+/* telas baixas: menos rolagem */
+@media (max-height:600px) and (orientation:portrait){
+ .sec{padding-block:1.5rem}
+ .lista ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:.6rem}.lista li>div{min-width:0}.lista strong{overflow-wrap:anywhere;hyphens:auto}
+ .lista li{gap:.4rem;min-height:3rem}.lista strong{font-size:.95rem}
+ .sobre{grid-template-columns:6.5rem 1fr;gap:.8rem}.sobre .foto{width:100%;align-self:start}.sobre h2{font-size:1.6rem}.sobre p{font-size:.85rem}
+ .voz{padding:1rem}.voz p{font-size:1rem}
+ .passos{gap:.6rem}.passos p{font-size:.82rem}.passos h3{font-size:1.15rem}
+ .cab{margin-bottom:.7rem}.cab h2{font-size:1.7rem}
+ .mapa{height:5.5rem}
+ summary{min-height:2.9rem}
+}
+@media (min-width:560px) and (max-height:500px) and (orientation:landscape){
+ .sec{padding-block:1.4rem}
+ .passos{grid-template-columns:repeat(3,1fr)}.passos li{grid-template-columns:1fr;align-content:start}.passos li::after{display:none}
+ .lista ul{grid-template-columns:repeat(3,1fr);column-gap:1rem}.lista li{min-height:3rem}
+ .sobre{grid-template-columns:9rem 1fr;gap:1.5rem}.sobre .foto{width:100%}
+ .visita{grid-template-columns:1fr 1fr;gap:1.2rem}
+}
+@media (min-width:560px) and (max-height:400px) and (orientation:landscape){.anima #cena{height:270svh}.sec{padding-block:1rem}}
+</style>
+<script>document.documentElement.className='js'+(matchMedia('(prefers-reduced-motion:reduce)').matches?' parado':' anima abrindo')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="ouro" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="1460"><stop offset="0" stop-color="#C89B45"/><stop offset=".3" stop-color="#E0BF79"/><stop offset=".55" stop-color="#A87C2A"/><stop offset=".8" stop-color="#D9B265"/><stop offset="1" stop-color="#B0842F"/></linearGradient>
+<linearGradient id="rosa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4DEE5"/><stop offset=".55" stop-color="#E6A7B8"/><stop offset="1" stop-color="#F0C3D0"/></linearGradient>
+</defs></svg>
+
+<header>
+ <a class="marca" href="#cena"><img src="/assets/marca.webp" width="133" height="200" alt=""><span><b>Thaysa Medeiros</b><small>Estética, beleza e bem-estar</small></span></a>
+ <nav aria-label="Seções"><a href="#tratamentos">Tratamentos</a><a href="#thaysa">Dra. Thaysa</a><a href="#visita">Onde fica</a></nav>
+ <a class="btn wa" href="https://wa.me/5562985394226">Agendar avaliação</a>
+ <button class="pausa" type="button" aria-pressed="false" aria-label="Pausar movimento"><svg class="p1" viewBox="0 0 16 16"><path d="M3 2h3v12H3zM10 2h3v12h-3z"/></svg><svg class="p2" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg></button>
+</header>
+
+<main>
+<section id="cena">
+<div class="palco">
+
+ <div class="painel hero ativo">
+  <div class="vis">
+   <div class="foto"><img src="/assets/thaysa.webp" width="506" height="640" alt="Dra. Thaysa Medeiros"></div>
+   <div class="quadro fechada" data-forma="0" role="img" aria-label="Figura alada da logo, desenhada em um fio dourado">
+    <div class="seda"></div>
+    <svg class="asas" viewBox="0 0 1100 1460">
+     <path class="asa" d="M465 525C420 470 430 410 480 340C540 260 570 180 556 48C640 130 750 250 730 300L710 335C720 270 640 190 590 130C590 240 540 300 500 370C455 430 450 470 465 525Z"/>
+     <path class="asa" d="M508 620C520 520 590 440 700 370C800 300 890 200 942 100C980 250 990 420 930 540C850 680 660 760 528 740C640 720 780 640 850 540C920 430 935 300 930 195C870 290 760 370 680 430C590 490 540 545 508 620Z"/>
+     <path class="asa" d="M523 755C600 790 760 780 933 686C860 770 850 830 870 920C890 1000 940 1070 1033 1122C900 1135 700 1040 620 930C575 870 540 810 527 778C600 870 680 950 760 1000C830 1050 890 1080 945 1088C870 1000 835 920 832 850C832 800 845 765 865 745C760 800 620 800 523 755Z"/>
+    </svg>
+    <svg class="des" viewBox="0 0 1100 1460"><path class="fio" d="M730 482C640 505 570 570 520 640C470 715 440 775 446 810C452 860 505 868 540 900C580 940 590 1010 578 1100C573 1140 566 1175 556 1205C566 1270 568 1340 556 1415C550 1300 505 1180 455 1070C405 970 405 900 372 830C355 800 325 790 330 755C335 725 352 730 345 705C310 615 190 540 58 575C160 545 265 615 335 660C370 695 420 700 412 660C405 625 345 640 348 580C352 505 462 505 468 580C472 620 425 635 434 658C445 682 475 660 497 636"/></svg>
+   </div>
+  </div>
+  <p class="olho">Estética avançada em Goiânia</p>
+  <h1>Beleza natural, <em>cuidado sensível.</em></h1>
+  <p class="quem"><b>Dra. Thaysa Medeiros</b> Farmacêutica Esteta · CRF-18203</p>
+  <a class="btn wa principal" href="https://wa.me/5562985394226">Agendar avaliação</a>
+  <a class="desce" href="#rosto" data-ir="1">Toque no que quer cuidar ↓</a>
+ </div>
+
+ <div class="painel" id="rosto" data-reg="rosto">
+  <div class="tit"><h2>Seu <em>rosto</em></h2><p>Toque em um ponto de luz</p></div>
+  <div class="area"><div class="quadro" data-forma="1">
+   <svg class="des" viewBox="0 0 1100 1460" aria-hidden="true">
+    <path class="fio" d="M960 1400C880 1330 790 1270 770 1150C800 1080 900 1010 930 860C990 620 960 390 830 260C700 130 500 150 410 270C350 350 330 440 345 500C352 530 372 545 365 570C345 640 295 700 262 755C250 785 300 790 345 795C355 815 325 830 322 850C325 872 350 878 372 884C350 890 325 900 328 925C335 950 370 945 372 970C372 1000 340 1010 350 1045C362 1095 410 1105 470 1095C520 1090 560 1070 590 1045C545 1100 525 1150 530 1230C535 1320 470 1390 340 1420"/>
+    <path class="det" d="M385 548C430 505 500 500 560 525M398 612C425 640 470 645 510 615M420 632L405 660M448 640L444 670M478 635L488 664M322 850C340 862 360 856 372 848M430 262C520 330 650 340 700 470C750 600 660 700 700 820C740 930 860 900 880 800"/>
+    <path class="det r" d="M620 190C780 260 870 420 850 600C835 720 880 780 930 800M700 470C640 540 650 640 600 680"/>
+   </svg>
+   <button class="ponto" style="left:43%;top:28%" data-t="Toxina Botulínica"><i></i><span>Expressão</span></button>
+   <button class="ponto" style="left:53%;top:52%" data-t="Limpeza de Pele|Peeling Químico|Microagulhamento|Laser CO2 Fracionado" aria-pressed="true"><i></i><span>Pele</span></button>
+   <button class="ponto esq" style="left:32%;top:60.5%" data-t="Preenchimento Labial|Bigode Chinês"><i></i><span>Boca</span></button>
+   <button class="ponto" style="left:46%;top:73%" data-t="Harmonização Facial|Fios de PDO|Bioestimulador de Colágeno"><i></i><span>Contorno</span></button>
+  </div></div>
+  <div class="fichas" aria-live="polite"></div>
+ </div>
+
+ <div class="painel" id="corpo" data-reg="corpo">
+  <div class="tit"><h2>Seu <em>corpo</em></h2><p>Toque em um ponto de luz</p></div>
+  <div class="area"><div class="quadro" data-forma="2">
+   <svg class="des" viewBox="0 0 1100 1460" aria-hidden="true">
+    <path class="fio" d="M490 60C500 150 470 200 380 230C300 250 265 300 272 380C285 470 370 500 400 590C425 670 420 700 385 770C340 850 310 920 320 1020C330 1180 410 1300 430 1455C460 1470 490 1465 505 1450C510 1310 545 1190 550 1030C555 1190 590 1310 595 1450C610 1465 640 1470 670 1455C690 1300 770 1180 780 1020C790 920 760 850 715 770C680 700 675 670 700 590C730 500 815 470 828 380C835 300 800 250 720 230C630 200 600 150 610 60"/>
+    <path class="det" d="M400 290C450 320 510 320 540 290M700 290C650 320 590 320 560 290M385 470C420 540 500 545 540 480M715 470C680 540 600 545 560 480M550 820l0 26M440 940C480 990 520 1010 550 1010C580 1010 620 990 660 940"/>
+    <path class="det r" d="M272 380C230 480 215 600 180 700C160 770 120 830 100 900M828 380C870 480 885 600 920 700C940 770 980 830 1000 900"/>
+   </svg>
+   <button class="ponto" style="left:50%;top:24%" data-t="Depilação a Laser|Bioestimulador de Colágeno|Fios de PDO"><i></i><span>Colo e braços</span></button>
+   <button class="ponto" style="left:50%;top:52%" data-t="Criolipólise|Radiofrequência Corporal|Massagem Modeladora" aria-pressed="true"><i></i><span>Abdômen</span></button>
+   <button class="ponto esq" style="left:37%;top:74%" data-t="PEIM para Vasinhos|Drenagem Linfática|Massagem Modeladora|Depilação a Laser"><i></i><span>Pernas</span></button>
+  </div></div>
+  <div class="fichas" aria-live="polite"></div>
+ </div>
+
+ <div class="painel" id="cabelo" data-reg="cabelo">
+  <div class="tit"><h2>Seu <em>cabelo</em></h2><p>Toque no ponto de luz</p></div>
+  <div class="area"><div class="quadro" data-forma="3">
+   <svg class="des" viewBox="0 0 1100 1460" aria-hidden="true">
+    <path class="fio" d="M230 1360C420 1220 150 1050 260 860C380 660 190 430 330 240C440 90 690 70 810 220C950 400 780 640 890 840C1000 1040 780 1200 940 1390C760 1290 840 1080 740 900C630 700 800 500 660 300C610 220 530 180 500 260C470 420 330 500 370 700C410 890 290 1010 400 1160C480 1270 430 1350 370 1420"/>
+    <path class="det" d="M500 260C560 330 640 370 660 480C680 600 630 710 540 750C470 750 420 690 400 610M555 750C560 830 540 880 480 930M640 700C640 800 660 860 720 900M470 520C495 540 525 540 548 520M575 520C598 535 622 532 640 512M520 660C545 675 575 672 595 655"/>
+    <path class="det r" d="M520 150C360 260 300 420 320 560C340 720 210 800 180 960M600 150C780 230 760 440 800 560C850 720 960 740 970 900M760 920C700 1080 800 1180 760 1320M300 900C380 1060 220 1160 300 1280"/>
+   </svg>
+   <button class="ponto" style="left:52%;top:13%" data-t="Terapia Capilar" aria-pressed="true"><i></i><span>Couro cabeludo</span></button>
+  </div></div>
+  <div class="fichas" aria-live="polite"></div>
+ </div>
+
+ <div class="painel" id="assinatura">
+  <div class="tit"><h2>Agora é a <em>sua vez</em></h2><p>A indicação é definida na avaliação</p></div>
+  <div class="area"><div class="quadro" data-forma="4" role="img" aria-label="Assinatura: sua avaliação">
+   <svg class="des" viewBox="0 0 1100 1460" aria-hidden="true">
+    <path class="fio" d="M-22 477C69 490 160 451 225 399C252 354 289 272 311 217C311 272 371 295 371 350C371 404 289 417 256 386C303 422 380 412 416 399C449 354 467 272 480 217C462 290 430 399 489 399C540 399 571 299 589 217C571 290 544 399 602 399C631 399 649 376 667 399C693 317 766 208 839 230C780 190 693 277 693 354C693 441 802 399 831 226C813 308 784 399 844 399C867 399 885 381 898 399C1093 282 1083 516 771 555C485 588 -61 568 -132 880C-120 893 -106 893 -106 893C-87 833 -34 754 20 771C-23 741 -87 803 -87 859C-87 923 -8 893 13 767C0 827 -21 893 22 893C39 893 52 880 62 893C79 859 92 794 118 767C159 773 99 893 152 893C199 893 225 827 215 767C212 801 242 810 274 786C291 780 311 767 341 771C298 741 235 803 235 859C235 923 315 893 334 767C321 827 302 893 345 893C362 893 374 880 384 893C437 840 497 701 471 654C430 611 404 754 414 827C420 883 454 906 497 893C520 859 533 801 544 760C530 814 503 893 550 893C570 893 582 876 597 893C616 833 670 754 723 771C679 741 616 803 616 859C616 923 696 893 715 767C702 827 683 893 726 893C742 893 755 880 766 893C779 833 826 780 871 801C878 820 858 837 848 820C841 801 775 807 775 874C775 929 841 929 892 893C911 833 965 754 1017 771C974 741 911 803 911 859C911 923 991 893 1010 767C997 827 978 893 1021 893C1038 893 1050 880 1061 893C1074 833 1119 780 1160 794C1100 784 1067 893 1117 893C1173 893 1196 794 1136 794C1147 820 1177 827 1209 807C1268 823 1252 932 979 1075C667 1153 225 1036 17 1140C264 1114 667 1153 875 1218"/>
+    <g transform="translate(550 750) scale(1.3) translate(-550 -790)"><path class="det" style="stroke-width:16" d="M558 760l5 -12"/><path class="det" style="stroke-width:13" d="M844 767c14 -30 30 6 56 -18"/><path class="det" style="stroke-width:13" d="M754 900c-4 16 -8 18 -2 20c22 -2 18 30 -14 24"/></g>
+   </svg>
+  </div></div>
+  <p class="nota">Não sabe qual escolher? Tudo bem, mande a mensagem assim mesmo.</p>
+ </div>
+
+ <svg class="vivo" viewBox="0 0 1100 1460" aria-hidden="true"><path class="sombra" style="stroke:#E6A7B8;stroke-width:5;opacity:.6" transform="translate(12 14)"/><path class="fio"/><circle class="pena" r="16" style="fill:#FFFCFA;stroke:#E0BF79;stroke-width:10;opacity:0"/></svg>
+ <div class="marcas" aria-label="Partes do desenho"><button type="button" data-ir="1">Rosto</button><button type="button" data-ir="2">Corpo</button><button type="button" data-ir="3">Cabelo</button></div>
+ <div class="envio">
+  <p class="balao"><small>Sua mensagem</small><span class="msg">Olá! Gostaria de agendar uma avaliação.</span></p>
+  <a class="btn wa" href="https://wa.me/5562985394226">Enviar no WhatsApp</a>
+ </div>
+</div>
+</section>
+
+<section class="faixa" id="avaliacao"><div class="sec">
+ <div class="cab"><p class="olho">Como funciona</p><h2>Sua avaliação em <em>3 passos</em></h2></div>
+ <ol class="passos">
+  <li><b>1</b><div><h3>Você chama no WhatsApp</h3><p>A mensagem já vai escrita, com o que você quer cuidar.</p></div></li>
+  <li><b>2</b><div><h3>Avaliação individual</h3><p>A responsável técnica analisa a sua necessidade e os seus objetivos.</p></div></li>
+  <li><b>3</b><div><h3>Protocolo explicado</h3><p>Procedimento e condução são definidos e esclarecidos antes de começar.</p></div></li>
+ </ol>
+</div></section>
+
+<section class="sec" id="tratamentos">
+ <div class="cab"><p class="olho">Tratamentos</p><h2>Por região, <em>no seu tempo</em></h2></div>
+ <div class="abas" role="tablist" aria-label="Região"><button role="tab" type="button">Rosto</button><button role="tab" type="button">Corpo</button><button role="tab" type="button">Cabelo</button></div>
+ <div class="lista" data-reg="rosto"><h3>Rosto</h3><ul>
+  <li><div><strong>Limpeza de Pele</strong><p>Cuidado facial que pode integrar um protocolo.</p></div></li>
+  <li><div><strong>Peeling Químico</strong><p>Renovação da pele, com indicação individual.</p></div></li>
+  <li><div><strong>Microagulhamento</strong><p>Pode ser associado ao Drug Delivery.</p></div></li>
+  <li><div><strong>Laser CO2 Fracionado</strong><p>Voltado à textura, às marcas e à renovação da pele.</p></div></li>
+  <li><div><strong>Harmonização Facial</strong><p>Equilíbrio entre os traços, com naturalidade.</p></div></li>
+  <li><div><strong>Toxina Botulínica</strong><p>Áreas, produto e técnica definidos caso a caso.</p></div></li>
+  <li><div><strong>Bigode Chinês</strong><p>Preenchimento do sulco nasogeniano.</p></div></li>
+  <li><div><strong>Preenchimento Labial</strong><p>Conforme os seus objetivos e o formato dos lábios.</p></div></li>
+  <li><div><strong>Bioestimulador de Colágeno</strong><p>Injetável que estimula o colágeno. Rosto e corpo.</p></div></li>
+  <li><div><strong>Fios de PDO</strong><p>Fios absorvíveis para sustentação. Rosto e corpo.</p></div></li>
+ </ul></div>
+ <div class="lista" data-reg="corpo"><h3>Corpo</h3><ul>
+  <li><div><strong>PEIM para Vasinhos</strong><p>Procedimento injetável para microvasos.</p></div></li>
+  <li><div><strong>Drenagem Linfática</strong><p>Massagem suave que estimula o sistema linfático.</p></div></li>
+  <li><div><strong>Massagem Modeladora</strong><p>Técnica manual vigorosa voltada ao contorno.</p></div></li>
+  <li><div><strong>Criolipólise</strong><p>Resfriamento controlado em gordura localizada.</p></div></li>
+  <li><div><strong>Radiofrequência Corporal</strong><p>Aquecimento profundo, voltado à firmeza da pele.</p></div></li>
+  <li><div><strong>Depilação a Laser</strong><p>Área e protocolo esclarecidos antes do procedimento.</p></div></li>
+ </ul></div>
+ <div class="lista" data-reg="cabelo"><h3>Cabelo</h3><ul>
+  <li><div><strong>Terapia Capilar</strong><p>Cuidado do couro cabeludo. Pode envolver alta frequência, LED e mesoterapia.</p></div></li>
+ </ul></div>
+ <p class="rodape-lista">Indicação e protocolo são definidos na avaliação.</p>
+</section>
+
+<section class="faixa" id="thaysa"><div class="sec sobre">
+ <div class="foto"><img src="/assets/thaysa.webp" width="506" height="640" loading="lazy" alt="Retrato da Dra. Thaysa Medeiros"></div>
+ <div><p class="olho">Quem cuida de você</p><h2>Dra. Thaysa <em>Medeiros</em></h2>
+ <p>Os protocolos da clínica são conduzidos por Thaysa, com foco em naturalidade, técnica e bem-estar. Cada um é definido depois de uma avaliação individual.</p>
+ <span class="crf">Farmacêutica Esteta · CRF-18203</span></div>
+</div></section>
+
+<section class="sec" id="depoimentos">
+ <div class="cab"><p class="olho">Avaliações no Google</p><h2>Na voz de quem <em>já foi</em></h2></div>
+ <div class="nomes" role="tablist" aria-label="Paciente"><button role="tab" type="button">Mirian</button><button role="tab" type="button">Eloisa</button><button role="tab" type="button">Geovana</button></div>
+ <div class="vozes">
+  <blockquote class="voz on"><p>“Atendimento impecável e resultado acima das expectativas! A Dra. Thaysa é extremamente profissional e cuidadosa em cada detalhe. Ambiente acolhedor e muito bem estruturado. Super recomendo!”</p><footer>Mirian, no Google</footer></blockquote>
+  <blockquote class="voz"><p>“Ótima clínica! A Dra. Thaysa transmite muita confiança e segurança. Os procedimentos são realizados com muito cuidado e profissionalismo. Saí completamente satisfeita e já marquei o retorno!”</p><footer>Eloisa, no Google</footer></blockquote>
+  <blockquote class="voz"><p>“Profissional incrível! Muito dedicada, atenciosa e com um conhecimento técnico impressionante. Os resultados foram maravilhosos e o espaço é lindo. Já indiquei para várias amigas e todas adoraram!”</p><footer>Geovana, no Google</footer></blockquote>
+ </div>
+</section>
+
+<section class="faixa" id="visita"><div class="sec visita">
+ <div>
+  <div class="cab"><p class="olho">Onde fica</p><h2>Parque Atheneu, <em>Goiânia</em></h2></div>
+  <div class="local">
+   <div class="mapa"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path style="stroke:#fff;stroke-width:12" d="M-10 40L410 10M-10 118L410 128M70 -10L110 160M300 -10L270 160"/><path d="M-10 90C80 30 130 140 200 62"/><path style="fill:#C89B45;stroke:#FFFCFA" d="M200 64c-10-13-17-21-17-30a17 17 0 0 1 34 0c0 9-7 17-17 30z"/><circle cx="200" cy="34" r="5" style="fill:#FFFCFA"/></svg><button type="button">Ver o mapa aqui</button></div>
+   <address>Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3<br>Goiânia, GO · 74893-020</address>
+   <p class="horas"><b>Terça a sábado, das 8h às 18h.</b><br>Domingo e segunda: fechado.</p>
+   <a class="rota" href="https://www.google.com/maps/search/?api=1&amp;query=Thaysa+Medeiros+Est%C3%A9tica+Beleza+e+Bem-estar+Goi%C3%A2nia+GO" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+  </div>
+ </div>
+ <div>
+  <div class="cab"><p class="olho">Antes de marcar</p><h2>Perguntas <em>rápidas</em></h2></div>
+  <details><summary>Preciso de avaliação?</summary><p>Sim. A avaliação vem antes de qualquer protocolo, para definir o cuidado de acordo com você.</p></details>
+  <details><summary>Onde fica a clínica?</summary><p>Na Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3, em Goiânia.</p></details>
+  <details><summary>Quando atende?</summary><p>De terça a sábado, das 8h às 18h. Domingo e segunda a clínica fecha.</p></details>
+ </div>
+</div></section>
+
+<section id="fim">
+ <h2>Sua avaliação começa <em>com uma mensagem</em></h2>
+ <p class="balao"><small>Sua mensagem</small><span class="msg">Olá! Gostaria de agendar uma avaliação.</span></p>
+ <a class="btn wa" href="https://wa.me/5562985394226">Agendar pelo WhatsApp</a>
+ <div class="fim-pe"><span>Thaysa Medeiros · (62) 98539-4226</span><a href="https://www.instagram.com/clinicathaysamedeiros/" target="_blank" rel="noopener">@clinicathaysamedeiros</a><a href="https://narcizotech.com.br" target="_blank" rel="noopener">Desenvolvido por Narcizo Tech</a></div>
+</section>
+</main>
+<a class="btn wa fixo" href="https://wa.me/5562985394226">Agendar avaliação</a>
+
+<script src="/assets/gsap.min.js"></script>
+<script src="/assets/ScrollTrigger.min.js"></script>
+<script>
+(()=>{
+const d=document,H=d.documentElement,$=(s,e=d)=>e.querySelector(s),$$=(s,e=d)=>[...e.querySelectorAll(s)];
+const icone='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.100-1.300A10 10 0 1 0 12 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.700-6.100c-.3-.1-1.500-.7-1.700-.8s-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100-1.500-.7-2.500-1.800-3.100-3-.1-.2 0-.4.100-.5l.5-.7c.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.3-.8.8-1 1.900-.6 3 .9 2.600 3.100 4.700 5.900 5.700 1.600.5 2.500.2 3-.3.400-.4.600-1.200.5-1.300z"/></svg>';
+$$('a.wa').forEach(a=>{a.insertAdjacentHTML('afterbegin',icone);a.target='_blank';a.rel='noopener'});
+
+/* escolhas viram mensagem */
+const esc={rosto:new Set,corpo:new Set,cabelo:new Set};
+function atualiza(){
+ const partes=Object.entries(esc).filter(([,s])=>s.size).map(([r,s])=>r+', '+[...s].join(', '));
+ const m='Olá! Gostaria de agendar uma avaliação.'+(partes.length?' Quero cuidar de: '+partes.join('; ')+'.':'');
+ $$('.msg').forEach(e=>{e.textContent=m;e.scrollTop=e.scrollHeight});
+ $$('a.wa:not(.proc)').forEach(a=>a.href='https://wa.me/5562985394226?text='+encodeURIComponent(m));
+ $$('[data-n]').forEach(b=>b.setAttribute('aria-pressed',esc[b.dataset.r].has(b.dataset.n)));
+}
+function alterna(r,n){esc[r].has(n)?esc[r].delete(n):esc[r].add(n);atualiza()}
+const botao=(r,n,cls,txt)=>{const b=d.createElement('button');b.type='button';b.className=cls;b.textContent=txt;b.dataset.r=r;b.dataset.n=n;b.onclick=()=>alterna(r,n);return b};
+$$('.painel[data-reg]').forEach(p=>{
+ const caixa=$('.fichas',p),pontos=$$('.ponto',p);
+ const mostra=pt=>{pontos.forEach(x=>x.setAttribute('aria-pressed',x===pt));
+  caixa.replaceChildren(...pt.dataset.t.split('|').map(n=>botao(p.dataset.reg,n,'ficha',n)));atualiza()};
+ pontos.forEach(pt=>pt.onclick=()=>{mostra(pt);if(H.classList.contains('anima'))gsap.from(caixa.children,{y:18,opacity:0,stagger:.06,duration:.5,ease:'back.out(2)'})});
+ mostra(pontos.find(x=>x.getAttribute('aria-pressed')==='true'));
+});
+$$('.lista').forEach(l=>$$('li',l).forEach(li=>{const n=$('strong',li).textContent,b=botao(l.dataset.reg,n,'mais','+');b.setAttribute('aria-label','Incluir na mensagem: '+n);li.append(b)}));
+atualiza();
+
+
+/* abas e depoimentos */
+function abas(tabs,alvos,fn){tabs.forEach((t,i)=>t.onclick=()=>{tabs.forEach((x,j)=>x.setAttribute('aria-selected',i===j));fn(i)});tabs[0].setAttribute('aria-selected',true);tabs.slice(1).forEach(t=>t.setAttribute('aria-selected',false))}
+const listas=$$('.lista'),abrir=i=>listas.forEach((l,j)=>l.hidden=i!==j);abrir(0);abas($$('.abas button'),listas,abrir);
+const vozes=$$('.voz');abas($$('.nomes button'),vozes,i=>vozes.forEach((v,j)=>v.classList.toggle('on',i===j)));
+$('.mapa button').onclick=()=>{$('.mapa').innerHTML='<iframe title="Mapa da clínica" src="https://www.google.com/maps?q=Thaysa+Medeiros+Est%C3%A9tica+Beleza+e+Bem-estar+Goi%C3%A2nia+GO&output=embed"></iframe>';$('.mapa').style.height='240px'};
+
+/* o fio: um traço só, que muda de forma */
+const cena=$('#cena'),palco=$('.palco'),vivo=$('.vivo'),fio=$('.fio',vivo),sombra=$('.sombra',vivo),pena=$('.pena',vivo);
+const paineis=$$('.painel'),quadros=$$('.quadro'),marcas=$('.marcas'),envio=$('.envio'),N=720;
+const fontes=quadros.map(q=>$('.des .fio',q).getAttribute('d'));
+const formas=fontes.map(txt=>{const p=d.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',txt);const L=p.getTotalLength();return Array.from({length:N},(_,i)=>{const q=p.getPointAtLength(L*i/(N-1));return[q.x,q.y]})});
+const liso=t=>t<=0?0:t>=1?1:t*t*(3-2*t);
+let lugar=[],alvo=0,desenhando=false;
+const st={s:0};
+function mede(){
+ if(!H.classList.contains('anima'))return;
+ const base=palco.getBoundingClientRect();
+ quadros.forEach(q=>q.style.transform='');
+ lugar=quadros.map(q=>{let x=0,y=0,e=q;while(e&&e!==palco){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return{x,y,w:q.offsetWidth,h:q.offsetHeight}});
+ vivo.style.width=lugar[1].w+'px';vivo.style.height=lugar[1].h+'px';
+ pinta();
+}
+function caminho(s){
+ const i=Math.min(3,Math.floor(s)),t=s-i,a=formas[i],b=formas[i+1];
+ let out='M';
+ for(let k=0;k<N;k++){const u=liso(t*1.5-.5*k/N),f=k/(N-1),w=Math.sin(u*Math.PI)*.92,x=a[k][0]+(b[k][0]-a[k][0])*u,y=a[k][1]+(b[k][1]-a[k][1])*u;
+  out+=(x+(550+300*Math.sin(f*9.4+t*3)-x)*w).toFixed(1)+' '+(y+(90+1300*f-y)*w).toFixed(1)+(k<N-1?'L':'')}
+ return out;
+}
+function pinta(){
+ if(!H.classList.contains('anima')||!lugar.length)return;
+ const s=st.s,i=Math.min(3,Math.floor(s)),t=s-i,a=lugar[i],b=lugar[i+1],u=liso(t);
+ const x=a.x+(b.x-a.x)*u,y=a.y+(b.y-a.y)*u,w=a.w+(b.w-a.w)*u;
+ vivo.style.transform=`translate(${x}px,${y}px) scale(${w/lugar[1].w})`;
+ if(!desenhando){const c=s<.002?fontes[0]:s>3.998?fontes[4]:caminho(s);fio.setAttribute('d',c);sombra.setAttribute('d',c)}
+ let ativo=Math.round(s);
+ paineis.forEach((p,k)=>{const o=Math.max(0,Math.min(1,(.5-Math.abs(s-k))*3.4));p.style.opacity=o;p.style.visibility=o>.02?'visible':'hidden';p.classList.toggle('ativo',k===ativo);
+  const tit=k?$('.tit',p):null;if(tit)tit.style.transform=`translateY(${(k-s)*46}px)`;
+  const f=$('.fichas,.nota',p);if(f)f.style.transform=`translateY(${Math.abs(k-s)*70}px)`});
+ const e=liso((s-.45)*2.4);envio.style.opacity=e;envio.style.visibility=e>.02?'visible':'hidden';envio.style.transform=`translateY(${(1-e)*60}px)`;
+ const m=e*liso((3.7-s)*2.4);marcas.style.opacity=m;marcas.style.visibility=m>.02?'visible':'hidden';
+ $$('button',marcas).forEach((b,k)=>b.setAttribute('aria-current',k+1===ativo));
+}
+/* cada trecho: descansa, transforma, descansa */
+const forma=p=>{const u=Math.min(4,p*4.25),i=Math.floor(Math.min(u,3.999));return i+liso((u-i-.12)/.76)};
+let tela=null;
+function ir(k){
+ if(!H.classList.contains('anima')){paineis[k].scrollIntoView();return}
+ const topo=cena.offsetTop,fim=cena.offsetHeight-palco.offsetHeight;
+ scrollTo({top:topo+fim*k/4.25+2,behavior:'smooth'});
+}
+$$('[data-ir]').forEach(b=>b.addEventListener('click',ev=>{ev.preventDefault();ir(+b.dataset.ir)}));
+paineis.forEach((p,k)=>p.addEventListener('focusin',()=>{if(H.classList.contains('anima')&&Math.round(st.s)!==k)ir(k)}));
+
+/* abertura: o fio se desenha e as asas abrem */
+function abre(){
+ const q0=quadros[0];
+ if(!H.classList.contains('anima')||scrollY>40){q0.classList.remove('fechada');return}
+ desenhando=true;fio.setAttribute('d',fontes[0]);const L=fio.getTotalLength(),o={p:0};
+ sombra.setAttribute('d',fontes[0]);
+ fio.style.strokeDasharray=L;fio.style.strokeDashoffset=L;sombra.style.opacity=0;
+ gsap.to(o,{p:1,duration:1.5,delay:.05,ease:'power2.inOut',onUpdate(){fio.style.strokeDashoffset=L*(1-o.p);const pt=fio.getPointAtLength(L*o.p);pena.setAttribute('cx',pt.x);pena.setAttribute('cy',pt.y);pena.style.opacity=o.p<.98?1:0;if(o.p>.3)q0.classList.remove('fechada')},onComplete:fim});
+ function fim(){desenhando=false;fio.style.strokeDasharray='';fio.style.strokeDashoffset='';pena.style.opacity=0;gsap.to(sombra,{opacity:.6,duration:.6});pinta()}
+ addEventListener('scroll',function sai(){if(scrollY>30){removeEventListener('scroll',sai);if(desenhando){gsap.killTweensOf(o);q0.classList.remove('fechada');fim()}}},{passive:true});
+}
+const asas=$('.asas');
+
+gsap.registerPlugin(ScrollTrigger);
+ScrollTrigger.create({trigger:cena,start:'top top',end:'bottom bottom',onUpdate(x){if(!H.classList.contains('anima'))return;alvo=forma(x.progress);gsap.to(st,{s:alvo,duration:.55,ease:'power3.out',overwrite:true,onUpdate(){pinta();asas.style.opacity=Math.max(0,1-st.s*2.5)}})},onRefresh:mede});
+
+/* entradas com peso */
+function entradas(){
+ if(!H.classList.contains('anima'))return;
+ $$('.cab,.passos li,.sobre>*,.local,details,#fim h2,#fim .balao,#fim .btn').forEach(el=>gsap.from(el,{y:34,opacity:0,duration:.8,ease:'back.out(1.5)',clearProps:'all',scrollTrigger:{trigger:el,start:'top 92%',once:true}}));
+}
+
+/* botão fixo do celular: só quando não há outro igual à vista */
+const fixo=$('.fixo'),vistos=new Set;
+const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vistos.add(e.target):vistos.delete(e.target));fx()},{rootMargin:'-60px 0px 0px 0px'});
+$$('main a.wa').filter(a=>!a.closest('#cena')).forEach(a=>io.observe(a));
+function fx(){const c=cena.getBoundingClientRect();const naCena=H.classList.contains('anima')?c.bottom>innerHeight*.7:$('.principal').getBoundingClientRect().bottom>0;fixo.classList.toggle('on',!naCena&&!vistos.size)}
+addEventListener('scroll',fx,{passive:true});
+
+/* pausar */
+const pausa=$('.pausa');
+function modo(parar){
+ const dentro=scrollY<cena.offsetTop+cena.offsetHeight-innerHeight/2,k=Math.round(st.s);
+ H.classList.toggle('anima',!parar);H.classList.toggle('parado',parar);H.classList.remove('abrindo');
+ pausa.setAttribute('aria-pressed',parar);pausa.setAttribute('aria-label',parar?'Retomar movimento':'Pausar movimento');
+ gsap.killTweensOf(st);
+ if(parar){gsap.globalTimeline.progress&&ScrollTrigger.getAll().forEach(s=>s.animation&&s.animation.progress(1));desenhando=false;quadros[0].classList.remove('fechada');fio.style.strokeDasharray='';
+  [...paineis,envio,marcas,...$$('.tit,.fichas,.nota')].forEach(e=>e.style.cssText='');asas.style.opacity='';if(dentro)paineis[k].scrollIntoView()}
+ else{st.s=0;asas.style.opacity='';mede();if(dentro)scrollTo(0,0)}
+ ScrollTrigger.refresh();fx();
+}
+pausa.onclick=()=>modo(H.classList.contains('anima'));
+if(H.classList.contains('parado')){pausa.setAttribute('aria-pressed',true);pausa.setAttribute('aria-label','Retomar movimento');quadros[0].classList.remove('fechada')}
+
+new ResizeObserver(()=>mede()).observe(palco);
+d.fonts.ready.then(()=>{mede();ScrollTrigger.refresh();abre();entradas();fx();window.__pronta=true});
+})();
+</script>
+</body>
 </html>
