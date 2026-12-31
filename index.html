@@ -54,10 +54,6 @@ header{position:fixed;inset:0 0 auto;height:var(--topo);background:var(--marfim)
 header nav{display:none;gap:0.25rem}
 header nav a{min-height:2.75rem;display:flex;align-items:center;padding:0 0.75rem;text-decoration:none;font-size:0.875rem;font-weight:600}
 header .btn{display:none;min-height:2.75rem}
-.pausa{width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--blush);background:var(--claro);display:none;place-items:center;flex:none}
-.js .pausa{display:grid}
-.pausa svg{width:1rem;height:1rem;fill:var(--tinta)}
-.pausa .p2{display:none}.pausa[aria-pressed=true] .p1{display:none}.pausa[aria-pressed=true] .p2{display:block}
 
 /* cena: parada por padrão */
 #cena{padding-top:var(--topo);background:radial-gradient(120% 60% at 80% 0,var(--blush),transparent 70%),linear-gradient(var(--marfim),var(--claro))}
@@ -338,7 +334,8 @@ html{font-size:clamp(16px,min(1.111vw,2vh),40px)}
 @media (min-aspect-ratio:2/1) and (min-height:700px){html{font-size:clamp(16px,min(1.111vw,2.25vh),44px)}:root{--larg:max(73.75rem,66vw)}.sec{max-width:max(70rem,60vw)}.anima #cena{height:330svh}}
 @media (min-aspect-ratio:3/1) and (min-height:700px){:root{--larg:max(73.75rem,72vw)}.sec{max-width:max(70rem,66vw)}}
 @media (min-width:2000px) and (min-aspect-ratio:2/1){.lista ul{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:389px){.marca small{display:none}}
+@media (max-width:339px){.marca small{display:none}}
+@media (max-width:699px) and (orientation:portrait){header{justify-content:center}.marca{margin:0}}
 @media (orientation:landscape) and (max-height:500px){.fixo{display:none}}
 @media (orientation:landscape) and (max-height:500px) and (min-width:560px){header .btn{display:inline-flex}}
 @media (max-width:340px) and (orientation:portrait){
@@ -383,7 +380,6 @@ html{font-size:clamp(16px,min(1.111vw,2vh),40px)}
  <a class="marca" href="#cena"><img src="/assets/marca.webp" width="133" height="200" alt=""><span><b>Thaysa Medeiros</b><small>Estética, beleza e bem-estar</small></span></a>
  <nav aria-label="Seções"><a href="#tratamentos">Tratamentos</a><a href="#thaysa">Dra. Thaysa</a><a href="#visita">Onde fica</a></nav>
  <a class="btn wa" href="https://wa.me/5562985394226">Agendar avaliação</a>
- <button class="pausa" type="button" aria-pressed="false" aria-label="Pausar movimento"><svg class="p1" viewBox="0 0 16 16"><path d="M3 2h3v12H3zM10 2h3v12h-3z"/></svg><svg class="p2" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg></button>
 </header>
 
 <main>
@@ -458,8 +454,8 @@ html{font-size:clamp(16px,min(1.111vw,2vh),40px)}
   <div class="tit"><h2>Agora é a <em>sua vez</em></h2><p>A indicação é definida na avaliação</p></div>
   <div class="area"><div class="quadro" data-forma="4" role="img" aria-label="Assinatura: sua avaliação">
    <svg class="des" viewBox="0 0 1100 1460" aria-hidden="true">
-    <path class="fio" d="M-22 477C69 490 160 451 225 399C252 354 289 272 311 217C311 272 371 295 371 350C371 404 289 417 256 386C303 422 380 412 416 399C449 354 467 272 480 217C462 290 430 399 489 399C540 399 571 299 589 217C571 290 544 399 602 399C631 399 649 376 667 399C693 317 766 208 839 230C780 190 693 277 693 354C693 441 802 399 831 226C813 308 784 399 844 399C867 399 885 381 898 399C1093 282 1083 516 771 555C485 588 -61 568 -132 880C-120 893 -106 893 -106 893C-87 833 -34 754 20 771C-23 741 -87 803 -87 859C-87 923 -8 893 13 767C0 827 -21 893 22 893C39 893 52 880 62 893C79 859 92 794 118 767C159 773 99 893 152 893C199 893 225 827 215 767C212 801 242 810 274 786C291 780 311 767 341 771C298 741 235 803 235 859C235 923 315 893 334 767C321 827 302 893 345 893C362 893 374 880 384 893C437 840 497 701 471 654C430 611 404 754 414 827C420 883 454 906 497 893C520 859 533 801 544 760C530 814 503 893 550 893C570 893 582 876 597 893C616 833 670 754 723 771C679 741 616 803 616 859C616 923 696 893 715 767C702 827 683 893 726 893C742 893 755 880 766 893C779 833 826 780 871 801C878 820 858 837 848 820C841 801 775 807 775 874C775 929 841 929 892 893C911 833 965 754 1017 771C974 741 911 803 911 859C911 923 991 893 1010 767C997 827 978 893 1021 893C1038 893 1050 880 1061 893C1074 833 1119 780 1160 794C1100 784 1067 893 1117 893C1173 893 1196 794 1136 794C1147 820 1177 827 1209 807C1268 823 1252 932 979 1075C667 1153 225 1036 17 1140C264 1114 667 1153 875 1218"/>
-    <g transform="translate(550 750) scale(1.3) translate(-550 -790)"><path class="det" style="stroke-width:16" d="M558 760l5 -12"/><path class="det" style="stroke-width:13" d="M844 767c14 -30 30 6 56 -18"/><path class="det" style="stroke-width:13" d="M754 900c-4 16 -8 18 -2 20c22 -2 18 30 -14 24"/></g>
+    <path class="fio" d="M145 557C210 566 274 538 320 502C339 469 365 411 381 373C381 411 423 428 423 467C423 505 365 514 342 492C375 518 429 511 455 502C478 469 491 411 500 373C487 424 465 502 507 502C543 502 565 431 578 373C565 424 545 502 587 502C607 502 620 485 633 502C651 444 703 366 754 382C713 353 651 415 651 469C651 531 728 502 749 379C736 437 716 502 758 502C774 502 787 489 797 502C935 419 927 584 706 612C504 635 118 621 67 842C76 851 85 851 85 851C99 809 137 753 175 765C144 744 99 788 99 827C99 872 155 851 170 762C161 804 146 851 176 851C188 851 198 842 205 851C217 827 226 781 245 762C273 767 231 851 268 851C302 851 320 804 313 762C311 786 332 792 355 776C367 771 381 762 402 765C372 744 327 788 327 827C327 872 383 851 397 762C388 804 374 851 405 851C417 851 426 842 432 851C470 813 512 715 494 682C465 652 447 753 453 804C458 844 482 860 512 851C529 827 538 786 545 757C536 795 517 851 550 851C564 851 573 839 583 851C597 809 635 753 672 765C641 744 597 788 597 827C597 872 653 851 667 762C658 804 644 851 674 851C686 851 695 842 703 851C712 809 745 771 777 786C782 800 768 812 761 800C756 786 709 790 709 837C709 877 756 877 792 851C806 809 843 753 880 765C850 744 806 788 806 827C806 872 862 851 876 762C866 804 853 851 883 851C895 851 904 842 912 851C921 809 953 771 981 781C939 774 916 851 951 851C991 851 1007 781 965 781C972 800 993 804 1016 790C1058 802 1047 879 854 980C633 1035 320 952 173 1026C348 1008 633 1035 780 1081"/>
+    <g transform="translate(550 750) scale(0.92) translate(-550 -790)"><path class="det" style="stroke-width:12" d="M558 760l5 -12"/><path class="det" style="stroke-width:10" d="M844 767c14 -30 30 6 56 -18"/><path class="det" style="stroke-width:10" d="M754 900c-4 16 -8 18 -2 20c22 -2 18 30 -14 24"/></g>
    </svg>
   </div></div>
   <p class="nota">Não sabe qual escolher? Tudo bem, mande a mensagem assim mesmo.</p>
@@ -669,20 +665,7 @@ $$('main a.wa').filter(a=>!a.closest('#cena')).forEach(a=>io.observe(a));
 function fx(){const c=cena.getBoundingClientRect();const naCena=H.classList.contains('anima')?c.bottom>innerHeight*.7:$('.principal').getBoundingClientRect().bottom>0;fixo.classList.toggle('on',!naCena&&!vistos.size)}
 addEventListener('scroll',fx,{passive:true});
 
-/* pausar */
-const pausa=$('.pausa');
-function modo(parar){
- const dentro=scrollY<cena.offsetTop+cena.offsetHeight-innerHeight/2,k=Math.round(st.s);
- H.classList.toggle('anima',!parar);H.classList.toggle('parado',parar);H.classList.remove('abrindo');
- pausa.setAttribute('aria-pressed',parar);pausa.setAttribute('aria-label',parar?'Retomar movimento':'Pausar movimento');
- gsap.killTweensOf(st);
- if(parar){gsap.globalTimeline.progress&&ScrollTrigger.getAll().forEach(s=>s.animation&&s.animation.progress(1));desenhando=false;quadros[0].classList.remove('fechada');fio.style.strokeDasharray='';
-  [...paineis,envio,marcas,...$$('.tit,.fichas,.nota')].forEach(e=>e.style.cssText='');asas.style.opacity='';if(dentro)paineis[k].scrollIntoView()}
- else{st.s=0;asas.style.opacity='';mede();if(dentro)scrollTo(0,0)}
- ScrollTrigger.refresh();fx();
-}
-pausa.onclick=()=>modo(H.classList.contains('anima'));
-if(H.classList.contains('parado')){pausa.setAttribute('aria-pressed',true);pausa.setAttribute('aria-label','Retomar movimento');quadros[0].classList.remove('fechada')}
+if(H.classList.contains('parado'))quadros[0].classList.remove('fechada');
 
 new ResizeObserver(()=>mede()).observe(palco);
 d.fonts.ready.then(()=>{mede();ScrollTrigger.refresh();abre();entradas();fx();window.__pronta=true});
