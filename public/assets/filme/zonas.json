@@ -1,0 +1,163 @@
+{
+ "rosto": {
+  "v": {
+   "largura": 720,
+   "altura": 1280,
+   "zonas": {
+    "expressao": {
+     "x": 67.0,
+     "y": 26.2,
+     "raio": 5.4
+    },
+    "pele": {
+     "x": 54.9,
+     "y": 33.5,
+     "raio": 4.6
+    },
+    "boca": {
+     "x": 66.8,
+     "y": 39.5,
+     "raio": 4.0
+    },
+    "contorno": {
+     "x": 46.9,
+     "y": 42.5,
+     "raio": 5.1
+    }
+   }
+  },
+  "h": {
+   "largura": 1920,
+   "altura": 1080,
+   "zonas": {
+    "expressao": {
+     "x": 68.6,
+     "y": 32.7,
+     "raio": 2.3
+    },
+    "pele": {
+     "x": 63.6,
+     "y": 42.2,
+     "raio": 1.9
+    },
+    "boca": {
+     "x": 68.6,
+     "y": 50.3,
+     "raio": 1.7
+    },
+    "contorno": {
+     "x": 60.2,
+     "y": 54.4,
+     "raio": 2.1
+    }
+   }
+  }
+ },
+ "corpo": {
+  "v": {
+   "largura": 720,
+   "altura": 1280,
+   "zonas": {
+    "colo_e_bracos": {
+     "x": 48.8,
+     "y": 17.7,
+     "raio": 6.1,
+     "mais": [
+      {
+       "x": 34.6,
+       "y": 21.0,
+       "raio": 3.4
+      },
+      {
+       "x": 61.7,
+       "y": 22.2,
+       "raio": 3.4
+      }
+     ]
+    },
+    "abdomen": {
+     "x": 45.9,
+     "y": 25.0,
+     "raio": 5.8
+    },
+    "pernas": {
+     "x": 42.8,
+     "y": 45.8,
+     "raio": 6.4,
+     "mais": [
+      {
+       "x": 50.8,
+       "y": 44.9,
+       "raio": 5.4
+      }
+     ]
+    }
+   }
+  },
+  "h": {
+   "largura": 1920,
+   "altura": 1080,
+   "zonas": {
+    "colo_e_bracos": {
+     "x": 60.8,
+     "y": 26.3,
+     "raio": 2.4,
+     "mais": [
+      {
+       "x": 55.1,
+       "y": 30.5,
+       "raio": 1.4
+      },
+      {
+       "x": 65.9,
+       "y": 32.0,
+       "raio": 1.4
+      }
+     ]
+    },
+    "abdomen": {
+     "x": 59.6,
+     "y": 35.5,
+     "raio": 2.3
+    },
+    "pernas": {
+     "x": 58.4,
+     "y": 61.8,
+     "raio": 2.6,
+     "mais": [
+      {
+       "x": 61.6,
+       "y": 60.6,
+       "raio": 2.2
+      }
+     ]
+    }
+   }
+  }
+ },
+ "cabelo": {
+  "v": {
+   "largura": 720,
+   "altura": 1280,
+   "zonas": {
+    "couro_cabeludo": {
+     "x": 50.0,
+     "y": 9.8,
+     "raio": 15.6
+    }
+   }
+  },
+  "h": {
+   "largura": 1920,
+   "altura": 1080,
+   "zonas": {
+    "couro_cabeludo": {
+     "x": 61.3,
+     "y": 10.8,
+     "raio": 6.6
+    }
+   }
+  }
+ },
+ "_nota": "x e y em % da largura e da altura do quadro; raio em % da LARGURA. \"mais\" = círculos extras da mesma zona."
+}
