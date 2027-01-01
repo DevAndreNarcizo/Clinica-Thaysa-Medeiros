@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-luz="manha">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -25,651 +25,708 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HealthAndBeautyBusiness", "name": "Thaysa Medeiros - Estética, Beleza e Bem-estar", "url": "https://clinica-thaysamedeiros.vercel.app/", "image": "https://clinica-thaysamedeiros.vercel.app/og-image.jpg", "telephone": "+5562985394226", "address": {"@type": "PostalAddress", "streetAddress": "Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3", "addressLocality": "Goiânia", "addressRegion": "GO", "postalCode": "74893-020", "addressCountry": "BR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00"}], "sameAs": ["https://www.instagram.com/clinicathaysamedeiros/"]}</script>
 <meta name="theme-color" content="#FFF9F4">
 <link rel="preload" href="/assets/cg.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:CG;src:url(/assets/cg.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:CG;src:url(/assets/cgi.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+<link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:CG;src:url(/assets/cg.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:Mr;src:url(/assets/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
-:root{--marfim:#FFF9F4;--claro:#FFFCFA;--ouro:#C89B45;--ouro2:#E0BF79;--ourot:#855F1C;--rose:#E6A7B8;--blush:#F4DEE5;--tinta:#241A1E;--noite:#171318;--topo:3.75rem}
+@font-face{font-family:CGr;src:local("Georgia");size-adjust:86%;ascent-override:107%;descent-override:33%}
+@font-face{font-family:Mrr;src:local("Arial");size-adjust:104%;ascent-override:103%;descent-override:29%}
+@property --fundo{syntax:"<color>";inherits:true;initial-value:#FFF9F4}
+@property --tecla{syntax:"<color>";inherits:true;initial-value:#F6E9E2}
+@property --tinta{syntax:"<color>";inherits:true;initial-value:#241A1E}
+@property --suave{syntax:"<color>";inherits:true;initial-value:#6A5159}
+@property --botao{syntax:"<color>";inherits:true;initial-value:#241A1E}
+@property --letra{syntax:"<color>";inherits:true;initial-value:#FFF9F4}
+@property --o1{syntax:"<color>";inherits:true;initial-value:#C89B45}
+@property --o2{syntax:"<color>";inherits:true;initial-value:#E0BF79}
+@property --o3{syntax:"<color>";inherits:true;initial-value:#96701F}
+:root{--fundo:#FFF9F4;--tecla:#F6E9E2;--tinta:#241A1E;--suave:#6A5159;--botao:#241A1E;--letra:#FFF9F4;--o1:#C89B45;--o2:#E0BF79;--o3:#96701F;--lado:1.25rem;--mola:cubic-bezier(.2,1.5,.4,1)}
+[data-luz=tarde]{--fundo:#F4DEE5;--tecla:#FCF1F3;--suave:#674A55;--o1:#B98A34;--o2:#D9B260;--o3:#855F1C}
+[data-luz=noite]{--fundo:#260D19;--tecla:#401D2D;--tinta:#FFF1EC;--suave:#DDBDC7;--botao:#E6A7B8;--letra:#241A1E;--o1:#E0BF79;--o2:#FBEBC4;--o3:#C89B45}
+[data-luz=manha]{--fundo:#FFF9F4;--tecla:#F6E9E2;--tinta:#241A1E;--suave:#6A5159;--botao:#241A1E;--letra:#FFF9F4;--o1:#C89B45;--o2:#E0BF79;--o3:#96701F}
+[data-luz=tarde]{--tinta:#241A1E;--botao:#241A1E;--letra:#FFF9F4}
+html:not(.js) [data-js]{display:none}
+[data-tela=mensagem] #escultura{-webkit-mask:linear-gradient(transparent var(--m),#000 calc(var(--m) + 2.5rem));mask:linear-gradient(transparent var(--m),#000 calc(var(--m) + 2.5rem))}
+.vivo{transition:--fundo .5s linear,--tecla .5s linear,--tinta 0s .22s,--suave 0s .22s,--botao 0s .22s,--letra 0s .22s,--o1 .6s,--o2 .6s,--o3 .6s}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--claro);color:var(--tinta);font:400 1rem/1.55 Mr,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:CG,Georgia,serif;font-weight:500;line-height:1.05;color:var(--noite);text-wrap:balance}
-h2{font-size:clamp(2rem,4.4vw,3.375rem)}
-em{color:var(--ourot)}
-a{color:inherit}
-img{display:block;max-width:100%}
-button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--noite);outline-offset:3px;border-radius:0.375rem}
-.olho{font-size:0.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ourot)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.625rem;min-height:3.25rem;padding:0 1.625rem;border-radius:6.1875rem;background:var(--noite);color:var(--claro);font-weight:700;font-size:0.9375rem;text-decoration:none;border:0;box-shadow:0 0.625rem 1.5rem -0.75rem rgba(36,26,30,.55);transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
-.btn:hover{transform:translateY(-3px)}
-.btn:active{transform:scale(.96)}
-.btn svg{width:1.1875rem;height:1.1875rem;flex:none;fill:var(--ouro2)}
-
-header{position:fixed;inset:0 0 auto;height:var(--topo);background:var(--marfim);border-bottom:1px solid var(--blush);z-index:20;display:flex;align-items:center;gap:0.75rem;padding:0 clamp(0.75rem,3vw,2.5rem)}
-.marca{display:flex;align-items:center;gap:0.5rem;text-decoration:none;margin-right:auto;min-height:2.75rem}
-.marca img{height:2.75rem;width:auto;filter:saturate(1.35) brightness(.86)}
-.marca b{font:500 1.25rem/1 CG,serif;letter-spacing:.06em;text-transform:uppercase;display:block}
-.marca small{font-size:0.75rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-top:3px;color:#8d4459}
-header nav{display:none;gap:0.25rem}
-header nav a{min-height:2.75rem;display:flex;align-items:center;padding:0 0.75rem;text-decoration:none;font-size:0.875rem;font-weight:600}
-header .btn{display:none;min-height:2.75rem}
-
-/* cena: parada por padrão */
-#cena{padding-top:var(--topo);background:radial-gradient(120% 60% at 80% 0,var(--blush),transparent 70%),linear-gradient(var(--marfim),var(--claro))}
-.palco{position:relative}
-.painel{padding:1.75rem 1.125rem;max-width:var(--larg);margin:0 auto}
-.quadro{position:relative;aspect-ratio:1100/1460;width:min(100%,23.75rem);margin:0.875rem auto}
-.quadro svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.fio{stroke:url(#ouro);stroke-width:12}
-.det{stroke:var(--ouro);stroke-width:6}
-.det.r{stroke:var(--rose)}
-.asa{fill:url(#rosa);stroke:var(--ouro);stroke-width:3}
-.painel h2{text-align:center}
-.tit p{text-align:center;font-size:0.875rem;margin-top:0.25rem}
-.ponto{position:absolute;width:3rem;height:3rem;margin:-1.5rem 0 0 -1.5rem;border:0;background:none;display:none;place-items:center;z-index:2}
-.js .ponto{display:grid}
-.ponto i{width:1rem;height:1rem;border-radius:50%;background:var(--claro);position:relative;display:block;border:0.25rem solid var(--ouro);box-shadow:0 0 0 0.375rem rgba(230,167,184,.38),0 0 1.375rem 0.5rem rgba(224,191,121,.55);transition:transform .4s cubic-bezier(.3,2,.5,1)}
-.ponto i::after{content:"";position:absolute;left:-0.5rem;top:-0.5rem;width:1.5rem;height:1.5rem;border-radius:50%;border:2px solid var(--rose);opacity:0}
-.anima .ativo .ponto i::after{animation:onda 1.8s ease-out 3}
-@keyframes onda{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
-.ponto span{position:absolute;top:50%;left:2.625rem;transform:translateY(-50%);white-space:nowrap;font-size:0.75rem;font-weight:700;background:var(--claro);border:1px solid var(--blush);border-radius:6.1875rem;padding:3px 0.625rem}
-.ponto.esq span{left:auto;right:2.625rem}
-.ponto[aria-pressed=true] i{transform:scale(1.35);background:var(--noite)}
-.ponto[aria-pressed=true] span{background:var(--noite);color:var(--claro);border-color:var(--noite)}
-.fichas{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;align-content:start;max-width:32.5rem;width:100%;margin:0 auto}
-.ficha{min-height:2.75rem;border-radius:0.875rem;border:1px solid var(--rose);background:var(--claro);padding:0.25rem 0.625rem;font-size:0.8125rem;font-weight:600;line-height:1.2;transition:transform .35s cubic-bezier(.3,2,.5,1)}
-.ficha:active{transform:scale(.95)}
-.ficha[aria-pressed=true]{background:var(--blush);border-color:var(--ourot);box-shadow:inset 0 0 0 1px var(--ourot)}
-.ficha[aria-pressed=true]::before{content:"✓ "}
-.nota{text-align:center;font-size:0.875rem;max-width:26.25rem;margin:0 auto}
-.envio{display:flex;flex-direction:column;align-items:center;gap:0.5rem;padding:0.5rem 1rem 1.75rem}
-.balao{background:#fff;border:1px solid var(--blush);border-radius:1.125rem 1.125rem 0.25rem 1.125rem;padding:0.5625rem 0.875rem;font-size:0.8125rem;line-height:1.4;max-width:32.5rem;width:100%;box-shadow:0 0.75rem 1.875rem -1.25rem rgba(36,26,30,.5)}
-.balao small{display:block;font-size:0.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ourot)}
-.msg{display:block;overflow-wrap:anywhere}
-.envio .btn{width:100%;max-width:32.5rem}
-.marcas{display:none}
-
-.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:0.75rem}
-.vis{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0.375rem;width:100%;max-width:32.5rem}
-.vis .quadro{width:100%;margin:0}
-.foto{position:relative;border-radius:62.4375rem 62.4375rem 1.125rem 1.125rem;padding:0.3125rem;background:linear-gradient(150deg,var(--ouro),var(--ouro2) 40%,var(--rose))}
-.foto img{width:100%;height:100%;object-fit:cover;object-position:45% 40%;border-radius:62.4375rem 62.4375rem 0.875rem 0.875rem;aspect-ratio:506/640}
-h1{font-size:clamp(2.25rem,10.5vw,2.875rem)}
-h1 em{display:block}
-.quem{font-size:0.875rem;line-height:1.45}
-.quem b{display:block}
-.hero .btn{width:100%;max-width:22.5rem}
-.desce{font-size:0.8125rem;font-weight:700;min-height:2.75rem;display:none;align-items:center;gap:0.375rem;text-decoration:none;border-bottom:0}
-.js .desce{display:inline-flex}
-
-.vivo{display:none}
-
-/* cena animada */
-.anima #cena{padding:0;height:390svh}
-.anima .palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;overflow:clip}
-.anima .painel{position:absolute;inset:var(--topo) 0 0;padding:0.625rem 1rem 0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) var(--hf) var(--he);--hf:6.25rem;--he:9.375rem;visibility:hidden;opacity:0}
-.anima .painel.ativo{z-index:3}
-.anima .area{min-height:0;container-type:size;display:grid;place-items:center}
-.anima .area .quadro{width:min(100cqw,75.34cqh);margin:0}
-.anima .des .fio{opacity:0}
-.anima .vivo{display:block;position:absolute;left:0;top:0;transform-origin:0 0;z-index:1;pointer-events:none;overflow:visible;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.anima .envio{position:absolute;left:0;right:0;bottom:0;z-index:4;padding:0 1rem max(0.625rem,env(safe-area-inset-bottom));height:9.375rem;justify-content:flex-end;opacity:0;visibility:hidden}
-.anima .marcas{position:absolute;display:flex;gap:0.375rem;justify-content:center;left:0;right:0;top:calc(var(--topo) + 0.25rem);z-index:5;opacity:0;visibility:hidden}
-.marcas button{min-width:4.75rem;height:2.75rem;border:0;background:none;font-size:0.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-bottom:2px solid var(--blush)}
-.marcas button[aria-current=true]{border-color:var(--noite)}
-.anima .painel:not(.hero){padding-top:3.375rem}
-.anima .painel .tit{height:3.375rem;display:flex;flex-direction:column;justify-content:center}
-.anima .painel:not(.hero) h2{font-size:clamp(1.5rem,6.6vw,1.875rem)}
-.anima .tit p{font-size:0.8125rem;margin:0}
-.anima .hero{display:flex;visibility:visible;opacity:1;padding:0.625rem 1.125rem 0.875rem;gap:clamp(0.25rem,1.4svh,0.875rem);justify-content:center}
-.anima .hero .vis{flex:1;min-height:0;container-type:size;max-width:35rem;grid-template-columns:1fr 1fr;grid-template-rows:100%}
-.anima .hero .foto{height:min(100cqh,66cqw);width:auto;aspect-ratio:506/640;justify-self:end}
-.anima .hero .foto img{aspect-ratio:auto}
-.anima .hero .quadro{width:min(50cqw,75.34cqh);justify-self:start}
-.anima .hero .quadro svg .fio{opacity:0}
-
-/* seções */
-.sec{padding:3.25rem 1.125rem;max-width:70rem;margin:0 auto}
-.faixa{background:var(--marfim);border-block:1px solid var(--blush)}
-.cab{margin-bottom:1.375rem}
-.passos{list-style:none;display:grid;gap:1.125rem;position:relative}
-.passos li{display:grid;grid-template-columns:3rem 1fr;gap:0.875rem;position:relative}
-.passos li b{width:3rem;height:3rem;border-radius:50%;border:1.5px solid var(--ouro);background:var(--claro);display:grid;place-items:center;font:italic 500 1.5rem CG,serif;color:var(--ourot);z-index:1}
-.passos li:not(:last-child)::after{content:"";position:absolute;left:1.4375rem;top:3rem;bottom:-1.125rem;width:1.5px;background:var(--ouro);transform-origin:top;transform:scaleY(var(--t,1));transition:transform .9s .2s}
-.passos h3{font-size:1.4375rem}
-.passos p{font-size:0.9062rem}
-.abas{display:none;gap:0.5rem;margin-bottom:0.75rem}
-.js .abas{display:flex}
-.abas button{flex:1;max-width:11.25rem;min-height:2.875rem;border-radius:6.1875rem;border:1px solid var(--ouro);background:none;font-weight:700;font-size:0.875rem}
-.abas button[aria-selected=true]{background:var(--noite);border-color:var(--noite);color:var(--claro)}
-.lista h3{font-size:1.5rem;margin:0.875rem 0 0.25rem}
-.js .lista h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.lista ul{list-style:none;display:grid;column-gap:2rem}
-.lista li{display:flex;align-items:center;gap:0.75rem;padding:0.5625rem 0;border-bottom:1px solid var(--blush)}
-.lista li div{flex:1}
-.lista strong{font:500 1.25rem/1.15 CG,serif;display:block;color:var(--noite)}
-.lista p{font-size:0.8125rem;line-height:1.4}
-.mais{width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--ouro);background:var(--claro);font-size:1.375rem;line-height:1;flex:none;display:none;transition:transform .4s cubic-bezier(.3,2,.5,1)}
-.js .mais{display:block}
-.mais[aria-pressed=true]{background:var(--noite);color:var(--ouro2);border-color:var(--noite);transform:rotate(360deg)}
-.rodape-lista{font-size:0.8125rem;margin-top:0.875rem}
-.sobre{display:grid;gap:1.375rem;align-items:center}
-.sobre .foto{width:min(64%,18.75rem);margin:0 auto}
-.sobre p{margin-top:0.625rem}
-.crf{display:inline-block;margin-top:0.875rem;border:1px solid var(--ouro);border-radius:6.1875rem;padding:0.375rem 1rem;font-size:0.8125rem;font-weight:700}
-.vozes{display:grid;gap:0.75rem}
-.voz{background:var(--claro);border:1px solid var(--blush);border-radius:1.375rem;padding:1.375rem}
-.voz p{font:500 1.3125rem/1.35 CG,serif;color:var(--noite)}
-.voz footer{margin-top:0.75rem;font-size:0.8125rem;font-weight:700}
-.nomes{display:none;gap:0.5rem;margin-bottom:0.75rem}
-.js .nomes{display:flex}
-.nomes button{flex:1;max-width:9.375rem;min-height:2.75rem;border:0;border-bottom:2px solid var(--blush);background:none;font-weight:700;font-size:0.875rem}
-.nomes button[aria-selected=true]{border-color:var(--noite)}
-.js .vozes{grid-template-areas:"v"}
-.js .voz{grid-area:v;visibility:hidden;opacity:0;transform:translateX(1.875rem);transition:opacity .4s,transform .5s cubic-bezier(.3,1.5,.5,1),visibility .4s}
-.js .voz.on{visibility:visible;opacity:1;transform:none}
-.visita{display:grid;gap:1.75rem}
-.local{background:var(--claro);border:1px solid var(--blush);border-radius:1.5rem;overflow:hidden}
-.mapa{height:9.375rem;position:relative;background:var(--blush);display:grid;place-items:center}
-.mapa>svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--ouro);stroke-width:2}
-.mapa button{position:relative;min-height:2.75rem;padding:0 1.25rem;border-radius:6.1875rem;border:1px solid var(--noite);background:var(--claro);font-weight:700;font-size:0.875rem;margin-top:4.375rem;display:none}
-.js .mapa button{display:block}
-.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.local address{font-style:normal;padding:1.125rem 1.25rem 0.375rem;font-size:0.9375rem}
-.local .horas{padding:0 1.25rem;font-size:0.9375rem}
-.local .rota{display:inline-flex;align-items:center;min-height:2.75rem;margin:0.25rem 1.25rem 0.625rem;font-weight:700;font-size:0.875rem}
-details{border-bottom:1px solid var(--blush)}
-summary{min-height:3.5rem;display:flex;align-items:center;justify-content:space-between;gap:0.75rem;cursor:pointer;font:500 1.3125rem/1.2 CG,serif;list-style:none}
+main{overflow-x:clip}
+html{overflow-x:clip;font-size:clamp(16px,min(1.2vw,2.15vh),42px);-webkit-text-size-adjust:100%;background:var(--fundo)}
+body{color:var(--tinta);font:400 1rem/1.5 Mr,Mrr,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,.cg,.estado,.gigante,.mensagem,.resumo,summary,.folha button,.regioes button,#lista b,blockquote b,#avaliacao b{font-family:CG,CGr,serif;font-weight:500;letter-spacing:-.018em;line-height:1.02;font-variant-numeric:lining-nums}
+button,input,select{font:inherit;color:inherit;border:0;background:none;border-radius:0}
+button,summary,label{cursor:pointer;touch-action:manipulation}
+a{color:inherit;touch-action:manipulation}
+[hidden]{display:none!important}
+address{font-style:normal}
+.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--tinta);outline-offset:3px}
+h2:focus{outline:0}
+.zap{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;padding:0 1.4rem;background:var(--botao);color:var(--letra);font-weight:700;text-decoration:none;border-radius:.25rem;transition:transform .35s var(--mola);white-space:nowrap;flex:none}
+.zap svg{width:1.25rem;height:1.25rem;fill:currentColor;flex:none}
+.zap:hover{transform:translateY(-2px)}.zap:active,button:active{transform:scale(.97)}
+.zap.grande{min-height:4rem;font-size:1.125rem;width:100%}
+.liso{min-height:3.25rem;font-weight:600;font-size:.9375rem;text-decoration:underline;text-decoration-color:var(--o1);text-decoration-thickness:1.5px;text-underline-offset:.3em;text-align:left}
+.js .depois{display:none}
+#fio,#escultura{position:fixed;inset:0;width:100vw;height:100vh;height:100lvh;pointer-events:none;z-index:1;overflow:hidden}
+section{background:var(--fundo);position:relative;color:var(--tinta)}section>*{position:relative;z-index:2}
+#fio svg{overflow:visible}
+#escultura{opacity:0;transition:opacity .16s}.em3d #escultura{opacity:var(--a,1);transition:opacity .5s .22s}#fio{transition:opacity .25s .14s}.em3d #fio{opacity:0;transition:opacity .22s}
+[data-tela=agenda] #escultura{-webkit-mask:linear-gradient(90deg,transparent 14%,#000 46%);mask:linear-gradient(90deg,transparent 14%,#000 46%)}
+.o1{stop-color:var(--o1)}.o2{stop-color:var(--o2)}.o3{stop-color:var(--o3)}
+#sombra{fill:#E6A7B8;opacity:.55}
+#parado{width:100%;height:46%;y:4%}
+html:not(.js) #fio{position:absolute;height:100svh}
+#halo{display:none}
+header{position:relative;z-index:4}.pe{position:relative;z-index:2;background:var(--fundo)}
+header{position:absolute;inset:0 0 auto;z-index:4;height:3.5rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:0 var(--lado)}
+.marca{display:flex;align-items:center;gap:.5rem;text-decoration:none;min-height:2.75rem}
+.marca img{height:2.25rem;width:auto}
+.marca h1{font-size:1.1875rem;letter-spacing:0;line-height:1}
+.marca h1 span{display:none}
+.chave{border:0;display:flex;gap:.875rem;font-size:.8125rem;font-weight:600}
+.chave label{position:relative;display:flex;align-items:center;min-height:2.75rem;color:var(--suave);white-space:nowrap}
+.chave input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.chave span{background:var(--fundo);border-bottom:1.5px solid transparent;padding-bottom:2px}
+.chave input:checked+span{color:var(--tinta);border-color:var(--o1)}
+.chave input:focus-visible+span{outline:2px solid var(--tinta);outline-offset:4px}
+#agenda{height:100svh;min-height:33rem;overflow:clip}
+#agenda>.pontos{position:absolute;inset:0}#agenda>.balcao{position:absolute;pointer-events:none}#agenda>.balcao .passo{pointer-events:auto}#agenda>.so{position:absolute}
+.balcao{position:absolute;left:0;right:0;bottom:0;padding:2rem var(--lado) max(.75rem,env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--fundo) 2.25rem)}
+.passo{display:grid;grid-template-columns:minmax(0,1fr);gap:.625rem}
+.passo h2{font-size:clamp(1.5rem,8.3vw,2.25rem);white-space:nowrap}
+.passo.entra h2{animation:tece .5s cubic-bezier(.2,.8,.3,1)}
+.passo.entra .dias,.passo.entra .mensagem,.passo.entra .envia{animation:sobe .45s cubic-bezier(.2,1.2,.4,1)}
+@keyframes tece{from{clip-path:inset(-10% 100% -20% 0)}to{clip-path:inset(-10% 0 -20% 0)}}
+@keyframes sobe{from{transform:translateY(1.1rem)}}
+.linha{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.folha{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:3.25rem 3.25rem;gap:2px}
+.folha button{background:var(--tecla);text-align:left;padding:.25rem .875rem;font-size:1.3125rem;letter-spacing:-.01em;transition:transform .3s var(--mola),box-shadow .3s}
+.folha button:hover,.dias button:not(:disabled):hover{box-shadow:inset 0 -2px var(--o1)}
+.folha[data-n="1"] button{grid-area:1/1/3/3;font-size:1.75rem}
+.folha[data-n="2"] button{grid-column:1/3;font-size:1.5rem}
+.folha[data-n="3"] button:first-child{grid-column:1/3}
+.folha small{display:block;font:400 .9375rem/1.35 Mr,Mrr,sans-serif;letter-spacing:0;color:var(--suave);margin-top:.35rem}
+.busca{border-bottom:1.5px solid var(--tinta)}
+#buscar{flex:1;display:flex;align-items:center;gap:.6rem;min-height:3rem;color:var(--suave);text-align:left}
+#buscar svg{width:1.25rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#todos{min-height:3rem;text-decoration:none}
+.denovo{display:flex;align-items:center;gap:1rem}
+.tecla{flex:1;min-height:3rem;background:var(--botao);color:var(--letra);font-weight:700;text-align:left;padding:0 .875rem;border-radius:.25rem}
+.denovo .liso{min-height:3rem}
+.troca{justify-self:start;min-height:2.75rem;font-weight:600;font-size:.9375rem;margin-bottom:-.5rem}
+.troca u{text-decoration-color:var(--o1);text-underline-offset:.3em;margin-left:.5rem;font-weight:400;color:var(--suave)}
+.dias{display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
+.dias button{min-height:3.25rem;background:var(--tecla);font-size:.8438rem;font-weight:600;transition:transform .3s var(--mola),box-shadow .3s}
+.dias .inteira{grid-row:2/4}
+.dias .dia{background:none;line-height:1.1;min-height:3.75rem;font-size:.8125rem}
+.dias .dia b{display:block;font:500 1.75rem/1 CG,CGr,serif;font-variant-numeric:lining-nums}
+.dias button:disabled{opacity:.35;cursor:default;background:none}
+.dias [aria-pressed=true]{background:var(--botao);color:var(--letra)}
+.aviso{font-size:.8125rem;color:var(--suave);line-height:1.4}
+#agenda[data-passo="3"] .balcao{top:3.5rem;background:none;padding-top:.5rem;display:grid}
+#agenda[data-passo="3"] .passo[data-p="3"]{grid-template-rows:auto auto 1fr auto;gap:0}
+#agenda[data-passo="3"] .pontos,#agenda[data-passo="2"] .ponto:not([aria-pressed=true]),#agenda[data-passo="2"] .ponto span{display:none}#agenda[data-passo="2"] .ponto{pointer-events:none!important}
+.passo[data-p="3"] h2{max-width:none;font:600 .9375rem/1.5 Mr,Mrr,sans-serif;letter-spacing:0;color:var(--suave)}
+.mensagem{font-size:clamp(1.75rem,8.2vw,2.25rem);line-height:1.12;margin-top:.25rem}
+.mensagem button,.resumo select{font:inherit;letter-spacing:inherit;text-align:left;text-decoration:underline;text-decoration-color:var(--o1);text-decoration-thickness:2px;text-underline-offset:.13em;display:inline;padding:.12em 0}
+.envia .aviso{text-align:center;padding-top:.5rem}
+.regioes{position:absolute;z-index:2;left:var(--lado);bottom:calc(100% - 1.25rem);display:grid;justify-items:start}
+.regioes button{font-size:2rem;min-height:2.875rem;color:var(--suave);transition:color .3s,transform .4s var(--mola);transform-origin:0 50%;padding-right:.75rem}
+.regioes [aria-pressed=true]{color:var(--tinta);transform:scale(1.16);text-decoration:underline;text-decoration-color:var(--o1);text-decoration-thickness:2px;text-underline-offset:.16em}
+.ponto{position:absolute;left:0;top:0;height:2.75rem;min-width:2.75rem;display:flex;align-items:center;margin:-1.375rem 0 0 -1.375rem;font-size:.8125rem;font-weight:700;z-index:1;white-space:nowrap;transition:opacity .35s}
+.ponto:active{transform:none}
+.ponto i{width:.75rem;height:.75rem;margin:1rem;border-radius:50%;background:#fff;box-shadow:0 0 0 .2rem var(--o1),0 0 1.4rem .55rem rgba(230,167,184,.75);transition:transform .4s var(--mola);flex:none}
+.ponto span{position:absolute;left:2.1rem;top:50%;background:var(--fundo);padding:.1rem .4rem;transform:translate(var(--dx,0px),calc(-50% + var(--dy,0px)));transition:transform .25s}
+.ponto[aria-pressed=true] i{transform:scale(1.5);box-shadow:0 0 0 .13rem var(--o1),0 0 2rem .8rem #E6A7B8}
+.ponto[aria-pressed=true] span{background:var(--botao);color:var(--letra)}
+.ponto i::after,#onda{content:"";position:absolute;border-radius:50%;border:2px solid var(--o1);opacity:0}
+.ponto i::after{left:.4rem;top:.4rem;width:2rem;height:2rem}
+.ponto.chama i::after{animation:onda 1.1s ease-out 2}
+@keyframes onda{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(2.4)}}
+#onda{position:fixed;width:4rem;height:4rem;margin:-2rem 0 0 -2rem;z-index:3;pointer-events:none}
+#onda.vai{animation:onda .7s ease-out}
+#lista{padding:2rem var(--lado)}
+.topo-lista,#fechar{display:none}
+#lista h3{font-size:1rem;font-family:Mr,Mrr,sans-serif;font-weight:700;letter-spacing:0;color:var(--suave);padding:1.25rem 0 .25rem}
+#lista ul{list-style:none}
+#lista a{display:block;text-decoration:none;padding:.6rem 0;border-bottom:1px solid color-mix(in srgb,var(--tinta) 16%,transparent)}
+#lista a:hover b{text-decoration:underline;text-decoration-color:var(--o1);text-decoration-thickness:2px;text-underline-offset:.15em}
+#lista b{font-size:1.75rem;display:block}
+#lista li span{color:var(--suave);font-size:.9375rem}
+.nota{padding:1.25rem 0 2rem;color:var(--suave);font-size:.875rem}
+#nada{padding:1.5rem 0;font-size:1.125rem}#nada button{display:block;min-height:3rem;font-weight:700;text-decoration:underline;text-underline-offset:.3em}
+.js #lista{position:fixed;inset:0;z-index:20;background:var(--fundo);padding:0;visibility:hidden;transform:translateY(2.5rem);opacity:0;transition:transform .28s cubic-bezier(.2,.9,.3,1),opacity .18s,visibility .28s;display:flex;flex-direction:column}
+.js #lista.aberta{visibility:visible;transform:none;opacity:1;transition-duration:.28s,.18s,0s}
+.js .topo-lista{display:flex;align-items:center;gap:1rem;padding:.75rem var(--lado)}
+.js #fechar{display:block;min-height:3rem;font-weight:700}
+#q{flex:1;min-width:0;height:3.25rem;border-bottom:2px solid var(--tinta);font-size:1.25rem;outline:0;-webkit-appearance:none;appearance:none}
+#q::placeholder{color:var(--suave);opacity:1}
+.js .rolo{overflow-y:auto;overscroll-behavior:contain;padding:0 var(--lado);flex:1}
+#agora{padding:2.25rem var(--lado) 2rem;display:grid;gap:1.25rem}
+.estado{font-size:clamp(2.75rem,13.5vw,4rem);line-height:.95;max-width:6.4em}
+.rota{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:700;text-underline-offset:.3em;text-decoration-color:var(--o1);text-decoration-thickness:2px}
+#avaliacao{padding:8svh var(--lado) 9svh;display:grid;gap:8svh}
+#avaliacao p{max-width:20rem;font-size:1.0625rem;color:var(--tinta);will-change:transform}
+#avaliacao p:nth-of-type(2){justify-self:end;max-width:17.5rem}
+#avaliacao p{text-shadow:0 0 .5rem var(--fundo),0 0 .25rem var(--fundo),0 0 1rem var(--fundo)}
+#avaliacao b{display:block;font-size:clamp(3rem,14vw,4.25rem);line-height:.9;margin-bottom:.9rem;letter-spacing:-.03em}
+#thaysa{--fw:min(76vw,658px);--fh:calc(var(--fw)*1.22);--gf:min(34vw,300px);padding-bottom:1.5rem}
+#thaysa figure{position:relative;width:var(--fw);height:var(--fh);overflow:hidden}
+#thaysa img{display:block;width:100%;height:100%;object-fit:cover;object-position:40% 40%}
+.gigante{position:absolute!important;font-size:var(--gf);line-height:1;writing-mode:vertical-rl;top:0;left:calc(var(--fw) - var(--gf)*.27);height:var(--fh);display:flex;align-items:center;letter-spacing:-.035em;color:var(--tinta);white-space:nowrap}
+.gigante.dentro{color:#241A1E;z-index:1}
+.fios path{fill:none;stroke:var(--o1);stroke-width:1;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:var(--ab,0)}
+.fios{position:absolute!important;left:0;top:0;width:var(--fw);height:var(--fh);overflow:visible;pointer-events:none}.atras{z-index:1!important}
+.quem{padding:1.5rem var(--lado) 0}
+.quem h2{font-size:clamp(2.25rem,10.5vw,3rem)}
+.crf{font-weight:700;margin:.5rem 0 .75rem}
+#vozes{padding:2rem var(--lado) .5rem}
+#vozes h2{font:600 .9375rem/1.5 Mr,Mrr,sans-serif;letter-spacing:0;color:var(--suave)}
+blockquote{padding:.75rem 0 1.25rem}
+blockquote p{line-height:1.45}
+blockquote b{text-wrap:balance;display:block;font-size:clamp(2rem,9.6vw,3rem);line-height:.98;margin:.4rem 0 .5rem;letter-spacing:-.025em}
+blockquote b i{font-style:normal;transition:opacity .45s}
+.vivo blockquote b i{opacity:.16}.vivo blockquote b i.on{opacity:1}
+blockquote b{font-size:clamp(2.75rem,14vw,4.25rem)!important;line-height:.94!important;letter-spacing:-.035em!important}
+@media (min-height:600px){
+.vivo #vozes{height:160svh;padding-block:0}
+.vivo .palco{position:sticky;top:0;height:100svh}
+.vivo #t-vo{position:absolute;top:2.25rem}
+.vivo blockquote{position:absolute;left:0;right:0;top:0;bottom:3.75rem;padding-top:4.5rem;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(2.5rem);transition:opacity .16s,transform .2s}
+.vivo blockquote.on{opacity:1;transform:none;transition:opacity .3s .17s,transform .6s .17s cubic-bezier(.2,.9,.3,1)}
+}
+blockquote footer{margin-top:1.75rem;font-weight:700;font-size:.9375rem;width:max-content}
+#perguntas{padding:.75rem var(--lado) .75rem}
+details+details{border-top:1px solid color-mix(in srgb,var(--tinta) 22%,transparent)}
+summary{font-size:1.625rem;min-height:3.25rem;display:flex;align-items:center;list-style:none;width:100%}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:300 1.625rem Mr,sans-serif;color:var(--ourot);transition:transform .3s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 1rem;font-size:0.9062rem}
-#fim{text-align:center;background:var(--noite);color:var(--marfim);padding:2.75rem 1.125rem 1.875rem}
-#fim h2{color:var(--marfim)}
-#fim h2 em{color:var(--ouro2)}
-#fim .balao{margin:1.125rem auto 0.75rem;text-align:left;color:var(--tinta);max-width:26.25rem;display:block}
-#fim .btn{background:var(--ouro2);color:var(--noite);width:100%;max-width:26.25rem}
-#fim .btn svg{fill:var(--noite)}
-.fim-pe{margin-top:1.75rem;font-size:0.7812rem;display:flex;flex-wrap:wrap;justify-content:center;column-gap:1.125rem}
-.fim-pe a,.fim-pe span{min-height:2.75rem;display:inline-flex;align-items:center}
-#fim :focus-visible{outline-color:var(--ouro2)}
-.fixo{position:fixed;left:0.875rem;right:0.875rem;bottom:max(0.75rem,env(safe-area-inset-bottom));z-index:19;transform:translateY(160%);visibility:hidden;transition:transform .5s cubic-bezier(.3,1.4,.5,1),visibility .5s}
-.fixo.on{transform:none;visibility:visible}
-section[id]{scroll-margin-top:var(--topo)}
-#depoimentos{overflow:hidden}
-@media (min-width:700px){
- .lista ul{grid-template-columns:1fr 1fr}
- .passos{grid-template-columns:repeat(3,1fr)}
- .passos li{grid-template-columns:1fr;align-content:start}
- .passos li:not(:last-child)::after{left:3rem;right:-1.125rem;top:1.4375rem;bottom:auto;width:auto;height:1.5px;transform-origin:left;transform:scaleX(var(--t,1))}
- .sobre{grid-template-columns:20rem 1fr;gap:3rem}
- .sobre .foto{width:100%}
- .visita{grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
- header .btn{display:inline-flex}
- .fixo{display:none}
+details p{padding:0 0 1.1rem;max-width:34rem}
+details[open] summary{text-decoration:underline;text-decoration-color:var(--o1);text-decoration-thickness:2px;text-underline-offset:.15em}
+.mapa{position:relative;height:12rem;overflow:hidden}
+.mapa svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--o1);stroke-width:1.3}
+.mapa .av{stroke-width:2.2;stroke:var(--o3)}
+.vivo .mapa path{stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset 1.8s cubic-bezier(.4,0,.2,1)}
+.vivo .mapa:not(.on) path{stroke-dashoffset:1}
+#alfinete{position:absolute;left:50%;top:62%;width:1rem;height:1rem;margin:-.5rem;border-radius:50%;background:var(--botao);box-shadow:0 0 0 .3rem var(--fundo),0 0 0 .42rem var(--o1)}
+.rua{position:absolute;left:50%;top:62%;margin:1.1rem 0 0 1.1rem;font-size:.8125rem;font-weight:700;background:var(--fundo);padding:.1rem .4rem}
+.fecho{padding:1.25rem var(--lado) 1.5rem;display:grid;gap:1rem}
+.fecho h2{font-size:clamp(2.25rem,10.5vw,3rem)}
+.resumo{font-size:1.625rem;line-height:1.35}
+.resumo select{-webkit-appearance:none;appearance:none;cursor:pointer;max-width:100%;text-overflow:ellipsis;text-decoration:none;min-height:2.75rem;border-bottom:2px solid var(--o1);padding:0;field-sizing:content}
+.resumo option,.resumo optgroup{color:#241A1E;background:#FFF9F4;font:400 1rem sans-serif}
+.fecho address{font-size:.9375rem;color:var(--suave)}.fecho address span:not(.nq){display:block}.nq{white-space:nowrap}
+.pe{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1rem;padding:.25rem var(--lado) .75rem;font-size:.8125rem;color:var(--suave)}
+.pe>*{min-height:2.75rem;display:inline-flex;align-items:center}
+#barra{position:fixed;z-index:10;left:0;right:0;bottom:0;display:flex;align-items:center;gap:1rem;padding:.5rem .5rem max(.5rem,env(safe-area-inset-bottom)) var(--lado);background:var(--fundo);border-top:1.5px solid var(--o1);transform:translateY(110%);visibility:hidden;transition:transform .35s cubic-bezier(.2,1,.3,1),visibility .35s}
+#barra.on{transform:none;visibility:visible}
+#barra .zap{min-height:2.75rem;padding:0 1.1rem}
+#barra-ir{flex:1;min-width:0;text-align:left;font-weight:600;font-size:.9375rem;min-height:2.75rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:699px) and (max-height:600px){
+#agenda{min-height:30rem}.balcao{padding-top:1.5rem}.passo{gap:.375rem}
+.folha{grid-template-rows:2.875rem 2.875rem}.folha button{font-size:1.125rem}.linha .zap,.fim1 .liso{min-height:2.875rem}
+.regioes button{font-size:1.625rem;min-height:2.75rem}
+.dias button{min-height:2.875rem}.dias .dia{min-height:3.25rem}
 }
-@media (min-width:700px) and (orientation:portrait){
- .anima .painel{--hf:6.875rem;--he:10.625rem}
- .anima .envio{height:10.625rem}
- .balao{font-size:0.9375rem}
- .ficha{font-size:0.9375rem}
- .anima .hero .btn{min-height:3.625rem}
- h1{font-size:3.75rem}
- .anima .hero .vis{max-width:43.75rem}
+.fim1{gap:.75rem}@media (max-width:599px){.fim1 .liso{font-size:.875rem;white-space:nowrap;letter-spacing:-.01em}.fim1 .zap{padding:0 1rem}}
+@media (max-width:379px){.marca img{display:none}.chave{gap:.625rem;font-size:.75rem}.folha button{font-size:1.1875rem;padding:.25rem .625rem}:root{--lado:1rem}.dias button{font-size:.75rem}}
+@media (min-width:700px) and (orientation:landscape),(min-width:1025px){
+:root{--lado:max(3rem,5vw)}
+header{height:4.5rem}
+.marca h1{font-size:1.5rem}.marca img{height:2.75rem}
+.marca h1 span{display:block;font:500 1rem/1 Mr,Mrr,sans-serif;color:var(--suave);margin-top:.3rem}
+.chave{font-size:1rem;gap:1.5rem}.liso,.troca,#buscar{font-size:1.0625rem}.zap{font-size:1.0625rem;min-height:3.75rem;padding:0 1.75rem}
+#agenda{min-height:0}
+[data-tela] #escultura{--c:calc(var(--lado) + 37rem);-webkit-mask:linear-gradient(90deg,transparent var(--c),#000 calc(var(--c) + 6rem));mask:linear-gradient(90deg,transparent var(--c),#000 calc(var(--c) + 6rem))}
+.balcao,#agenda[data-passo="3"] .balcao{top:0;bottom:0;right:auto;width:calc(var(--lado) + 38rem);padding:3rem 0 0 var(--lado);background:none;display:grid;align-content:center}
+.passo{gap:.875rem}
+.passo h2{font-size:5.25rem;letter-spacing:-.03em;white-space:normal;max-width:7em;line-height:.92}
+.passo[data-p="1"]{padding-top:0}
+.regioes{position:static;display:flex;gap:1.5rem}
+.passo[data-p="1"] h2{margin-bottom:.25rem}
+.regioes button{font-size:2.25rem;min-height:3.25rem;padding:0}
+.regioes [aria-pressed=true]{transform:none}
+.folha{grid-template-rows:4.25rem 4.25rem}
+.folha button{font-size:1.75rem!important;padding-inline:1.25rem}.folha small{font-size:1rem}
+.dias button{min-height:4rem;font-size:1.0625rem}.dias .dia{min-height:4.75rem;font-size:1.0625rem}.dias .dia b{font-size:2.25rem}
+.aviso,.crf,.quem p,.fecho address,.rua,.pe,blockquote footer,#lista li span,.nota{font-size:1rem}
+.ponto{font-size:1rem}
+#agenda[data-passo="3"] .passo[data-p="3"]{grid-template-rows:auto auto 0 auto;gap:1rem}
+.mensagem{max-width:35rem;font-size:3.75rem;line-height:1.08;letter-spacing:-.025em}
+.envia{width:58vw}.envia .aviso{text-align:left}
+.zap.grande{min-height:4.5rem;font-size:1.25rem;justify-content:flex-start;padding-left:1.75rem}
+.js #lista{right:auto;width:calc(var(--lado) + 36rem);border-right:1.5px solid var(--o1);transform:translateX(-3rem)}
+.js .topo-lista{padding:1.25rem 2rem .75rem var(--lado)}.js .rolo{padding:0 2rem 0 var(--lado)}
+#agora{grid-template-columns:auto 1fr;align-items:center;gap:4rem;padding-block:0;height:8.5rem;border-top:1px solid color-mix(in srgb,var(--tinta) 16%,transparent)}
+#agora>div{display:flex;align-items:center;gap:2.5rem}
+.estado{font-size:3.5rem;max-width:none;white-space:nowrap}
+#avaliacao{padding-block:9svh;gap:7svh}
+#avaliacao p{max-width:40rem;font-size:1.25rem}
+#avaliacao p:nth-of-type(2){max-width:40rem;margin-right:4vw}
+#avaliacao b{font-size:min(6.2vw,6rem);white-space:nowrap}
+#thaysa{--fw:min(44vw,658px,(100svh - 4rem)/1.2);--fh:calc(var(--fw)*1.2);--gf:min(19vw,17rem);padding-bottom:0;height:max(100svh,var(--fh));scroll-snap-align:start}
+html{scroll-snap-type:y proximity}
+.gigante{writing-mode:horizontal-tb;height:auto;top:.28em;left:calc(var(--fw) - var(--gf)*.2);line-height:.95}
+.quem{position:absolute!important;left:calc(var(--fw) + 5rem);bottom:7rem;padding:0;max-width:34rem;font-size:1.125rem}
+.quem h2{font-size:3.25rem}
+#vozes h2{font-size:1.125rem}
+.vivo #vozes{height:150svh}
+blockquote b{font-size:min(9.2vw,17svh)!important;line-height:.9!important;margin:.12em 0 .16em}blockquote footer{margin-top:1rem}
+blockquote p{font-size:1.1875rem}
+#perguntas{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;padding-block:1rem}details{border:0!important}
+#fim{display:grid;grid-template-columns:calc(var(--lado) + 34rem) 1fr;height:min(72svh,38rem)}
+.mapa{height:auto;grid-column:1/3;grid-row:1;-webkit-mask:linear-gradient(90deg,transparent 41%,#000 62%);mask:linear-gradient(90deg,transparent 41%,#000 62%)}.fecho{grid-column:1;grid-row:1;align-content:center;position:relative;padding-right:0;z-index:1}
+#alfinete,.rua{left:72%;top:58%}
+.fecho h2{font-size:4rem;line-height:.92}.resumo{font-size:2rem}
+.pe{justify-content:space-between}
+#barra{padding-left:var(--lado);padding-right:var(--lado)}
 }
-@media (min-width:1080px){header nav{display:flex}}
-/* deitado: computador e celular virado */
-@media (min-width:560px) and (orientation:landscape){
- .anima .painel{inset:var(--topo) 0 0;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:1fr auto var(--hf) var(--he) 1fr;column-gap:2.5rem;padding:0 clamp(1.25rem,4vw,3rem);--hf:7.25rem;--he:10.625rem}
- .anima .painel:not(.hero){padding-top:0}
- .anima .painel .area{grid-column:2;grid-row:1/-1;height:100%;padding:1.25rem 0}
- .anima .painel .tit{grid-column:1;grid-row:2;height:6.25rem}
- .anima .painel:not(.hero) h2{font-size:clamp(1.875rem,3.6vw,3.125rem);text-align:left}
- .anima .tit p{text-align:left;font-size:0.9375rem}
- .anima .painel .fichas,.anima .painel .nota{grid-column:1;grid-row:3;margin:0.5rem 0 0;text-align:left}
- .anima .envio{left:clamp(1.25rem,4vw,3rem);right:auto;width:min(44vw,32.5rem);padding:0;bottom:calc((100% - var(--topo) - 24.125rem)/2);height:10.125rem;align-items:flex-start;margin-left:max(0px,calc((100vw - var(--larg))/2))}
- .anima .marcas{justify-content:flex-start;left:max(clamp(1.25rem,4vw,3rem),calc((100vw - var(--larg))/2 + 3rem));top:calc(var(--topo) + 0.5rem)}
- .anima .hero{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:0.875rem;text-align:left;padding:0 clamp(1.25rem,4vw,3rem)}
- .anima .hero>:not(.vis){max-width:40%}
- .anima .hero .btn{width:21.25rem}
- .anima .hero h1{font-size:clamp(2.125rem,4.3vw,3.75rem)}
- .anima .hero .vis{position:absolute;left:42%;right:clamp(1.25rem,4vw,3rem);top:1.5rem;bottom:1.5rem;width:auto;max-width:none;grid-template-columns:1.25fr 1fr}
- .anima .hero .foto{height:min(100cqh,70cqw)}
- .quem{font-size:0.9375rem}
+@media (min-width:2000px) and (min-aspect-ratio:2/1){#thaysa{--fw:min(34vw,658px)}}
+@media (max-height:560px) and (min-width:560px) and (orientation:landscape){
+html{font-size:16px;scroll-snap-type:none}:root{--lado:1.25rem}
+header{height:3rem}.marca h1{font-size:1.1875rem}.marca h1 span{display:none}
+#agenda{height:auto;min-height:max(100svh,23.500rem)}
+.balcao,#agenda[data-passo="3"] .balcao{position:relative;top:0;width:min(58vw,30rem);padding:3rem 0 .75rem var(--lado)}
+.passo,#agenda[data-passo="3"] .passo[data-p="3"]{gap:.375rem}
+.passo h2{font-size:1.75rem;max-width:none}.regioes button{font-size:1.375rem;min-height:2.75rem}
+.folha{grid-template-rows:2.75rem 2.75rem}.folha button{font-size:1.125rem}
+.linha .zap,.fim1 .liso{min-height:2.75rem}.dias button,.dias .dia{min-height:2.875rem}.dias .dia b{font-size:1.375rem}
+.mensagem{font-size:1.75rem}.zap.grande{min-height:3.25rem}
+.estado{font-size:3.5rem}#agora{padding-block:2rem;gap:2rem}#avaliacao b{font-size:3.5rem}
+#thaysa{--fw:min(38vw,20rem);--gf:9rem;height:auto}.quem{position:static!important;padding:1rem var(--lado);max-width:none}.quem h2,.fecho h2{font-size:2rem}
+blockquote b{font-size:2.75rem!important}.resumo{font-size:1.375rem}#fim{height:auto;grid-template-columns:min(58vw,30rem) 1fr}#vozes{padding-top:2rem}blockquote{padding-bottom:1.5rem}#perguntas{gap:1rem;padding-bottom:1.5rem}summary{font-size:1.25rem}
 }
-@media (max-height:640px) and (orientation:portrait){
- .anima .painel{--hf:6rem;--he:6.75rem}
- .anima .envio{height:6.75rem}
- .ponto i{width:0.8125rem;height:0.8125rem;border-width:3px}.ponto i::after{left:-0.5625rem;top:-0.5625rem}.ponto span{font-size:0.75rem;left:2.375rem;padding:2px 0.5rem}.ponto.esq span{left:auto;right:2.375rem}
- .anima .envio .btn,.anima .hero .btn{min-height:2.875rem}
- .anima .hero h1{font-size:2rem}
- .anima .hero .olho,.anima .desce{display:none}
- .quem{font-size:0.7812rem}
- .balao{font-size:0.75rem;padding:0.375rem 0.75rem}
- .balao small{display:none}
+@media (min-width:600px) and (max-width:1024px) and (orientation:portrait){
+:root{--lado:2.5rem}html{font-size:clamp(17px,2.3vw,23px)}
+.passo h2{font-size:3rem}.regioes button{font-size:2.75rem;min-height:3.75rem}
+.folha button{font-size:1.625rem}.mensagem{font-size:3rem}
+.estado{font-size:5rem}#avaliacao p,#avaliacao p:nth-of-type(2){max-width:26rem}
+#thaysa{--fw:min(68vw,658px)}.mapa{height:20rem}
 }
-@media (max-height:500px) and (orientation:landscape){
- :root{--topo:3.25rem}
- .marca img{height:2.25rem}
- .anima .painel{--hf:6rem;--he:6.5rem;column-gap:1.25rem;grid-template-rows:0 auto var(--hf) var(--he) 0}
- .anima .painel .area{padding:0.5rem 0}
- .anima .painel .tit{height:2.5rem;margin-top:2.5rem;align-self:start}
- .anima .painel:not(.hero) h2{font-size:1.5rem}
- .anima .tit p{display:none}
- .anima .painel .fichas,.anima .painel .nota{margin:0}
- .anima .envio{height:6.25rem;bottom:0.375rem;gap:0.25rem;width:46vw}
- .anima .envio .btn{min-height:2.75rem}
- .anima .marcas{top:var(--topo)}
- .balao{padding:0.3125rem 0.75rem;font-size:0.75rem;line-height:1.3}
- .balao small{display:none}
- .anima .hero{gap:0.4375rem}
- .anima .hero h1{font-size:2rem}
- .anima .hero .olho,.anima .desce{display:none}
- .anima .hero .vis{top:0.5rem;bottom:0.5rem}
- .quem{font-size:0.75rem}
- .anima .hero .btn{min-height:2.75rem}
-}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.parado *,.parado *::before,.parado *::after{animation:none!important;transition:none!important}
-
-/* abertura */
-.anima.abrindo .hero .foto{animation:sobe 1s cubic-bezier(.2,1.25,.35,1) both}
-.anima.abrindo .hero h1,.anima.abrindo .hero .quem,.anima.abrindo .hero .btn{animation:sobe .9s .12s cubic-bezier(.2,1.25,.35,1) both}
-.anima.abrindo .hero .quem{animation-delay:.22s}
-.anima.abrindo .hero .btn{animation-delay:.32s}
-@keyframes sobe{from{opacity:0;transform:translateY(2.25rem) scale(.96)}}
-.asas path{transform-origin:32.5rem 45rem;transition:transform 1.4s cubic-bezier(.25,1.6,.4,1),opacity .8s}
-.anima .fechada .asas path{opacity:0;transform:rotate(-34deg) scale(.25,.7)}
-.asas path:nth-child(2){transition-delay:.12s}.asas path:nth-child(3){transition-delay:.24s}
-.seda{position:absolute;inset:-6% -10%;background:radial-gradient(closest-side,rgba(244,222,229,.95),rgba(224,191,121,.18) 60%,transparent);transition:opacity 1.6s,transform 1.8s cubic-bezier(.2,1,.3,1)}
-.anima .fechada .seda{opacity:0;transform:scale(.4)}
-@media (max-height:600px){
- .anima #cena{height:350svh}
- .sec{padding-block:2rem}
- .lista p,.rodape-lista{display:none}
- .lista li{padding:2px 0}
- .lista strong{font-size:1.125rem}
- .sobre .foto{width:min(44%,11.875rem)}
- .voz p{font-size:1.125rem}
- #fim{padding-top:1.75rem;padding-bottom:0.75rem}
- .mapa{height:7.5rem}
-}
-@media (max-height:500px) and (orientation:landscape){
- .lista ul{grid-template-columns:repeat(3,1fr);column-gap:1.125rem}
- .passos li{grid-template-columns:1fr}
- .sobre{grid-template-columns:11.25rem 1fr;gap:1.75rem}.sobre .foto{width:100%}
- .cab{margin-bottom:0.75rem}.cab h2{font-size:1.75rem}
- .visita{gap:1.5rem}.local address,.local .horas{font-size:0.8125rem}
- summary{min-height:2.875rem}
-}
-
-@media (max-width:699px) and (orientation:portrait){
- .fio{stroke-width:17}.det{stroke-width:8}
- .anima .painel{--hf:6.25rem;--he:8.5rem}
- .anima .painel:not(.hero) .tit{height:2.125rem}
- .anima .painel:not(.hero) .tit p{display:none}
- .anima .envio{height:8.5rem;gap:0.375rem}
- .anima .envio .btn{min-height:3rem}
- .anima .hero .vis{grid-template-columns:1.12fr 1fr}
- .anima .hero .foto{height:min(100cqh,72cqw)}
-}
-
-/* mais enxuto no celular */
-@media (max-width:699px) and (orientation:portrait){
- .anima #cena{height:350svh}
- .sec{padding-block:2.25rem}
- .sobre{gap:1rem}.sobre .foto{width:min(46%,11.25rem)}
- .lista li{padding:0.3125rem 0}.lista strong{font-size:1.125rem}.lista p{font-size:0.75rem}
-}
-@media (max-height:600px){.anima #cena{height:300svh}}
-
-html{font-size:clamp(16px,min(1.111vw,2vh),40px)}
-@media (min-width:700px) and (min-height:601px) and (max-height:820px) and (orientation:landscape){.anima #cena{height:310svh}}
-:root{--larg:max(73.75rem,60vw)}
-.sec{max-width:max(70rem,56vw)}
-.foto img{max-width:100%}
-.anima .hero .foto{max-height:1000px}
-/* 21:9 e 32:9: letra um pouco maior e composição aberta */
-@media (min-aspect-ratio:2/1) and (min-height:700px){html{font-size:clamp(16px,min(1.111vw,2.25vh),44px)}:root{--larg:max(73.75rem,66vw)}.sec{max-width:max(70rem,60vw)}.anima #cena{height:330svh}}
-@media (min-aspect-ratio:3/1) and (min-height:700px){:root{--larg:max(73.75rem,72vw)}.sec{max-width:max(70rem,66vw)}}
-@media (min-width:2000px) and (min-aspect-ratio:2/1){.lista ul{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:339px){.marca small{display:none}}
-@media (max-width:699px) and (orientation:portrait){header{justify-content:center}.marca{margin:0}}
-@media (orientation:landscape) and (max-height:500px){.fixo{display:none}}
-@media (orientation:landscape) and (max-height:500px) and (min-width:560px){header .btn{display:inline-flex}}
-@media (max-width:340px) and (orientation:portrait){
- .marca b{font-size:1.05rem}
- .anima .painel{padding-inline:10px}
- .ponto span{left:34px;padding:2px 6px}.ponto.esq span{left:auto;right:34px}
-}
-/* a mensagem nunca cresce por cima das fichas: rola dentro do balão */
-.anima .envio .msg{max-height:4.2em;overflow:auto;overscroll-behavior:contain}
-@media (max-width:699px) and (orientation:portrait) and (min-height:601px){.anima .painel{--he:154px}.anima .envio{height:154px}}
-@media (max-height:600px){.anima .envio .msg{max-height:2.8em}}
-/* telas baixas: menos rolagem */
-@media (max-height:600px) and (orientation:portrait){
- .sec{padding-block:1.5rem}
- .lista ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:.6rem}.lista li>div{min-width:0}.lista strong{overflow-wrap:anywhere;hyphens:auto}
- .lista li{gap:.4rem;min-height:3rem}.lista strong{font-size:.95rem}
- .sobre{grid-template-columns:6.5rem 1fr;gap:.8rem}.sobre .foto{width:100%;align-self:start}.sobre h2{font-size:1.6rem}.sobre p{font-size:.85rem}
- .voz{padding:1rem}.voz p{font-size:1rem}
- .passos{gap:.6rem}.passos p{font-size:.82rem}.passos h3{font-size:1.15rem}
- .cab{margin-bottom:.7rem}.cab h2{font-size:1.7rem}
- .mapa{height:5.5rem}
- summary{min-height:2.9rem}
-}
-@media (min-width:560px) and (max-height:500px) and (orientation:landscape){
- .sec{padding-block:1.4rem}
- .passos{grid-template-columns:repeat(3,1fr)}.passos li{grid-template-columns:1fr;align-content:start}.passos li::after{display:none}
- .lista ul{grid-template-columns:repeat(3,1fr);column-gap:1rem}.lista li{min-height:3rem}
- .sobre{grid-template-columns:9rem 1fr;gap:1.5rem}.sobre .foto{width:100%}
- .visita{grid-template-columns:1fr 1fr;gap:1.2rem}
-}
-@media (min-width:560px) and (max-height:400px) and (orientation:landscape){.anima #cena{height:270svh}.sec{padding-block:1rem}}
+@media (hover:hover) and (min-width:1000px){.vivo #halo{display:block;position:fixed;left:-14rem;top:-14rem;width:28rem;height:28rem;border-radius:50%;background:radial-gradient(closest-side,rgba(230,167,184,.2),transparent);pointer-events:none;z-index:1;opacity:0;transition:opacity .6s}}
+.calmo *{animation:none!important;transition:none!important}
+@media (min-width:700px) and (orientation:landscape) and (min-height:561px) and (max-height:700px){.passo h2{font-size:4.25rem}.passo{gap:.625rem}.folha{grid-template-rows:3.75rem 3.75rem}.mensagem{font-size:2.75rem}#agenda[data-passo="3"] .passo[data-p="3"]{gap:.5rem}.zap.grande{min-height:3.75rem}}
+@media (min-width:600px) and (max-width:1024px) and (orientation:portrait){blockquote b{font-size:13vw!important}.vivo #vozes{height:165svh}}
+@media (max-height:560px) and (min-width:560px) and (orientation:landscape){.folha button{font-size:1.25rem!important}.zap,.liso,.troca,#buscar{font-size:1rem}.zap{min-height:2.75rem}#agenda>.balcao{position:relative}.fecho{padding-top:1rem}}
+@media (max-width:339px){.passo h2{font-size:7.6vw}.folha button{font-size:1.0625rem}.fim1 .liso{font-size:.8125rem;white-space:normal}.regioes button{font-size:1.5rem}}
+@media (max-width:1024px) and (orientation:portrait){.atras{display:none}}
+@media (min-width:700px) and (orientation:landscape) and (min-height:760px){#agenda{height:calc(100svh - 8.5rem)}.balcao{padding-top:3.5rem!important}}
+@media (min-width:700px) and (orientation:landscape) and (max-width:1100px){.estado{font-size:2.5rem}#agora{gap:1.5rem}#agora>div{gap:1rem}}
+@media (min-width:700px) and (orientation:landscape) and (min-height:760px) and (max-height:880px){.passo h2{font-size:4.5rem}.passo{gap:.75rem}}
+@media (min-width:1000px){.passo[data-p="3"] h2,#barra-ir,#vozes h2{font-size:max(1rem,16px)}}
+@media (orientation:portrait){.estado,#avaliacao b{text-wrap:balance}}
+@media (min-width:2000px) and (min-aspect-ratio:2/1){#thaysa{height:var(--fh)}.quem{left:calc(var(--fw) + 46rem);bottom:3rem}}
+@media (min-width:700px) and (orientation:landscape){html:has(#agenda[data-passo="3"])[data-tela] #escultura{--c:calc(var(--lado) + 35rem);-webkit-mask:linear-gradient(90deg,transparent var(--c),#000 calc(var(--c) + 2rem));mask:linear-gradient(90deg,transparent var(--c),#000 calc(var(--c) + 2rem))}}
 </style>
-<script>document.documentElement.className='js'+(matchMedia('(prefers-reduced-motion:reduce)').matches?' parado':' anima abrindo')</script>
+<script>
+(()=>{const h=new Date(Date.now()-108e5).getUTCHours(),e=document.documentElement;
+e.dataset.luz=e.dataset.real=h>=5&&h<12?'manha':h>=12&&h<18?'tarde':'noite';
+e.className='js'+(matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.connection||{}).saveData?' calmo':' vivo')})()
+</script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="ouro" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="1460"><stop offset="0" stop-color="#C89B45"/><stop offset=".3" stop-color="#E0BF79"/><stop offset=".55" stop-color="#A87C2A"/><stop offset=".8" stop-color="#D9B265"/><stop offset="1" stop-color="#B0842F"/></linearGradient>
-<linearGradient id="rosa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4DEE5"/><stop offset=".55" stop-color="#E6A7B8"/><stop offset="1" stop-color="#F0C3D0"/></linearGradient>
-</defs></svg>
+<svg id="fio" aria-hidden="true"><defs><linearGradient id="ouro" x1="0" y1="0" x2=".75" y2="1"><stop offset="0" class="o1"/><stop offset=".3" class="o2"/><stop offset=".55" class="o3"/><stop offset=".8" class="o2"/><stop offset="1" class="o1"/></linearGradient></defs>
+<svg id="parado" viewBox="-500 -500 1000 1000"><g id="grupo"><path id="sombra" transform="translate(9 11)" d="M-119 -410L-130 -401L-139 -393L-149 -385L-158 -376L-167 -366L-175 -356L-182 -345L-188 -333L-194 -322L-199 -309L-203 -297L-206 -284L-208 -271L-209 -258L-210 -245L-208 -232L-205 -219L-202 -207L-200 -195L-201 -183L-206 -172L-212 -161L-217 -149L-223 -138L-230 -127L-236 -115L-243 -105L-250 -94L-257 -83L-264 -73L-272 -62L-279 -49L-274 -33L-262 -24L-248 -21L-236 -20L-227 -15L-223 -8L-227 1L-233 11L-243 20L-252 32L-246 46L-234 50L-229 52L-240 58L-249 70L-247 86L-237 97L-226 103L-218 108L-222 117L-228 128L-232 142L-234 156L-230 170L-224 182L-214 192L-201 199L-188 204L-175 206L-162 206L-148 205L-135 202L-123 199L-110 195L-98 191L-86 185L-75 179L-63 173L-52 166L-42 159L-32 151L-22 142L-12 133L-3 124L4 114L12 103L19 92L25 81L30 69L35 57L39 45L43 32L45 20L47 7L49 -5L-224 49L-219 50L-214 49L-208 49L-203 49L-198 50L-193 51L-188 52L-183 53L-178 54L-173 55L-238 -36L-235 -39L-232 -42L-229 -45L-227 -47L-224 -45L-221 -44L-218 -42L-213 -41L-175 -196L-168 -202L-161 -207L-154 -213L-147 -218L-140 -223L-132 -226L-124 -228L-115 -229L-107 -230L-98 -230L-89 -229L-81 -228L-73 -225L-65 -222L-57 -219L-49 -215L-40 -213L-164 -143L-160 -135L-155 -128L-149 -122L-141 -117L-132 -115L-124 -113L-115 -113L-106 -113L-98 -116L-90 -119L-82 -122L-75 -127L-68 -132L-62 -138L-57 -145L-53 -152L-145 -123L-148 -121L-149 -118L-150 -116L-151 -113L-152 -110L-153 -108L-153 -104L-124 -116L-126 -114L-127 -111L-128 -108L-129 -105L-129 -102L-129 -99L-128 -96L-101 -117L-103 -114L-103 -112L-103 -109L-102 -107L-102 -104L-101 -102L-100 -99L-98 -97L-79 -127L-80 -124L-79 -121L-78 -119L-76 -116L-75 -114L-73 -111L-70 -110L49 -5L57 -11L64 -17L72 -24L78 -33L82 -42L85 -52L87 -62L87 -74L83 -85L76 -93L65 -100L54 -96L44 -90L38 -81L36 -69L37 -59L39 -49L42 -39L47 -30L53 -22L60 -14L-101 191L-99 203L-97 215L-94 226L-92 238L-90 250L-89 261L-89 273L-89 285L-90 297L-92 308L-95 320L-99 331L-103 342L-108 353L-113 363L-120 373L-127 382L-136 391L-145 399L-154 406L-164 413L-174 419L-185 424L-195 429L-206 434L-218 439L-229 443L-240 447L-252 451L-263 454L-274 458L-286 461L-298 465L-309 468L-321 471L-333 474L-344 476L-356 479L-368 482L-380 484L-391 486L-403 489L-415 491L-427 494L-439 496L-450 500L115 40L112 52L110 63L108 75L107 87L105 99L104 111L104 123L104 135L104 147L105 159L105 171L107 183L108 195L110 207L113 219L116 231L120 243L124 254L129 265L134 276L139 287L145 298L152 308L160 318L168 327L177 336L186 344L195 352L205 359L216 365L226 371L237 377L248 383L259 388L270 392L281 396L293 400L304 403L316 406L328 409L339 412L351 414L363 416L375 419L386 421L398 423L410 425L422 426L-119 -410L-110 -418L-100 -426L-91 -435L-82 -444L-72 -452L-62 -459L-51 -466L-40 -471L-28 -476L-16 -481L-4 -485L7 -488L19 -491L31 -494L44 -495L56 -496L69 -496L81 -495L94 -494L106 -492L118 -489L130 -486L142 -482L154 -478L165 -473L176 -468L187 -462L197 -455L207 -447L217 -439L226 -431L235 -422L244 -413L252 -404L259 -394L267 -384L273 -373L279 -362L284 -351L289 -340L293 -328L297 -316L300 -304L303 -292L305 -280L306 -267L307 -255L306 -243L305 -230L304 -218L301 -206L298 -194L295 -181L291 -170L287 -158L282 -146L276 -135L269 -125L262 -115L254 -105L245 -96L236 -87L227 -79L217 -70L208 -61L199 -52L190 -44L180 -35L171 -27L161 -19L151 -11L142 -2L133 6L125 16L119 28L115 40L-119 -410L-107 -410L-95 -410L-83 -411L-71 -411L-60 -411L-48 -411L-36 -409L-24 -407L-12 -404L-1 -401L10 -398L21 -394L32 -390L43 -385L54 -380L65 -375L75 -369L84 -362L94 -355L103 -347L111 -339L119 -330L127 -321L134 -311L141 -302L147 -292L152 -281L156 -270L159 -259L161 -247L163 -235L163 -223L163 -212L162 -200L160 -188L158 -176L154 -165L149 -154L143 -144L136 -135L128 -126L120 -117L110 -111L98 -108L86 -107L75 -106L-74 -437L-61 -437L-49 -437L-37 -437L-25 -437L-13 -437L-1 -437L10 -436L23 -435L34 -434L46 -432L58 -428L69 -425L81 -420L92 -416L103 -411L113 -405L124 -400L134 -393L144 -387L154 -380L164 -372L172 -364L181 -356L189 -347L196 -337L203 -328L209 -317L215 -307L220 -296L225 -285L229 -274L232 -262L234 -251L235 -239L235 -227L234 -215L232 -203L230 -191L227 -179L224 -168L220 -156L215 -145L209 -135L202 -125L195 -115L187 -106L179 -97L171 -88L163 -79L155 -69L-119 -408L-120 -397L-120 -385L-119 -374L-119 -363L-118 -352L-116 -340L-114 -329L-110 -319L-106 -308L-101 -298L-95 -288L-89 -279L-82 -269L-75 -261L-67 -252L-59 -245L-50 -238L-40 -232L-30 -226L-21 -221L-11 -215L-1 -209L7 -203L16 -197L23 -189L30 -180L36 -171L42 -162L48 -152L54 -143L312 -262L324 -260L336 -259L348 -258L361 -255L373 -252L384 -248L394 -242L403 -234L412 -225L420 -216L427 -206L433 -196L439 -185L444 -174L447 -162L448 -150L447 -138L446 -126L443 -114L439 -103L434 -92L428 -81L421 -71L413 -62L403 -55L392 -49L381 -44L369 -40L358 -37L346 -35L334 -35L322 -38L311 -43L300 -49L291 -56L282 -64L276 -74L271 -85L269 -97L268 -109L268 -121L270 -133L274 -144L281 -154L290 -162L300 -169L311 -174L322 -177L334 -178L346 -174L356 -169L366 -162L375 -154L383 -145L385 -133L382 -122L377 -110L372 -99L367 -88L367 -88L373 -99L379 -110L384 -121L387 -133L386 -146L378 -156L369 -165L358 -172L347 -178L335 -181L322 -180L310 -176L299 -170L288 -163L279 -155L271 -145L266 -134L263 -121L263 -108L264 -96L266 -83L271 -71L278 -60L287 -51L297 -44L309 -38L320 -33L333 -31L346 -31L358 -33L370 -37L382 -41L393 -46L404 -53L414 -60L424 -69L431 -79L437 -90L443 -101L447 -113L450 -125L452 -138L453 -150L452 -163L448 -175L444 -187L438 -198L431 -209L423 -219L415 -228L406 -237L396 -245L385 -251L373 -255L361 -258L349 -260L336 -261L324 -262L312 -262L54 -143L50 -153L45 -163L39 -173L33 -183L27 -192L19 -200L10 -207L0 -214L-8 -220L-18 -225L-28 -231L-37 -236L-46 -242L-55 -249L-63 -256L-71 -264L-78 -273L-84 -282L-90 -291L-96 -301L-101 -310L-105 -321L-109 -331L-112 -341L-114 -352L-115 -363L-116 -374L-117 -385L-118 -397L-119 -408L155 -69L164 -78L172 -87L180 -96L189 -105L197 -114L204 -124L211 -134L218 -144L223 -155L227 -167L231 -178L234 -190L236 -202L238 -214L239 -227L240 -239L239 -251L237 -263L234 -275L230 -287L226 -299L220 -310L214 -320L208 -331L201 -341L193 -351L185 -360L177 -369L167 -377L158 -384L147 -391L137 -398L127 -404L116 -410L105 -415L94 -420L82 -425L71 -429L59 -432L47 -435L35 -437L23 -439L11 -439L-1 -440L-13 -440L-25 -439L-37 -439L-49 -438L-61 -438L-74 -437L75 -106L87 -106L99 -106L110 -110L121 -116L130 -124L138 -133L145 -143L152 -153L157 -164L162 -175L164 -187L166 -199L167 -211L168 -223L168 -236L167 -248L165 -260L162 -272L158 -283L152 -294L146 -305L139 -315L132 -325L124 -334L115 -343L107 -351L97 -359L88 -366L78 -373L67 -379L56 -385L45 -390L34 -394L22 -398L11 -402L-0 -405L-12 -408L-23 -411L-35 -413L-47 -414L-59 -414L-72 -414L-84 -413L-96 -412L-108 -411L-119 -410L115 40L121 29L127 18L135 8L143 -0L153 -9L163 -17L172 -25L182 -33L192 -41L202 -49L211 -58L220 -67L230 -76L239 -84L248 -93L257 -102L266 -111L274 -121L282 -132L288 -143L294 -155L299 -167L303 -179L307 -191L310 -204L313 -216L315 -229L316 -242L317 -255L317 -268L316 -281L314 -294L311 -307L308 -319L304 -332L300 -344L295 -356L290 -368L283 -379L277 -390L269 -401L261 -411L253 -421L244 -431L234 -440L225 -448L214 -456L204 -464L193 -471L181 -477L170 -483L157 -487L145 -491L133 -495L120 -498L107 -500L95 -502L82 -503L69 -503L56 -503L43 -501L30 -499L18 -497L5 -493L-6 -489L-18 -485L-30 -480L-41 -474L-53 -468L-63 -461L-74 -454L-83 -445L-93 -437L-102 -428L-111 -419L-119 -410L422 426L411 422L399 419L387 416L376 413L364 411L353 408L341 405L329 402L318 399L307 395L295 392L284 388L273 383L263 379L252 373L242 368L231 362L221 356L212 349L202 342L193 335L185 327L177 319L169 310L162 301L155 292L150 282L144 271L139 261L135 250L130 239L126 228L123 217L120 205L118 194L116 182L115 170L113 159L112 147L112 135L111 123L111 111L112 100L112 88L113 76L114 64L115 52L115 40L-450 500L-438 498L-426 497L-414 495L-402 493L-391 491L-379 489L-367 487L-355 484L-343 482L-331 480L-319 477L-308 474L-296 471L-284 467L-273 464L-261 461L-250 457L-238 453L-227 449L-215 445L-204 440L-193 435L-182 429L-172 423L-161 417L-151 410L-141 403L-132 395L-123 386L-115 377L-107 367L-101 356L-96 345L-91 334L-88 322L-85 310L-83 298L-82 286L-81 273L-82 261L-83 249L-85 237L-88 225L-92 213L-96 202L-101 191L60 -14L57 -24L53 -33L50 -42L48 -51L46 -60L45 -69L45 -78L49 -85L56 -91L63 -89L68 -85L73 -78L77 -71L77 -63L77 -54L75 -44L72 -35L68 -27L62 -20L55 -13L49 -5L-70 -110L-69 -113L-70 -116L-71 -119L-72 -121L-74 -124L-76 -126L-79 -127L-98 -97L-97 -100L-97 -102L-97 -105L-97 -108L-97 -110L-98 -113L-99 -115L-101 -117L-128 -96L-126 -99L-125 -101L-124 -104L-123 -107L-123 -110L-123 -113L-124 -116L-153 -104L-150 -106L-149 -109L-147 -111L-146 -114L-145 -117L-145 -120L-145 -123L-53 -152L-60 -147L-65 -141L-71 -135L-77 -131L-84 -127L-92 -124L-100 -123L-107 -121L-115 -121L-123 -122L-130 -124L-137 -126L-144 -129L-150 -134L-156 -139L-164 -143L-40 -213L-48 -218L-55 -222L-63 -226L-72 -229L-80 -232L-89 -234L-98 -234L-107 -234L-116 -233L-124 -231L-133 -229L-141 -225L-148 -220L-155 -214L-162 -209L-168 -203L-175 -196L-213 -41L-215 -45L-218 -48L-222 -50L-227 -49L-231 -47L-234 -44L-236 -40L-238 -36L-173 55L-177 52L-182 49L-187 47L-192 46L-198 45L-203 45L-209 45L-214 46L-219 47L-224 49L49 -5L45 6L43 19L39 31L36 44L31 56L26 67L21 79L15 90L8 101L1 111L-6 121L-15 131L-24 139L-34 148L-44 156L-54 163L-65 170L-77 176L-88 181L-100 186L-112 190L-124 194L-137 196L-149 197L-162 198L-174 197L-186 195L-197 190L-207 184L-215 176L-220 165L-223 155L-223 143L-220 132L-215 120L-208 106L-219 95L-229 88L-237 80L-240 71L-237 61L-225 54L-228 42L-240 38L-244 33L-238 24L-229 15L-220 5L-213 -8L-219 -23L-233 -29L-246 -30L-258 -33L-265 -40L-269 -48L-265 -58L-259 -69L-251 -79L-244 -90L-237 -101L-230 -112L-224 -123L-217 -134L-211 -146L-205 -157L-199 -169L-194 -181L-191 -195L-193 -208L-196 -221L-199 -233L-202 -245L-202 -258L-201 -270L-199 -283L-197 -295L-193 -308L-189 -320L-184 -331L-178 -343L-172 -354L-165 -364L-157 -374L-148 -383L-138 -392L-129 -401L-119 -410Z"/><path id="traco" fill="url(#ouro)" d="M-119 -410L-130 -401L-139 -393L-149 -385L-158 -376L-167 -366L-175 -356L-182 -345L-188 -333L-194 -322L-199 -309L-203 -297L-206 -284L-208 -271L-209 -258L-210 -245L-208 -232L-205 -219L-202 -207L-200 -195L-201 -183L-206 -172L-212 -161L-217 -149L-223 -138L-230 -127L-236 -115L-243 -105L-250 -94L-257 -83L-264 -73L-272 -62L-279 -49L-274 -33L-262 -24L-248 -21L-236 -20L-227 -15L-223 -8L-227 1L-233 11L-243 20L-252 32L-246 46L-234 50L-229 52L-240 58L-249 70L-247 86L-237 97L-226 103L-218 108L-222 117L-228 128L-232 142L-234 156L-230 170L-224 182L-214 192L-201 199L-188 204L-175 206L-162 206L-148 205L-135 202L-123 199L-110 195L-98 191L-86 185L-75 179L-63 173L-52 166L-42 159L-32 151L-22 142L-12 133L-3 124L4 114L12 103L19 92L25 81L30 69L35 57L39 45L43 32L45 20L47 7L49 -5L-224 49L-219 50L-214 49L-208 49L-203 49L-198 50L-193 51L-188 52L-183 53L-178 54L-173 55L-238 -36L-235 -39L-232 -42L-229 -45L-227 -47L-224 -45L-221 -44L-218 -42L-213 -41L-175 -196L-168 -202L-161 -207L-154 -213L-147 -218L-140 -223L-132 -226L-124 -228L-115 -229L-107 -230L-98 -230L-89 -229L-81 -228L-73 -225L-65 -222L-57 -219L-49 -215L-40 -213L-164 -143L-160 -135L-155 -128L-149 -122L-141 -117L-132 -115L-124 -113L-115 -113L-106 -113L-98 -116L-90 -119L-82 -122L-75 -127L-68 -132L-62 -138L-57 -145L-53 -152L-145 -123L-148 -121L-149 -118L-150 -116L-151 -113L-152 -110L-153 -108L-153 -104L-124 -116L-126 -114L-127 -111L-128 -108L-129 -105L-129 -102L-129 -99L-128 -96L-101 -117L-103 -114L-103 -112L-103 -109L-102 -107L-102 -104L-101 -102L-100 -99L-98 -97L-79 -127L-80 -124L-79 -121L-78 -119L-76 -116L-75 -114L-73 -111L-70 -110L49 -5L57 -11L64 -17L72 -24L78 -33L82 -42L85 -52L87 -62L87 -74L83 -85L76 -93L65 -100L54 -96L44 -90L38 -81L36 -69L37 -59L39 -49L42 -39L47 -30L53 -22L60 -14L-101 191L-99 203L-97 215L-94 226L-92 238L-90 250L-89 261L-89 273L-89 285L-90 297L-92 308L-95 320L-99 331L-103 342L-108 353L-113 363L-120 373L-127 382L-136 391L-145 399L-154 406L-164 413L-174 419L-185 424L-195 429L-206 434L-218 439L-229 443L-240 447L-252 451L-263 454L-274 458L-286 461L-298 465L-309 468L-321 471L-333 474L-344 476L-356 479L-368 482L-380 484L-391 486L-403 489L-415 491L-427 494L-439 496L-450 500L115 40L112 52L110 63L108 75L107 87L105 99L104 111L104 123L104 135L104 147L105 159L105 171L107 183L108 195L110 207L113 219L116 231L120 243L124 254L129 265L134 276L139 287L145 298L152 308L160 318L168 327L177 336L186 344L195 352L205 359L216 365L226 371L237 377L248 383L259 388L270 392L281 396L293 400L304 403L316 406L328 409L339 412L351 414L363 416L375 419L386 421L398 423L410 425L422 426L-119 -410L-110 -418L-100 -426L-91 -435L-82 -444L-72 -452L-62 -459L-51 -466L-40 -471L-28 -476L-16 -481L-4 -485L7 -488L19 -491L31 -494L44 -495L56 -496L69 -496L81 -495L94 -494L106 -492L118 -489L130 -486L142 -482L154 -478L165 -473L176 -468L187 -462L197 -455L207 -447L217 -439L226 -431L235 -422L244 -413L252 -404L259 -394L267 -384L273 -373L279 -362L284 -351L289 -340L293 -328L297 -316L300 -304L303 -292L305 -280L306 -267L307 -255L306 -243L305 -230L304 -218L301 -206L298 -194L295 -181L291 -170L287 -158L282 -146L276 -135L269 -125L262 -115L254 -105L245 -96L236 -87L227 -79L217 -70L208 -61L199 -52L190 -44L180 -35L171 -27L161 -19L151 -11L142 -2L133 6L125 16L119 28L115 40L-119 -410L-107 -410L-95 -410L-83 -411L-71 -411L-60 -411L-48 -411L-36 -409L-24 -407L-12 -404L-1 -401L10 -398L21 -394L32 -390L43 -385L54 -380L65 -375L75 -369L84 -362L94 -355L103 -347L111 -339L119 -330L127 -321L134 -311L141 -302L147 -292L152 -281L156 -270L159 -259L161 -247L163 -235L163 -223L163 -212L162 -200L160 -188L158 -176L154 -165L149 -154L143 -144L136 -135L128 -126L120 -117L110 -111L98 -108L86 -107L75 -106L-74 -437L-61 -437L-49 -437L-37 -437L-25 -437L-13 -437L-1 -437L10 -436L23 -435L34 -434L46 -432L58 -428L69 -425L81 -420L92 -416L103 -411L113 -405L124 -400L134 -393L144 -387L154 -380L164 -372L172 -364L181 -356L189 -347L196 -337L203 -328L209 -317L215 -307L220 -296L225 -285L229 -274L232 -262L234 -251L235 -239L235 -227L234 -215L232 -203L230 -191L227 -179L224 -168L220 -156L215 -145L209 -135L202 -125L195 -115L187 -106L179 -97L171 -88L163 -79L155 -69L-119 -408L-120 -397L-120 -385L-119 -374L-119 -363L-118 -352L-116 -340L-114 -329L-110 -319L-106 -308L-101 -298L-95 -288L-89 -279L-82 -269L-75 -261L-67 -252L-59 -245L-50 -238L-40 -232L-30 -226L-21 -221L-11 -215L-1 -209L7 -203L16 -197L23 -189L30 -180L36 -171L42 -162L48 -152L54 -143L312 -262L324 -260L336 -259L348 -258L361 -255L373 -252L384 -248L394 -242L403 -234L412 -225L420 -216L427 -206L433 -196L439 -185L444 -174L447 -162L448 -150L447 -138L446 -126L443 -114L439 -103L434 -92L428 -81L421 -71L413 -62L403 -55L392 -49L381 -44L369 -40L358 -37L346 -35L334 -35L322 -38L311 -43L300 -49L291 -56L282 -64L276 -74L271 -85L269 -97L268 -109L268 -121L270 -133L274 -144L281 -154L290 -162L300 -169L311 -174L322 -177L334 -178L346 -174L356 -169L366 -162L375 -154L383 -145L385 -133L382 -122L377 -110L372 -99L367 -88L367 -88L373 -99L379 -110L384 -121L387 -133L386 -146L378 -156L369 -165L358 -172L347 -178L335 -181L322 -180L310 -176L299 -170L288 -163L279 -155L271 -145L266 -134L263 -121L263 -108L264 -96L266 -83L271 -71L278 -60L287 -51L297 -44L309 -38L320 -33L333 -31L346 -31L358 -33L370 -37L382 -41L393 -46L404 -53L414 -60L424 -69L431 -79L437 -90L443 -101L447 -113L450 -125L452 -138L453 -150L452 -163L448 -175L444 -187L438 -198L431 -209L423 -219L415 -228L406 -237L396 -245L385 -251L373 -255L361 -258L349 -260L336 -261L324 -262L312 -262L54 -143L50 -153L45 -163L39 -173L33 -183L27 -192L19 -200L10 -207L0 -214L-8 -220L-18 -225L-28 -231L-37 -236L-46 -242L-55 -249L-63 -256L-71 -264L-78 -273L-84 -282L-90 -291L-96 -301L-101 -310L-105 -321L-109 -331L-112 -341L-114 -352L-115 -363L-116 -374L-117 -385L-118 -397L-119 -408L155 -69L164 -78L172 -87L180 -96L189 -105L197 -114L204 -124L211 -134L218 -144L223 -155L227 -167L231 -178L234 -190L236 -202L238 -214L239 -227L240 -239L239 -251L237 -263L234 -275L230 -287L226 -299L220 -310L214 -320L208 -331L201 -341L193 -351L185 -360L177 -369L167 -377L158 -384L147 -391L137 -398L127 -404L116 -410L105 -415L94 -420L82 -425L71 -429L59 -432L47 -435L35 -437L23 -439L11 -439L-1 -440L-13 -440L-25 -439L-37 -439L-49 -438L-61 -438L-74 -437L75 -106L87 -106L99 -106L110 -110L121 -116L130 -124L138 -133L145 -143L152 -153L157 -164L162 -175L164 -187L166 -199L167 -211L168 -223L168 -236L167 -248L165 -260L162 -272L158 -283L152 -294L146 -305L139 -315L132 -325L124 -334L115 -343L107 -351L97 -359L88 -366L78 -373L67 -379L56 -385L45 -390L34 -394L22 -398L11 -402L-0 -405L-12 -408L-23 -411L-35 -413L-47 -414L-59 -414L-72 -414L-84 -413L-96 -412L-108 -411L-119 -410L115 40L121 29L127 18L135 8L143 -0L153 -9L163 -17L172 -25L182 -33L192 -41L202 -49L211 -58L220 -67L230 -76L239 -84L248 -93L257 -102L266 -111L274 -121L282 -132L288 -143L294 -155L299 -167L303 -179L307 -191L310 -204L313 -216L315 -229L316 -242L317 -255L317 -268L316 -281L314 -294L311 -307L308 -319L304 -332L300 -344L295 -356L290 -368L283 -379L277 -390L269 -401L261 -411L253 -421L244 -431L234 -440L225 -448L214 -456L204 -464L193 -471L181 -477L170 -483L157 -487L145 -491L133 -495L120 -498L107 -500L95 -502L82 -503L69 -503L56 -503L43 -501L30 -499L18 -497L5 -493L-6 -489L-18 -485L-30 -480L-41 -474L-53 -468L-63 -461L-74 -454L-83 -445L-93 -437L-102 -428L-111 -419L-119 -410L422 426L411 422L399 419L387 416L376 413L364 411L353 408L341 405L329 402L318 399L307 395L295 392L284 388L273 383L263 379L252 373L242 368L231 362L221 356L212 349L202 342L193 335L185 327L177 319L169 310L162 301L155 292L150 282L144 271L139 261L135 250L130 239L126 228L123 217L120 205L118 194L116 182L115 170L113 159L112 147L112 135L111 123L111 111L112 100L112 88L113 76L114 64L115 52L115 40L-450 500L-438 498L-426 497L-414 495L-402 493L-391 491L-379 489L-367 487L-355 484L-343 482L-331 480L-319 477L-308 474L-296 471L-284 467L-273 464L-261 461L-250 457L-238 453L-227 449L-215 445L-204 440L-193 435L-182 429L-172 423L-161 417L-151 410L-141 403L-132 395L-123 386L-115 377L-107 367L-101 356L-96 345L-91 334L-88 322L-85 310L-83 298L-82 286L-81 273L-82 261L-83 249L-85 237L-88 225L-92 213L-96 202L-101 191L60 -14L57 -24L53 -33L50 -42L48 -51L46 -60L45 -69L45 -78L49 -85L56 -91L63 -89L68 -85L73 -78L77 -71L77 -63L77 -54L75 -44L72 -35L68 -27L62 -20L55 -13L49 -5L-70 -110L-69 -113L-70 -116L-71 -119L-72 -121L-74 -124L-76 -126L-79 -127L-98 -97L-97 -100L-97 -102L-97 -105L-97 -108L-97 -110L-98 -113L-99 -115L-101 -117L-128 -96L-126 -99L-125 -101L-124 -104L-123 -107L-123 -110L-123 -113L-124 -116L-153 -104L-150 -106L-149 -109L-147 -111L-146 -114L-145 -117L-145 -120L-145 -123L-53 -152L-60 -147L-65 -141L-71 -135L-77 -131L-84 -127L-92 -124L-100 -123L-107 -121L-115 -121L-123 -122L-130 -124L-137 -126L-144 -129L-150 -134L-156 -139L-164 -143L-40 -213L-48 -218L-55 -222L-63 -226L-72 -229L-80 -232L-89 -234L-98 -234L-107 -234L-116 -233L-124 -231L-133 -229L-141 -225L-148 -220L-155 -214L-162 -209L-168 -203L-175 -196L-213 -41L-215 -45L-218 -48L-222 -50L-227 -49L-231 -47L-234 -44L-236 -40L-238 -36L-173 55L-177 52L-182 49L-187 47L-192 46L-198 45L-203 45L-209 45L-214 46L-219 47L-224 49L49 -5L45 6L43 19L39 31L36 44L31 56L26 67L21 79L15 90L8 101L1 111L-6 121L-15 131L-24 139L-34 148L-44 156L-54 163L-65 170L-77 176L-88 181L-100 186L-112 190L-124 194L-137 196L-149 197L-162 198L-174 197L-186 195L-197 190L-207 184L-215 176L-220 165L-223 155L-223 143L-220 132L-215 120L-208 106L-219 95L-229 88L-237 80L-240 71L-237 61L-225 54L-228 42L-240 38L-244 33L-238 24L-229 15L-220 5L-213 -8L-219 -23L-233 -29L-246 -30L-258 -33L-265 -40L-269 -48L-265 -58L-259 -69L-251 -79L-244 -90L-237 -101L-230 -112L-224 -123L-217 -134L-211 -146L-205 -157L-199 -169L-194 -181L-191 -195L-193 -208L-196 -221L-199 -233L-202 -245L-202 -258L-201 -270L-199 -283L-197 -295L-193 -308L-189 -320L-184 -331L-178 -343L-172 -354L-165 -364L-157 -374L-148 -383L-138 -392L-129 -401L-119 -410Z"/></g></svg></svg>
+<div id="halo" aria-hidden="true"></div>
 
 <header>
- <a class="marca" href="#cena"><img src="/assets/marca.webp" width="133" height="200" alt=""><span><b>Thaysa Medeiros</b><small>Estética, beleza e bem-estar</small></span></a>
- <nav aria-label="Seções"><a href="#tratamentos">Tratamentos</a><a href="#thaysa">Dra. Thaysa</a><a href="#visita">Onde fica</a></nav>
- <a class="btn wa" href="https://wa.me/5562985394226">Agendar avaliação</a>
+ <a class="marca" href="#agenda"><img src="/assets/marca.webp" width="133" height="200" alt=""><h1>Thaysa Medeiros <span>Estética avançada em Goiânia</span></h1></a>
+ <fieldset class="chave" id="chave" data-js><legend class="so">Você já é paciente?</legend>
+  <label><input type="radio" name="chave" value="nova" checked><span>Primeira vez</span></label>
+  <label><input type="radio" name="chave" value="paciente"><span>Já sou paciente</span></label></fieldset>
 </header>
 
 <main>
-<section id="cena">
-<div class="palco">
+<section id="agenda" data-passo="1" aria-label="Marcar atendimento">
+ <div class="pontos" data-js></div>
 
- <div class="painel hero ativo">
-  <div class="vis">
-   <div class="foto"><img src="/assets/thaysa.webp" width="506" height="640" alt="Dra. Thaysa Medeiros"></div>
-   <div class="quadro fechada" data-forma="0" role="img" aria-label="Figura alada da logo, desenhada em um fio dourado">
-    <div class="seda"></div>
-    <svg class="asas" viewBox="0 0 1100 1460">
-     <path class="asa" d="M465 525C420 470 430 410 480 340C540 260 570 180 556 48C640 130 750 250 730 300L710 335C720 270 640 190 590 130C590 240 540 300 500 370C455 430 450 470 465 525Z"/>
-     <path class="asa" d="M508 620C520 520 590 440 700 370C800 300 890 200 942 100C980 250 990 420 930 540C850 680 660 760 528 740C640 720 780 640 850 540C920 430 935 300 930 195C870 290 760 370 680 430C590 490 540 545 508 620Z"/>
-     <path class="asa" d="M523 755C600 790 760 780 933 686C860 770 850 830 870 920C890 1000 940 1070 1033 1122C900 1135 700 1040 620 930C575 870 540 810 527 778C600 870 680 950 760 1000C830 1050 890 1080 945 1088C870 1000 835 920 832 850C832 800 845 765 865 745C760 800 620 800 523 755Z"/>
-    </svg>
-    <svg class="des" viewBox="0 0 1100 1460"><path class="fio" d="M730 482C640 505 570 570 520 640C470 715 440 775 446 810C452 860 505 868 540 900C580 940 590 1010 578 1100C573 1140 566 1175 556 1205C566 1270 568 1340 556 1415C550 1300 505 1180 455 1070C405 970 405 900 372 830C355 800 325 790 330 755C335 725 352 730 345 705C310 615 190 540 58 575C160 545 265 615 335 660C370 695 420 700 412 660C405 625 345 640 348 580C352 505 462 505 468 580C472 620 425 635 434 658C445 682 475 660 497 636"/></svg>
-   </div>
+ <div class="balcao">
+  <div class="passo" data-p="1">
+   <h2 tabindex="-1" id="p1">O que vamos cuidar hoje?</h2>
+ <div class="regioes" role="group" aria-label="Região" data-js>
+  <button type="button" data-reg="rosto" aria-pressed="true">Rosto</button><button type="button" data-reg="corpo" aria-pressed="false">Corpo</button><button type="button" data-reg="cabelo" aria-pressed="false">Cabelo</button>
+ </div>
+   <div class="denovo" hidden><button type="button" class="tecla" id="denovo"></button><button type="button" class="liso" id="limpar">Limpar</button></div>
+   <div class="folha" id="opcoes" aria-live="polite" data-js data-n="4"><button type="button">Limpeza de Pele</button><button type="button">Peeling Químico</button><button type="button">Microagulhamento</button><button type="button">Laser CO2 Fracionado</button></div>
+   <div class="linha busca" data-js><button type="button" id="buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg>Buscar procedimento</button><button type="button" class="liso" id="todos">Ver todos</button></div>
+   <div class="linha fim1"><button type="button" class="liso" id="naosei" data-js>Não sei, quero uma avaliação</button><a class="zap" data-curto href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Chamar</a></div>
   </div>
-  <p class="olho">Estética avançada em Goiânia</p>
-  <h1>Beleza natural, <em>cuidado sensível.</em></h1>
-  <p class="quem"><b>Dra. Thaysa Medeiros</b> Farmacêutica Esteta · CRF-18203</p>
-  <a class="btn wa principal" href="https://wa.me/5562985394226">Agendar avaliação</a>
-  <a class="desce" href="#rosto" data-ir="1">Toque no que quer cuidar ↓</a>
- </div>
-
- <div class="painel" id="rosto" data-reg="rosto">
-  <div class="tit"><h2>Seu <em>rosto</em></h2><p>Toque em um ponto de luz</p></div>
-  <div class="area"><div class="quadro" data-forma="1">
-   <svg class="des" viewBox="0 0 1100 1460" aria-hidden="true">
-    <path class="fio" d="M960 1400C880 1330 790 1270 770 1150C800 1080 900 1010 930 860C990 620 960 390 830 260C700 130 500 150 410 270C350 350 330 440 345 500C352 530 372 545 365 570C345 640 295 700 262 755C250 785 300 790 345 795C355 815 325 830 322 850C325 872 350 878 372 884C350 890 325 900 328 925C335 950 370 945 372 970C372 1000 340 1010 350 1045C362 1095 410 1105 470 1095C520 1090 560 1070 590 1045C545 1100 525 1150 530 1230C535 1320 470 1390 340 1420"/>
-    <path class="det" d="M385 548C430 505 500 500 560 525M398 612C425 640 470 645 510 615M420 632L405 660M448 640L444 670M478 635L488 664M322 850C340 862 360 856 372 848M430 262C520 330 650 340 700 470C750 600 660 700 700 820C740 930 860 900 880 800"/>
-    <path class="det r" d="M620 190C780 260 870 420 850 600C835 720 880 780 930 800M700 470C640 540 650 640 600 680"/>
-   </svg>
-   <button class="ponto" style="left:43%;top:28%" data-t="Toxina Botulínica"><i></i><span>Expressão</span></button>
-   <button class="ponto" style="left:53%;top:52%" data-t="Limpeza de Pele|Peeling Químico|Microagulhamento|Laser CO2 Fracionado" aria-pressed="true"><i></i><span>Pele</span></button>
-   <button class="ponto esq" style="left:32%;top:60.5%" data-t="Preenchimento Labial|Bigode Chinês"><i></i><span>Boca</span></button>
-   <button class="ponto" style="left:46%;top:73%" data-t="Harmonização Facial|Fios de PDO|Bioestimulador de Colágeno"><i></i><span>Contorno</span></button>
-  </div></div>
-  <div class="fichas" aria-live="polite"></div>
- </div>
-
- <div class="painel" id="corpo" data-reg="corpo">
-  <div class="tit"><h2>Seu <em>corpo</em></h2><p>Toque em um ponto de luz</p></div>
-  <div class="area"><div class="quadro" data-forma="2">
-   <svg class="des" viewBox="0 0 1100 1460" aria-hidden="true">
-    <path class="fio" d="M490 60C500 150 470 200 380 230C300 250 265 300 272 380C285 470 370 500 400 590C425 670 420 700 385 770C340 850 310 920 320 1020C330 1180 410 1300 430 1455C460 1470 490 1465 505 1450C510 1310 545 1190 550 1030C555 1190 590 1310 595 1450C610 1465 640 1470 670 1455C690 1300 770 1180 780 1020C790 920 760 850 715 770C680 700 675 670 700 590C730 500 815 470 828 380C835 300 800 250 720 230C630 200 600 150 610 60"/>
-    <path class="det" d="M400 290C450 320 510 320 540 290M700 290C650 320 590 320 560 290M385 470C420 540 500 545 540 480M715 470C680 540 600 545 560 480M550 820l0 26M440 940C480 990 520 1010 550 1010C580 1010 620 990 660 940"/>
-    <path class="det r" d="M272 380C230 480 215 600 180 700C160 770 120 830 100 900M828 380C870 480 885 600 920 700C940 770 980 830 1000 900"/>
-   </svg>
-   <button class="ponto" style="left:50%;top:24%" data-t="Depilação a Laser|Bioestimulador de Colágeno|Fios de PDO"><i></i><span>Colo e braços</span></button>
-   <button class="ponto" style="left:50%;top:52%" data-t="Criolipólise|Radiofrequência Corporal|Massagem Modeladora" aria-pressed="true"><i></i><span>Abdômen</span></button>
-   <button class="ponto esq" style="left:37%;top:74%" data-t="PEIM para Vasinhos|Drenagem Linfática|Massagem Modeladora|Depilação a Laser"><i></i><span>Pernas</span></button>
-  </div></div>
-  <div class="fichas" aria-live="polite"></div>
- </div>
-
- <div class="painel" id="cabelo" data-reg="cabelo">
-  <div class="tit"><h2>Seu <em>cabelo</em></h2><p>Toque no ponto de luz</p></div>
-  <div class="area"><div class="quadro" data-forma="3">
-   <svg class="des" viewBox="0 0 1100 1460" aria-hidden="true">
-    <path class="fio" d="M230 1360C420 1220 150 1050 260 860C380 660 190 430 330 240C440 90 690 70 810 220C950 400 780 640 890 840C1000 1040 780 1200 940 1390C760 1290 840 1080 740 900C630 700 800 500 660 300C610 220 530 180 500 260C470 420 330 500 370 700C410 890 290 1010 400 1160C480 1270 430 1350 370 1420"/>
-    <path class="det" d="M500 260C560 330 640 370 660 480C680 600 630 710 540 750C470 750 420 690 400 610M555 750C560 830 540 880 480 930M640 700C640 800 660 860 720 900M470 520C495 540 525 540 548 520M575 520C598 535 622 532 640 512M520 660C545 675 575 672 595 655"/>
-    <path class="det r" d="M520 150C360 260 300 420 320 560C340 720 210 800 180 960M600 150C780 230 760 440 800 560C850 720 960 740 970 900M760 920C700 1080 800 1180 760 1320M300 900C380 1060 220 1160 300 1280"/>
-   </svg>
-   <button class="ponto" style="left:52%;top:13%" data-t="Terapia Capilar" aria-pressed="true"><i></i><span>Couro cabeludo</span></button>
-  </div></div>
-  <div class="fichas" aria-live="polite"></div>
- </div>
-
- <div class="painel" id="assinatura">
-  <div class="tit"><h2>Agora é a <em>sua vez</em></h2><p>A indicação é definida na avaliação</p></div>
-  <div class="area"><div class="quadro" data-forma="4" role="img" aria-label="Assinatura: sua avaliação">
-   <svg class="des" viewBox="0 0 1100 1460" aria-hidden="true">
-    <path class="fio" d="M145 557C210 566 274 538 320 502C339 469 365 411 381 373C381 411 423 428 423 467C423 505 365 514 342 492C375 518 429 511 455 502C478 469 491 411 500 373C487 424 465 502 507 502C543 502 565 431 578 373C565 424 545 502 587 502C607 502 620 485 633 502C651 444 703 366 754 382C713 353 651 415 651 469C651 531 728 502 749 379C736 437 716 502 758 502C774 502 787 489 797 502C935 419 927 584 706 612C504 635 118 621 67 842C76 851 85 851 85 851C99 809 137 753 175 765C144 744 99 788 99 827C99 872 155 851 170 762C161 804 146 851 176 851C188 851 198 842 205 851C217 827 226 781 245 762C273 767 231 851 268 851C302 851 320 804 313 762C311 786 332 792 355 776C367 771 381 762 402 765C372 744 327 788 327 827C327 872 383 851 397 762C388 804 374 851 405 851C417 851 426 842 432 851C470 813 512 715 494 682C465 652 447 753 453 804C458 844 482 860 512 851C529 827 538 786 545 757C536 795 517 851 550 851C564 851 573 839 583 851C597 809 635 753 672 765C641 744 597 788 597 827C597 872 653 851 667 762C658 804 644 851 674 851C686 851 695 842 703 851C712 809 745 771 777 786C782 800 768 812 761 800C756 786 709 790 709 837C709 877 756 877 792 851C806 809 843 753 880 765C850 744 806 788 806 827C806 872 862 851 876 762C866 804 853 851 883 851C895 851 904 842 912 851C921 809 953 771 981 781C939 774 916 851 951 851C991 851 1007 781 965 781C972 800 993 804 1016 790C1058 802 1047 879 854 980C633 1035 320 952 173 1026C348 1008 633 1035 780 1081"/>
-    <g transform="translate(550 750) scale(0.92) translate(-550 -790)"><path class="det" style="stroke-width:12" d="M558 760l5 -12"/><path class="det" style="stroke-width:10" d="M844 767c14 -30 30 6 56 -18"/><path class="det" style="stroke-width:10" d="M754 900c-4 16 -8 18 -2 20c22 -2 18 30 -14 24"/></g>
-   </svg>
-  </div></div>
-  <p class="nota">Não sabe qual escolher? Tudo bem, mande a mensagem assim mesmo.</p>
- </div>
-
- <svg class="vivo" viewBox="0 0 1100 1460" aria-hidden="true"><path class="sombra" style="stroke:#E6A7B8;stroke-width:5;opacity:.6" transform="translate(12 14)"/><path class="fio"/><circle class="pena" r="16" style="fill:#FFFCFA;stroke:#E0BF79;stroke-width:10;opacity:0"/></svg>
- <div class="marcas" aria-label="Partes do desenho"><button type="button" data-ir="1">Rosto</button><button type="button" data-ir="2">Corpo</button><button type="button" data-ir="3">Cabelo</button></div>
- <div class="envio">
-  <p class="balao"><small>Sua mensagem</small><span class="msg">Olá! Gostaria de agendar uma avaliação.</span></p>
-  <a class="btn wa" href="https://wa.me/5562985394226">Enviar no WhatsApp</a>
- </div>
-</div>
-</section>
-
-<section class="faixa" id="avaliacao"><div class="sec">
- <div class="cab"><p class="olho">Como funciona</p><h2>Sua avaliação em <em>3 passos</em></h2></div>
- <ol class="passos">
-  <li><b>1</b><div><h3>Você chama no WhatsApp</h3><p>A mensagem já vai escrita, com o que você quer cuidar.</p></div></li>
-  <li><b>2</b><div><h3>Avaliação individual</h3><p>A responsável técnica analisa a sua necessidade e os seus objetivos.</p></div></li>
-  <li><b>3</b><div><h3>Protocolo explicado</h3><p>Procedimento e condução são definidos e esclarecidos antes de começar.</p></div></li>
- </ol>
-</div></section>
-
-<section class="sec" id="tratamentos">
- <div class="cab"><p class="olho">Tratamentos</p><h2>Por região, <em>no seu tempo</em></h2></div>
- <div class="abas" role="tablist" aria-label="Região"><button role="tab" type="button">Rosto</button><button role="tab" type="button">Corpo</button><button role="tab" type="button">Cabelo</button></div>
- <div class="lista" data-reg="rosto"><h3>Rosto</h3><ul>
-  <li><div><strong>Limpeza de Pele</strong><p>Cuidado facial que pode integrar um protocolo.</p></div></li>
-  <li><div><strong>Peeling Químico</strong><p>Renovação da pele, com indicação individual.</p></div></li>
-  <li><div><strong>Microagulhamento</strong><p>Pode ser associado ao Drug Delivery.</p></div></li>
-  <li><div><strong>Laser CO2 Fracionado</strong><p>Voltado à textura, às marcas e à renovação da pele.</p></div></li>
-  <li><div><strong>Harmonização Facial</strong><p>Equilíbrio entre os traços, com naturalidade.</p></div></li>
-  <li><div><strong>Toxina Botulínica</strong><p>Áreas, produto e técnica definidos caso a caso.</p></div></li>
-  <li><div><strong>Bigode Chinês</strong><p>Preenchimento do sulco nasogeniano.</p></div></li>
-  <li><div><strong>Preenchimento Labial</strong><p>Conforme os seus objetivos e o formato dos lábios.</p></div></li>
-  <li><div><strong>Bioestimulador de Colágeno</strong><p>Injetável que estimula o colágeno. Rosto e corpo.</p></div></li>
-  <li><div><strong>Fios de PDO</strong><p>Fios absorvíveis para sustentação. Rosto e corpo.</p></div></li>
- </ul></div>
- <div class="lista" data-reg="corpo"><h3>Corpo</h3><ul>
-  <li><div><strong>PEIM para Vasinhos</strong><p>Procedimento injetável para microvasos.</p></div></li>
-  <li><div><strong>Drenagem Linfática</strong><p>Massagem suave que estimula o sistema linfático.</p></div></li>
-  <li><div><strong>Massagem Modeladora</strong><p>Técnica manual vigorosa voltada ao contorno.</p></div></li>
-  <li><div><strong>Criolipólise</strong><p>Resfriamento controlado em gordura localizada.</p></div></li>
-  <li><div><strong>Radiofrequência Corporal</strong><p>Aquecimento profundo, voltado à firmeza da pele.</p></div></li>
-  <li><div><strong>Depilação a Laser</strong><p>Área e protocolo esclarecidos antes do procedimento.</p></div></li>
- </ul></div>
- <div class="lista" data-reg="cabelo"><h3>Cabelo</h3><ul>
-  <li><div><strong>Terapia Capilar</strong><p>Cuidado do couro cabeludo. Pode envolver alta frequência, LED e mesoterapia.</p></div></li>
- </ul></div>
- <p class="rodape-lista">Indicação e protocolo são definidos na avaliação.</p>
-</section>
-
-<section class="faixa" id="thaysa"><div class="sec sobre">
- <div class="foto"><img src="/assets/thaysa.webp" width="506" height="640" loading="lazy" alt="Retrato da Dra. Thaysa Medeiros"></div>
- <div><p class="olho">Quem cuida de você</p><h2>Dra. Thaysa <em>Medeiros</em></h2>
- <p>Os protocolos da clínica são conduzidos por Thaysa, com foco em naturalidade, técnica e bem-estar. Cada um é definido depois de uma avaliação individual.</p>
- <span class="crf">Farmacêutica Esteta · CRF-18203</span></div>
-</div></section>
-
-<section class="sec" id="depoimentos">
- <div class="cab"><p class="olho">Avaliações no Google</p><h2>Na voz de quem <em>já foi</em></h2></div>
- <div class="nomes" role="tablist" aria-label="Paciente"><button role="tab" type="button">Mirian</button><button role="tab" type="button">Eloisa</button><button role="tab" type="button">Geovana</button></div>
- <div class="vozes">
-  <blockquote class="voz on"><p>“Atendimento impecável e resultado acima das expectativas! A Dra. Thaysa é extremamente profissional e cuidadosa em cada detalhe. Ambiente acolhedor e muito bem estruturado. Super recomendo!”</p><footer>Mirian, no Google</footer></blockquote>
-  <blockquote class="voz"><p>“Ótima clínica! A Dra. Thaysa transmite muita confiança e segurança. Os procedimentos são realizados com muito cuidado e profissionalismo. Saí completamente satisfeita e já marquei o retorno!”</p><footer>Eloisa, no Google</footer></blockquote>
-  <blockquote class="voz"><p>“Profissional incrível! Muito dedicada, atenciosa e com um conhecimento técnico impressionante. Os resultados foram maravilhosos e o espaço é lindo. Já indiquei para várias amigas e todas adoraram!”</p><footer>Geovana, no Google</footer></blockquote>
- </div>
-</section>
-
-<section class="faixa" id="visita"><div class="sec visita">
- <div>
-  <div class="cab"><p class="olho">Onde fica</p><h2>Parque Atheneu, <em>Goiânia</em></h2></div>
-  <div class="local">
-   <div class="mapa"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path style="stroke:#fff;stroke-width:12" d="M-10 40L410 10M-10 118L410 128M70 -10L110 160M300 -10L270 160"/><path d="M-10 90C80 30 130 140 200 62"/><path style="fill:#C89B45;stroke:#FFFCFA" d="M200 64c-10-13-17-21-17-30a17 17 0 0 1 34 0c0 9-7 17-17 30z"/><circle cx="200" cy="34" r="5" style="fill:#FFFCFA"/></svg><button type="button">Ver o mapa aqui</button></div>
-   <address>Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3<br>Goiânia, GO · 74893-020</address>
-   <p class="horas"><b>Terça a sábado, das 8h às 18h.</b><br>Domingo e segunda: fechado.</p>
-   <a class="rota" href="https://www.google.com/maps/search/?api=1&amp;query=Thaysa+Medeiros+Est%C3%A9tica+Beleza+e+Bem-estar+Goi%C3%A2nia+GO" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+  <div class="passo" data-p="2" hidden>
+   <button type="button" class="troca" data-volta="1"></button>
+   <h2 tabindex="-1" id="p2">Quando fica bom?</h2>
+   <div class="dias" id="dias"></div>
+   <p class="aviso">É a sua preferência. A clínica confirma o horário no WhatsApp.</p>
+   <div class="linha"><button type="button" class="liso" id="qualquer">Qualquer dia</button><a class="zap" data-curto href="https://wa.me/5562985394226">Enviar assim</a></div>
+  </div>
+  <div class="passo" data-p="3" hidden>
+   <h2 tabindex="-1" id="p3">Sua mensagem está pronta</h2>
+   <p class="mensagem" id="mensagem"></p>
+   <div class="ar"></div>
+   <div class="envia"><a class="zap grande" id="enviar" href="https://wa.me/5562985394226">Enviar no WhatsApp</a>
+   <p class="aviso">Toque no que quiser trocar. A clínica confirma o horário.</p></div>
   </div>
  </div>
- <div>
-  <div class="cab"><p class="olho">Antes de marcar</p><h2>Perguntas <em>rápidas</em></h2></div>
-  <details><summary>Preciso de avaliação?</summary><p>Sim. A avaliação vem antes de qualquer protocolo, para definir o cuidado de acordo com você.</p></details>
-  <details><summary>Onde fica a clínica?</summary><p>Na Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3, em Goiânia.</p></details>
-  <details><summary>Quando atende?</summary><p>De terça a sábado, das 8h às 18h. Domingo e segunda a clínica fecha.</p></details>
- </div>
-</div></section>
+ <p class="so" aria-live="polite" id="fala"></p>
+</section>
 
-<section id="fim">
- <h2>Sua avaliação começa <em>com uma mensagem</em></h2>
- <p class="balao"><small>Sua mensagem</small><span class="msg">Olá! Gostaria de agendar uma avaliação.</span></p>
- <a class="btn wa" href="https://wa.me/5562985394226">Agendar pelo WhatsApp</a>
- <div class="fim-pe"><span>Thaysa Medeiros · (62) 98539-4226</span><a href="https://www.instagram.com/clinicathaysamedeiros/" target="_blank" rel="noopener">@clinicathaysamedeiros</a><a href="https://narcizotech.com.br" target="_blank" rel="noopener">Desenvolvido por Narcizo Tech</a></div>
+<script>try{const g=JSON.parse(localStorage.getItem("thaysa"));if(g&&g.proc){document.querySelector(".denovo").hidden=false;document.getElementById("denovo").textContent="De novo: "+g.proc+"?";document.getElementById("p1").textContent="Bom te ver de novo"}}catch(e){}</script>
+<section id="lista" class="depois" aria-label="Todos os procedimentos">
+ <div class="topo-lista"><label class="so" for="q">Buscar procedimento</label><input id="q" type="search" placeholder="Buscar procedimento" autocomplete="off" enterkeyhint="search"><button type="button" id="fechar">Fechar</button></div>
+ <div class="rolo">
+ <div data-g="rosto"><h3>Rosto</h3><ul>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Limpeza%20de%20Pele." data-p="pele" data-k="limpesa cravos poros facial"><b>Limpeza de Pele</b><span>Cuidado facial que pode integrar um protocolo.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Peeling%20Qu%C3%ADmico." data-p="pele" data-k="pilling manchas"><b>Peeling Químico</b><span>Renovação da pele, com indicação individual.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Microagulhamento." data-p="pele" data-k="micro agulhamento agulhas drug delivery dermaroller"><b>Microagulhamento</b><span>Pode ser associado ao Drug Delivery.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Laser%20CO2%20Fracionado." data-p="pele" data-k="co2 cicatriz acne marcas"><b>Laser CO2 Fracionado</b><span>Voltado à textura, às marcas e à renovação da pele.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Harmoniza%C3%A7%C3%A3o%20Facial." data-p="contorno" data-k="hof harmonizacao orofacial"><b>Harmonização Facial</b><span>Equilíbrio entre os traços, com naturalidade.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Toxina%20Botul%C3%ADnica." data-p="expressao" data-k="botox rugas testa"><b>Toxina Botulínica</b><span>Áreas, produto e técnica definidos caso a caso.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Bigode%20Chin%C3%AAs." data-p="boca" data-k="nasogeniano sulco preenchimento"><b>Bigode Chinês</b><span>Preenchimento do sulco nasogeniano.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Preenchimento%20Labial." data-p="boca" data-k="labios boca"><b>Preenchimento Labial</b><span>Conforme os seus objetivos e o formato dos lábios.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Bioestimulador%20de%20Col%C3%A1geno." data-p="contorno colo" data-k="bio estimulador sculptra radiesse"><b>Bioestimulador de Colágeno</b><span>Injetável que estimula o colágeno. Rosto e corpo.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Fios%20de%20PDO." data-p="contorno colo" data-k="lifting sustentacao"><b>Fios de PDO</b><span>Fios absorvíveis para sustentação. Rosto e corpo.</span></a></li>
+ </ul></div>
+ <div data-g="corpo"><h3>Corpo</h3><ul>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20PEIM%20para%20Vasinhos." data-p="pernas" data-k="varizes microvasos secar vasos"><b>PEIM para Vasinhos</b><span>Procedimento injetável para microvasos.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Drenagem%20Linf%C3%A1tica." data-p="pernas" data-k="massagem inchaco retencao"><b>Drenagem Linfática</b><span>Massagem suave que estimula o sistema linfático.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Massagem%20Modeladora." data-p="abdomen pernas" data-k="modelagem"><b>Massagem Modeladora</b><span>Técnica manual vigorosa voltada ao contorno.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Criolip%C3%B3lise." data-p="abdomen" data-k="crio lipo gordura congelar"><b>Criolipólise</b><span>Resfriamento controlado em gordura localizada.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Radiofrequ%C3%AAncia%20Corporal." data-p="abdomen" data-k="radio frequencia flacidez celulite"><b>Radiofrequência Corporal</b><span>Aquecimento profundo, voltado à firmeza da pele.</span></a></li>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Depila%C3%A7%C3%A3o%20a%20Laser." data-p="colo pernas" data-k="pelos epilacao"><b>Depilação a Laser</b><span>Área e protocolo esclarecidos antes do procedimento.</span></a></li>
+ </ul></div>
+ <div data-g="cabelo"><h3>Cabelo</h3><ul>
+  <li><a href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%3A%20Terapia%20Capilar." data-p="couro" data-k="cabelo queda calvicie mesoterapia led"><b>Terapia Capilar</b><span>Cuidado do couro cabeludo. Pode envolver alta frequência, LED e mesoterapia.</span></a></li>
+ </ul></div>
+ <p id="nada" hidden>Não encontrei esse nome aqui. <button type="button" id="nada-av">Quero uma avaliação</button></p>
+ <p class="nota">Indicação e protocolo são definidos na avaliação.</p>
+ </div>
+</section>
+
+<section id="agora" data-real data-cena="agora">
+ <p class="estado" id="estado">Terça a sábado, das 8h às 18h</p>
+ <div><address>Avenida Parque Atheneu,<br>Qd. 07, Lt. 23, Unidade 301,<br>Sala 3, Goiânia</address>
+ <a class="rota" href="https://www.google.com/maps/search/?api=1&amp;query=Thaysa+Medeiros+Est%C3%A9tica+Beleza+e+Bem-estar+Goi%C3%A2nia+GO" target="_blank" rel="noopener">Como chegar</a></div>
+</section>
+
+<section id="avaliacao" class="depois" data-luz="noite" data-cena="avaliacao" aria-labelledby="t-av">
+ <h2 class="so" id="t-av">O que acontece na avaliação</h2>
+ <p><b>Você manda a mensagem.</b> Ela já vai escrita, com o que você quer cuidar.</p>
+ <p><b>A avaliação é só sua.</b> Thaysa analisa a sua necessidade e os seus objetivos.</p>
+ <p><b>Tudo é explicado antes.</b> O protocolo só começa depois que você entende cada etapa.</p>
+</section>
+
+<section id="thaysa" class="depois" data-real data-cena="thaysa" aria-labelledby="t-th">
+ <svg class="fios atras" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M930 455C1060 475 1083 545 1073.5 665S1050 857 1000 875"/><path pathLength="1" d="M930 458C1060 478 1084.8 548 1075.6 668S1050 860 1000 876.8"/><path pathLength="1" d="M930 463C1060 483 1087.8 553 1079.1 673S1050 865 1000 879.8"/><path pathLength="1" d="M930 470C1060 490 1092 560 1084 680S1050 872 1000 884"/><path pathLength="1" d="M930 476C1060 496 1095.6 566 1088.2 686S1050 878 1000 887.6"/><path pathLength="1" d="M930 484C1060 504 1100.4 574 1093.8 694S1050 886 1000 892.4"/><path pathLength="1" d="M930 485C1060 505 1101 575 1094.5 695S1050 887 1000 893"/></svg>
+ <figure><img src="/assets/thaysa.webp" width="506" height="640" loading="lazy" decoding="async" alt="Dra. Thaysa Medeiros"><span class="gigante dentro" aria-hidden="true">Thaysa</span></figure>
+ <svg class="fios frente" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1000 875C840 910 640 905 430 934.5S120 970 -60 902.5"/><path pathLength="1" d="M1000 876.8C840 913 640 902 430 936.6S120 973 -60 907"/><path pathLength="1" d="M1000 879.8C840 918 640 897 430 940.1S120 978 -60 914.5"/><path pathLength="1" d="M1000 884C840 925 640 890 430 945S120 985 -60 925"/><path pathLength="1" d="M1000 887.6C840 931 640 884 430 949.2S120 991 -60 934"/><path pathLength="1" d="M1000 892.4C840 939 640 876 430 954.8S120 999 -60 946"/><path pathLength="1" d="M1000 893C840 940 640 875 430 955.5S120 1000 -60 947.5"/></svg>
+ <span class="gigante" aria-hidden="true">Thaysa</span>
+ <div class="quem"><h2 id="t-th" data-pouso>Dra. Thaysa Medeiros</h2>
+ <p class="crf">Farmacêutica Esteta · CRF-18203</p>
+ <p>É ela quem conduz os protocolos da clínica, com foco em naturalidade, técnica e bem-estar. Cada um é definido depois de uma avaliação individual.</p></div>
+</section>
+
+<!-- RESULTADOS REAIS: lugar previsto. Só entra com autorização por escrito das pacientes. -->
+
+<section id="vozes" class="depois" data-luz="tarde" data-cena="vozes" aria-labelledby="t-vo">
+ <div class="palco"><h2 id="t-vo">Na voz de quem já foi</h2>
+ <blockquote><p>Atendimento impecável e resultado acima das expectativas! A Dra. Thaysa é <b>extremamente profissional e cuidadosa em cada detalhe.</b> Ambiente acolhedor e muito bem estruturado. Super recomendo!</p><footer>Mirian, no Google</footer></blockquote>
+ <blockquote><p>Ótima clínica! A Dra. Thaysa <b>transmite muita confiança e segurança.</b> Os procedimentos são realizados com muito cuidado e profissionalismo. Saí completamente satisfeita e já marquei o retorno!</p><footer>Eloisa, no Google</footer></blockquote>
+ <blockquote><p>Profissional incrível! <b>Muito dedicada, atenciosa e com um conhecimento técnico impressionante.</b> Os resultados foram maravilhosos e o espaço é lindo. Já indiquei para várias amigas e todas adoraram!</p><footer>Geovana, no Google</footer></blockquote></div>
+</section>
+
+<section id="perguntas" class="depois" data-real data-cena="perguntas" aria-label="Perguntas">
+ <details><summary>Preciso de avaliação?</summary><p>Sim. Ela vem antes de qualquer protocolo.</p></details>
+ <details><summary>Onde fica?</summary><p>No Parque Atheneu, em Goiânia: Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3.</p></details>
+ <details><summary>Quando atende?</summary><p>De terça a sábado, das 8h às 18h. Domingo e segunda a clínica fecha.</p></details>
+</section>
+
+<section id="fim" class="depois" data-real data-cena="mapa" aria-labelledby="t-fim">
+ <div class="mapa" role="img" aria-label="Mapa desenhado: a clínica fica na Avenida Parque Atheneu">
+  <svg viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="av" pathLength="1" d="M-20 626C220 586 330 506 500 482S860 426 1020 286"/><path class="av" pathLength="1" d="M-20 633C220 593 330 513 500 489S860 433 1020 293"/><path class="av" pathLength="1" d="M-20 640C220 600 330 520 500 496S860 440 1020 300"/><path class="av" pathLength="1" d="M-20 647C220 607 330 527 500 503S860 447 1020 307"/><path class="av" pathLength="1" d="M-20 654C220 614 330 534 500 510S860 454 1020 314"/><path pathLength="1" d="M-66 -20C-36 260 24 480 54 820"/><path pathLength="1" d="M-60 -20C-30 260 30 480 60 820"/><path pathLength="1" d="M-54 -20C-24 260 36 480 66 820"/><path pathLength="1" d="M84 -20C114 260 154 480 184 820"/><path pathLength="1" d="M90 -20C120 260 160 480 190 820"/><path pathLength="1" d="M96 -20C126 260 166 480 196 820"/><path pathLength="1" d="M244 -20C274 260 294 480 324 820"/><path pathLength="1" d="M250 -20C280 260 300 480 330 820"/><path pathLength="1" d="M256 -20C286 260 306 480 336 820"/><path pathLength="1" d="M634 -20C664 260 664 480 694 820"/><path pathLength="1" d="M640 -20C670 260 670 480 700 820"/><path pathLength="1" d="M646 -20C676 260 676 480 706 820"/><path pathLength="1" d="M784 -20C814 260 834 480 864 820"/><path pathLength="1" d="M790 -20C820 260 840 480 870 820"/><path pathLength="1" d="M796 -20C826 260 846 480 876 820"/><path pathLength="1" d="M-20 54C300 84 640 -6 1020 14"/><path pathLength="1" d="M-20 60C300 90 640 0 1020 20"/><path pathLength="1" d="M-20 66C300 96 640 6 1020 26"/><path pathLength="1" d="M-20 184C300 214 640 104 1020 124"/><path pathLength="1" d="M-20 190C300 220 640 110 1020 130"/><path pathLength="1" d="M-20 196C300 226 640 116 1020 136"/><path pathLength="1" d="M-20 324C300 354 640 224 1020 244"/><path pathLength="1" d="M-20 330C300 360 640 230 1020 250"/><path pathLength="1" d="M-20 336C300 366 640 236 1020 256"/><path pathLength="1" d="M-20 774C300 734 700 684 1020 554"/><path pathLength="1" d="M-20 780C300 740 700 690 1020 560"/><path pathLength="1" d="M-20 786C300 746 700 696 1020 566"/><path pathLength="1" d="M494 496C464 380 514 200 464 -20"/><path pathLength="1" d="M500 496C470 380 520 200 470 -20"/><path pathLength="1" d="M506 496C476 380 526 200 476 -20"/></svg><i id="alfinete"></i><span class="rua">Avenida Parque Atheneu</span></div>
+ <div class="fecho">
+  <h2 id="t-fim">A clínica espera você</h2>
+  <p class="resumo" id="resumo">Olá! Quero agendar uma avaliação.</p>
+  <a class="zap grande" href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Enviar no WhatsApp</a>
+  <address>Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3, Goiânia, GO, <span class="nq">74893-020.</span> <span>Terça a sábado, das 8h às 18h.</span></address>
+ </div>
 </section>
 </main>
-<a class="btn wa fixo" href="https://wa.me/5562985394226">Agendar avaliação</a>
+<footer class="pe"><span>Thaysa Medeiros · (62) 98539-4226</span><a href="https://www.instagram.com/clinicathaysamedeiros/" target="_blank" rel="noopener">Instagram</a><a href="https://narcizotech.com.br" target="_blank" rel="noopener">Desenvolvido por Narcizo Tech</a></footer>
+<div id="barra" hidden><button type="button" id="barra-ir"></button><a class="zap" data-curto href="https://wa.me/5562985394226">Enviar</a></div>
+<script>/* formas do fio: traços por pontos. "|" levanta a pena, ">" faz canto sem levantar, "~" pena leve */
+const FORMAS={
+rosto:'420,150 368,200 336,262 326,322 333,362 337,390 322,425 294,476 262,524 252,545 266,564 298,570 313,582 304,604 284,626 281,640 306,650 288,664 284,682 300,700 318,712 306,738 302,770 322,802 366,816 430,806 500,770 556,716 590,650 604,590|'+
+'~306,650 334,648 362,656|~291,556 304,543 318,551|~360,382 402,350 456,344 506,364|372,440 396,462 432,468 468,455 492,430|~392,462 384,482|~415,469 411,491|~440,468 443,490|~464,457 474,476|'+
+'604,590 632,560 640,516 618,492 596,510 600,548 616,580|'+
+'440,804 456,870 452,940 418,1010 340,1066 210,1110 60,1140|'+
+'676,640 668,740 684,850 740,950 850,1020 1010,1060|'+
+'420,150 500,84 620,52 750,84 850,180 890,310 860,440 780,530 700,600 676,640|'+
+'~420,150 520,150 640,196 720,290 726,400 680,470 632,480|~470,120 610,126 740,196 806,310 790,430 720,520|~420,152 430,240 480,320 570,380 610,440|'+
+'~890,310 980,330 1040,420 1010,520 920,560 850,520 846,440 910,400 970,440 950,500',
+corpo:'560,0 552,50 530,84 480,108 410,128 352,150 326,196 340,262 372,336 398,404 404,470 384,536 350,610 318,700 288,810 246,930 180,1050 80,1160 -40,1230|'+
+'640,0 640,56 664,96 724,122 784,140 816,184 808,250 774,322 736,392 720,462 738,530 784,606 832,690 884,800 960,910 1070,1010 1220,1080 1360,1100|'+
+'816,184 862,268 880,370 858,470 806,548 752,604|~752,604 730,622 716,612|'+
+'352,150 296,240 262,350 262,460 290,560 316,650|~316,650 322,676 338,680|'+
+'~326,196 400,262 480,296 560,300 650,290 740,250 816,184|~398,404 480,440 560,452 640,440 736,392|'+
+'~404,470 470,500 560,508 650,500 720,462|~420,484 430,600 416,740 370,890 290,1030 170,1150 60,1230|~480,502 506,640 510,800 474,960 400,1100 300,1210|~540,508 580,640 616,800 620,970 580,1120 520,1230|~590,508 650,640 716,790 760,940 780,1080 770,1200|~640,500 710,620 790,750 870,880 980,1010 1110,1110 1260,1160|~690,484 760,600 840,720 930,850 1050,960 1200,1030',
+cabelo:'330,190 288,236 266,290 262,340 268,372 256,404 230,452 208,486 200,502 214,518 240,522 252,532 244,552 228,570 226,582 248,592 232,604 230,620 246,634 260,644 250,668 250,694 270,718 308,726 364,714 420,684 464,640 490,590|'+
+'~248,592 272,590 296,596|~234,511 246,500 258,507|~290,372 326,344 370,340 410,358|300,424 322,444 352,448 382,436 402,414|~320,446 313,464|~340,449 338,468|~362,446 367,464|'+
+'372,716 384,780 372,850 320,910 220,950|'+
+'330,190 410,110 530,84 650,130 730,230 780,360 860,460 980,500 1110,480 1230,500|'+
+'330,190 440,170 560,220 620,330 660,460 740,570 870,630 1010,620 1150,650|'+
+'~350,180 480,130 600,180 680,290 730,410 820,510 940,560 1080,550 1200,580|'+
+'~340,196 430,220 520,300 560,420 590,540 660,650 780,730 920,740 1060,770|'+
+'~350,200 400,270 470,350 500,460 510,590 560,710 660,810 790,850 930,870|'+
+'490,590 480,700 520,820 610,920 740,960 880,970|~560,560 570,690 630,800 740,880|~700,600 790,690 900,700 1020,700',
+borboleta:'730,482 600,556 505,676 446,806 474,862 546,905 588,1010 580,1110 556,1205|'+
+'58,575 130,562 232,606 322,690 340,740 330,776 384,840 420,960 498,1140 552,1290 556,1415|'+
+'497,636 462,662 434,644 446,610 468,580 440,532 392,528 352,566 366,622 410,650 402,686 340,662|'+
+'465,525 432,462 462,370 530,262 562,150 556,48>556,48 640,130 716,232 724,300 710,335|'+
+'508,620 548,508 650,398 780,320 880,222 942,100>942,100 972,290 944,500 846,660 700,732 528,740|'+
+'~512,612 566,512 672,424 800,344 890,252 931,195 928,360 890,500 800,620 660,712 540,738|'+
+'523,755 640,788 800,764 933,686>933,686 868,790 872,920 936,1046 1033,1122>1033,1122 850,1092 690,990 590,870 527,778|'+
+'~533,790 640,900 780,1010 940,1086 852,960 834,850 862,748'};
+const NP=560;
+function amostra(txt){
+ const tr=[];let hop=1;
+ for(const g of txt.split('|')){for(const s0 of g.split('>')){const leve=s0[0]==='~',P=s0.replace('~','').split(' ').map(p=>p.split(',').map(Number)),o=[];
+  for(let i=0;i<P.length-1;i++){const a=P[i-1]||P[i],b=P[i],c=P[i+1],d=P[i+2]||c;for(let k=0;k<14;k++){const t=k/14,q=t*t,r=q*t,f=j=>.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*q+(3*b[j]-a[j]-3*c[j]+d[j])*r);o.push([f(0),f(1)])}}
+  o.push(P[P.length-1]);let L=0;const ac=o.map((p,i)=>L+=i?Math.hypot(p[0]-o[i-1][0],p[1]-o[i-1][1]):0);tr.push({o,ac,L,leve})}}
+ const min=7,T=tr.reduce((s,t)=>s+t.L,0),livre=NP-min*tr.length;let usados=0,ac=0;
+ const X=[],Y=[],W=[];
+ tr.forEach((t,ti)=>{ac+=t.L;const ate=ti===tr.length-1?NP:Math.round(ac/T*livre)+min*(ti+1),n=ate-usados;usados=ate;let j=0;
+  for(let k=0;k<n;k++){const u=k/(n-1),d=u*t.L;while(j<t.ac.length-2&&t.ac[j+1]<d)j++;const v=(d-t.ac[j])/((t.ac[j+1]-t.ac[j])||1),a=t.o[j],b=t.o[j+1];X.push(a[0]+(b[0]-a[0])*v);Y.push(a[1]+(b[1]-a[1])*v);
+   const ang=Math.atan2(b[1]-a[1],b[0]-a[0]);W.push((t.leve?.5:1)*Math.pow(Math.sin(Math.PI*u),.45)*(.38+.62*Math.abs(Math.sin(ang+.6))))}});
+ const x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y),h=y1-y0,cx=(x0+x1)/2,cy=(y0+y1)/2;
+ return{x:X.map(v=>(v-cx)/h*1000),y:Y.map(v=>(v-cy)/h*1000),w:W,n:(x,y)=>[(x-cx)/h*1000,(y-cy)/h*1000]};
+}
+/* contorno da linha com pena de largura variável */
+function contorno(x,y,w,e,macio){
+ let a='',b='';if(macio){const L=[],R=[];for(let i=0;i<NP;i++){const p=i?i-1:0,n=i<NP-1?i+1:i,dx=x[n]-x[p],dy=y[n]-y[p],m=w[i]*e/2/(Math.hypot(dx,dy)||1);L.push([x[i]-dy*m,y[i]+dx*m]);R.unshift([x[i]+dy*m,y[i]-dx*m])}
+  const q=L.concat(R),f=v=>v.toFixed(1);a='M'+f(q[0][0])+' '+f(q[0][1]);for(let i=1;i<q.length-1;i++)a+='Q'+f(q[i][0])+' '+f(q[i][1])+' '+f((q[i][0]+q[i+1][0])/2)+' '+f((q[i][1]+q[i+1][1])/2);return a+'Z'}
+ for(let i=0;i<NP;i++){const p=i?i-1:0,n=i<NP-1?i+1:i;let dx=x[n]-x[p],dy=y[n]-y[p];const l=Math.hypot(dx,dy)||1,m=w[i]*e/2/l;dx*=m;dy*=m;
+  a+=(i?'L':'M')+(x[i]-dy).toFixed(1)+' '+(y[i]+dx).toFixed(1);b='L'+(x[i]+dy).toFixed(1)+' '+(y[i]-dx).toFixed(1)+b}
+ return a+b+'Z';
+}
 
-<script src="/assets/gsap.min.js"></script>
-<script src="/assets/ScrollTrigger.min.js"></script>
-<script>
-(()=>{
+const liga=async()=>{
+/* a partida vai em pedaços curtos, para o toque nunca esperar */
+const respiro=()=>new Promise(r=>setTimeout(r));
 const d=document,H=d.documentElement,$=(s,e=d)=>e.querySelector(s),$$=(s,e=d)=>[...e.querySelectorAll(s)];
-const icone='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.100-1.300A10 10 0 1 0 12 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.700-6.100c-.3-.1-1.500-.7-1.700-.8s-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100-1.500-.7-2.500-1.800-3.100-3-.1-.2 0-.4.100-.5l.5-.7c.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.3-.8.8-1 1.900-.6 3 .9 2.600 3.100 4.700 5.900 5.700 1.600.5 2.500.2 3-.3.400-.4.600-1.200.5-1.300z"/></svg>';
-$$('a.wa').forEach(a=>{a.insertAdjacentHTML('afterbegin',icone);a.target='_blank';a.rel='noopener'});
+const vivo=H.classList.contains('vivo'),FONE='https://wa.me/5562985394226?text=';
+const ICONE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.100-1.300A10 10 0 1 0 12 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.700-6.100c-.3-.1-1.500-.7-1.700-.8s-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100-1.500-.7-2.500-1.800-3.100-3-.1-.2 0-.4.100-.5l.5-.7c.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.3-.8.8-1 1.900-.6 3 .9 2.600 3.100 4.700 5.900 5.700 1.600.5 2.500.2 3-.3.400-.4.600-1.200.5-1.300z"/></svg>';
+$$('a.zap').forEach(a=>{a.insertAdjacentHTML('afterbegin',ICONE);a.target='_blank';a.rel='noopener'});
 
-/* escolhas viram mensagem */
-const esc={rosto:new Set,corpo:new Set,cabelo:new Set};
-function atualiza(){
- const partes=Object.entries(esc).filter(([,s])=>s.size).map(([r,s])=>r+', '+[...s].join(', '));
- const m='Olá! Gostaria de agendar uma avaliação.'+(partes.length?' Quero cuidar de: '+partes.join('; ')+'.':'');
- $$('.msg').forEach(e=>{e.textContent=m;e.scrollTop=e.scrollHeight});
- $$('a.wa:not(.proc)').forEach(a=>a.href='https://wa.me/5562985394226?text='+encodeURIComponent(m));
- $$('[data-n]').forEach(b=>b.setAttribute('aria-pressed',esc[b.dataset.r].has(b.dataset.n)));
-}
-function alterna(r,n){esc[r].has(n)?esc[r].delete(n):esc[r].add(n);atualiza()}
-const botao=(r,n,cls,txt)=>{const b=d.createElement('button');b.type='button';b.className=cls;b.textContent=txt;b.dataset.r=r;b.dataset.n=n;b.onclick=()=>alterna(r,n);return b};
-$$('.painel[data-reg]').forEach(p=>{
- const caixa=$('.fichas',p),pontos=$$('.ponto',p);
- const mostra=pt=>{pontos.forEach(x=>x.setAttribute('aria-pressed',x===pt));
-  caixa.replaceChildren(...pt.dataset.t.split('|').map(n=>botao(p.dataset.reg,n,'ficha',n)));atualiza()};
- pontos.forEach(pt=>pt.onclick=()=>{mostra(pt);if(H.classList.contains('anima'))gsap.from(caixa.children,{y:18,opacity:0,stagger:.06,duration:.5,ease:'back.out(2)'})});
- mostra(pontos.find(x=>x.getAttribute('aria-pressed')==='true'));
-});
-$$('.lista').forEach(l=>$$('li',l).forEach(li=>{const n=$('strong',li).textContent,b=botao(l.dataset.reg,n,'mais','+');b.setAttribute('aria-label','Incluir na mensagem: '+n);li.append(b)}));
-atualiza();
+/* ---------- relógio de Goiânia ---------- */
+const DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],CURTO=['dom','seg','ter','qua','qui','sex','sáb'];
+const REL=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function agora(){const p={};REL.formatToParts(new Date()).forEach(x=>p[x.type]=+x.value);
+ return{base:Date.UTC(p.year,p.month-1,p.day),sem:new Date(Date.UTC(p.year,p.month-1,p.day)).getUTCDay(),h:p.hour+p.minute/60}}
+const abre=s=>s>=2;
+function proximos(n){const a=agora(),r=[];for(let i=a.h>=17.5?1:0;r.length<n;i++){const s=(a.sem+i)%7;if(!abre(s))continue;const t=new Date(a.base+i*864e5),dd=String(t.getUTCDate()).padStart(2,'0'),mm=String(t.getUTCMonth()+1).padStart(2,'0');r.push({sem:s,data:dd+'/'+mm,dd,hoje:i===0,semManha:i===0&&a.h>=12})}return r}
+function estado(){const a=agora();if(abre(a.sem)&&a.h>=8&&a.h<18)return'Aberto agora, até as 18h';if(abre(a.sem)&&a.h<8)return'Abre hoje às 8h';let i=1;while(!abre((a.sem+i)%7))i++;return i===1?'Abre amanhã às 8h':'Abre '+DIAS[(a.sem+i)%7]+' às 8h'}
+const poeEstado=()=>{const t=estado();if($('#estado').textContent!==t)$('#estado').textContent=t};poeEstado();setInterval(poeEstado,30000);
 
+/* ---------- escolhas ---------- */
+const PONTOS={rosto:[['expressao','Expressão',400,262],['pele','Pele',470,560],['boca','Boca',298,650],['contorno','Contorno',500,768]],corpo:[['colo','Colo e braços',600,215],['abdomen','Abdômen',560,470],['pernas','Pernas',560,860]],cabelo:[['couro','Couro cabeludo',560,150]]};
+const PRIMEIRO={rosto:'pele',corpo:'abdomen',cabelo:'couro'};
+const itens=$$('#lista a').map(a=>({a,n:$('b',a).textContent,f:$('span',a).textContent,p:a.dataset.p.split(' '),k:a.dataset.k||'',reg:a.closest('[data-g]').dataset.g}));
+const guarda={le(){try{return JSON.parse(localStorage.getItem('thaysa')||'null')}catch(e){return null}},poe(v){try{v?localStorage.setItem('thaysa',JSON.stringify(v)):localStorage.removeItem('thaysa')}catch(e){}}};
+const E={reg:'rosto',ponto:'pele',proc:'',dia:null,per:'',livre:false,chave:'nova',passo:1};
+const doPer=p=>p==='manha'?'de manhã':'à tarde';
+const quando=()=>E.dia?DIAS[E.dia.sem]+', '+E.dia.data+(E.per?', '+doPer(E.per):''):E.livre?'qualquer dia':'';
+const assunto=()=>E.proc&&E.proc!=='avaliacao'?E.proc:'uma avaliação';
+const frases=()=>[E.proc&&E.proc!=='avaliacao'?'Olá! Quero agendar: '+E.proc+'.':'Olá! Quero agendar uma avaliação.',E.dia?'Prefiro '+quando()+'.':E.livre?'Pode ser qualquer dia.':'',E.chave==='nova'?'É a minha primeira vez.':'Já sou paciente.'].filter(Boolean);
+const agenda=$('#agenda'),passos=$$('.passo'),barra=$('#barra');
+const botao=(t,fn,at={})=>{const b=d.createElement('button');b.type='button';b.innerHTML=t;b.onclick=fn;for(const k in at)b.setAttribute(k,at[k]);return b};
 
-/* abas e depoimentos */
-function abas(tabs,alvos,fn){tabs.forEach((t,i)=>t.onclick=()=>{tabs.forEach((x,j)=>x.setAttribute('aria-selected',i===j));fn(i)});tabs[0].setAttribute('aria-selected',true);tabs.slice(1).forEach(t=>t.setAttribute('aria-selected',false))}
-const listas=$$('.lista'),abrir=i=>listas.forEach((l,j)=>l.hidden=i!==j);abrir(0);abas($$('.abas button'),listas,abrir);
-const vozes=$$('.voz');abas($$('.nomes button'),vozes,i=>vozes.forEach((v,j)=>v.classList.toggle('on',i===j)));
-$('.mapa button').onclick=()=>{$('.mapa').innerHTML='<iframe title="Mapa da clínica" src="https://www.google.com/maps?q=Thaysa+Medeiros+Est%C3%A9tica+Beleza+e+Bem-estar+Goi%C3%A2nia+GO&output=embed"></iframe>';$('.mapa').style.height='240px'};
-
-/* o fio: um traço só, que muda de forma */
-const cena=$('#cena'),palco=$('.palco'),vivo=$('.vivo'),fio=$('.fio',vivo),sombra=$('.sombra',vivo),pena=$('.pena',vivo);
-const paineis=$$('.painel'),quadros=$$('.quadro'),marcas=$('.marcas'),envio=$('.envio'),N=720;
-const fontes=quadros.map(q=>$('.des .fio',q).getAttribute('d'));
-const formas=fontes.map(txt=>{const p=d.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',txt);const L=p.getTotalLength();return Array.from({length:N},(_,i)=>{const q=p.getPointAtLength(L*i/(N-1));return[q.x,q.y]})});
-const liso=t=>t<=0?0:t>=1?1:t*t*(3-2*t);
-let lugar=[],alvo=0,desenhando=false;
-const st={s:0};
-function mede(){
- if(!H.classList.contains('anima'))return;
- const base=palco.getBoundingClientRect();
- quadros.forEach(q=>q.style.transform='');
- lugar=quadros.map(q=>{let x=0,y=0,e=q;while(e&&e!==palco){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return{x,y,w:q.offsetWidth,h:q.offsetHeight}});
- vivo.style.width=lugar[1].w+'px';vivo.style.height=lugar[1].h+'px';
- pinta();
-}
-function caminho(s){
- const i=Math.min(3,Math.floor(s)),t=s-i,a=formas[i],b=formas[i+1];
- let out='M';
- for(let k=0;k<N;k++){const u=liso(t*1.5-.5*k/N),f=k/(N-1),w=Math.sin(u*Math.PI)*.92,x=a[k][0]+(b[k][0]-a[k][0])*u,y=a[k][1]+(b[k][1]-a[k][1])*u;
-  out+=(x+(550+300*Math.sin(f*9.4+t*3)-x)*w).toFixed(1)+' '+(y+(90+1300*f-y)*w).toFixed(1)+(k<N-1?'L':'')}
- return out;
-}
 function pinta(){
- if(!H.classList.contains('anima')||!lugar.length)return;
- const s=st.s,i=Math.min(3,Math.floor(s)),t=s-i,a=lugar[i],b=lugar[i+1],u=liso(t);
- const x=a.x+(b.x-a.x)*u,y=a.y+(b.y-a.y)*u,w=a.w+(b.w-a.w)*u;
- vivo.style.transform=`translate(${x}px,${y}px) scale(${w/lugar[1].w})`;
- if(!desenhando){const c=s<.002?fontes[0]:s>3.998?fontes[4]:caminho(s);fio.setAttribute('d',c);sombra.setAttribute('d',c)}
- let ativo=Math.round(s);
- paineis.forEach((p,k)=>{const o=Math.max(0,Math.min(1,(.5-Math.abs(s-k))*3.4));p.style.opacity=o;p.style.visibility=o>.02?'visible':'hidden';p.classList.toggle('ativo',k===ativo);
-  const tit=k?$('.tit',p):null;if(tit)tit.style.transform=`translateY(${(k-s)*46}px)`;
-  const f=$('.fichas,.nota',p);if(f)f.style.transform=`translateY(${Math.abs(k-s)*70}px)`});
- const e=liso((s-.45)*2.4);envio.style.opacity=e;envio.style.visibility=e>.02?'visible':'hidden';envio.style.transform=`translateY(${(1-e)*60}px)`;
- const m=e*liso((3.7-s)*2.4);marcas.style.opacity=m;marcas.style.visibility=m>.02?'visible':'hidden';
- $$('button',marcas).forEach((b,k)=>b.setAttribute('aria-current',k+1===ativo));
+ const url=FONE+encodeURIComponent(frases().join(' '));$$('a.zap').forEach(a=>a.href=url);
+ const m=$('#mensagem');m.replaceChildren('Olá! Quero agendar'+(assunto()===E.proc?': ':' '),botao(assunto(),()=>vai(1),{'aria-label':'Trocar procedimento: '+assunto()}),'. ',
+  ...(E.dia||E.livre?[E.dia?'Prefiro ':'Pode ser ',botao(quando(),()=>vai(2),{'aria-label':'Trocar o dia: '+quando()}),'. ']:[]),
+  botao(E.chave==='nova'?'É a minha primeira vez.':'Já sou paciente.',()=>{chave(E.chave==='nova'?'paciente':'nova');$('#mensagem button:last-child').focus({preventScroll:true})},{'aria-label':(E.chave==='nova'?'É a minha primeira vez':'Já sou paciente')+'. Tocar para trocar'}));
+ $('.troca').innerHTML=(E.proc==='avaliacao'?'Avaliação':E.proc)+' <u>trocar</u>';
+ const curto=E.dia?DIAS[E.dia.sem]+(E.per?' '+doPer(E.per):''):E.livre?'qualquer dia':'';
+ $('#barra-ir').textContent=[E.proc==='avaliacao'?'Avaliação':E.proc,curto].filter(Boolean).join(' · ')||'O que vamos cuidar hoje?';
+ $$('[data-q]').forEach(s=>s.value=s.dataset.q==='proc'?(E.proc||'avaliacao'):E.dia?E.dia.data+'|'+E.per:E.livre?'livre':'');
+ $$('#dias button').forEach(b=>b.setAttribute('aria-pressed',!!E.dia&&b.dataset.v===E.dia.data+'|'+E.per));
+ $$('[name=chave]').forEach(r=>r.checked=r.value===E.chave);
 }
-/* cada trecho: descansa, transforma, descansa */
-const forma=p=>{const u=Math.min(4,p*4.25),i=Math.floor(Math.min(u,3.999));return i+liso((u-i-.12)/.76)};
-let tela=null;
-function ir(k){
- if(!H.classList.contains('anima')){paineis[k].scrollIntoView();return}
- const topo=cena.offsetTop,fim=cena.offsetHeight-palco.offsetHeight;
- scrollTo({top:topo+fim*k/4.25+2,behavior:'smooth'});
-}
-$$('[data-ir]').forEach(b=>b.addEventListener('click',ev=>{ev.preventDefault();ir(+b.dataset.ir)}));
-paineis.forEach((p,k)=>p.addEventListener('focusin',()=>{if(H.classList.contains('anima')&&Math.round(st.s)!==k)ir(k)}));
+const seg={agenda:agenda};$$('[data-cena]').forEach(s=>{seg[s.dataset.cena]=s;if('real'in s.dataset)s.dataset.luz=H.dataset.real});if(H.dataset.real==='noite')seg.vozes.dataset.luz='noite';
+let espia='',ultLuz='';
+function luz(){H.dataset.luz=espia||E.per||H.dataset.real;const l=cena==='agenda'?H.dataset.luz:seg[cena].dataset.luz;if(l!==ultLuz){ultLuz=l;svg.dataset.luz=l;esc&&esc.luz(l)}}
+function vai(n,foco=true){E.passo=n;agenda.dataset.passo=n;passos.forEach(p=>{const s=+p.dataset.p===n;p.hidden=!s;p.classList.toggle('entra',s)});pinta();
+ /* a resposta ao toque pinta primeiro; a cena se move no quadro seguinte */
+ requestAnimationFrame(()=>setTimeout(()=>{if(foco){$('#p'+n).focus({preventScroll:true});$('#fala').textContent=n===3?frases().join(' '):''}mede();cuida();if(n===3)voa3d();if(aSalvar){aSalvar=false;salva()}}))}
+let aSalvar=false;
+const salva=()=>guarda.poe(E.proc&&E.proc!=='avaliacao'?{proc:E.proc,chave:E.chave}:null);
+function chave(v){E.chave=v;const g=guarda.le();if(g)guarda.poe({...g,chave:v});pinta()}
+function escolhe(n){E.proc=n;const i=itens.find(x=>x.n===n);if(i&&!i.p.includes(E.ponto)){E.reg=i.reg;E.ponto=i.p[0];regiao()}if(n!=='avaliacao')aSalvar=true;vai(E.dia||E.livre?3:2)}
+function marca(dia,per){espia='';E.dia=dia;E.per=per;E.livre=!dia;vai(3)}
+function opcoes(){const l=itens.filter(i=>i.p.includes(E.ponto)),o=$('#opcoes');o.dataset.n=l.length;
+ o.replaceChildren(...l.map(i=>botao(i.n+(l.length===1?'<small>'+i.f+'</small>':''),()=>escolhe(i.n))));
+ $$('.ponto').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===E.ponto));acende(E.ponto)}
+function regiao(){$$('.regioes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.reg===E.reg));
+ $('.pontos').replaceChildren(...PONTOS[E.reg].map(([id,n])=>{const b=botao('<i></i><span>'+n+'</span>',()=>{E.ponto=id;opcoes();tocou=true;toque(pos[id][0],pos[id][1])},{'aria-pressed':false,'data-id':id});b.className='ponto';return b}));opcoes()}
+$$('.regioes button').forEach(b=>b.onclick=()=>{E.reg=b.dataset.reg;E.ponto=PRIMEIRO[E.reg];regiao();requestAnimationFrame(()=>setTimeout(cuida))});
+$$('[name=chave]').forEach(r=>r.onchange=()=>chave(r.value));
+$('.troca').onclick=()=>vai(1);$('#naosei').onclick=()=>escolhe('avaliacao');$('#qualquer').onclick=()=>marca(null,'');
 
-/* abertura: o fio se desenha e as asas abrem */
-function abre(){
- const q0=quadros[0];
- if(!H.classList.contains('anima')||scrollY>40){q0.classList.remove('fechada');return}
- desenhando=true;fio.setAttribute('d',fontes[0]);const L=fio.getTotalLength(),o={p:0};
- sombra.setAttribute('d',fontes[0]);
- fio.style.strokeDasharray=L;fio.style.strokeDashoffset=L;sombra.style.opacity=0;
- gsap.to(o,{p:1,duration:1.5,delay:.05,ease:'power2.inOut',onUpdate(){fio.style.strokeDashoffset=L*(1-o.p);const pt=fio.getPointAtLength(L*o.p);pena.setAttribute('cx',pt.x);pena.setAttribute('cy',pt.y);pena.style.opacity=o.p<.98?1:0;if(o.p>.3)q0.classList.remove('fechada')},onComplete:fim});
- function fim(){desenhando=false;fio.style.strokeDasharray='';fio.style.strokeDashoffset='';pena.style.opacity=0;gsap.to(sombra,{opacity:.6,duration:.6});pinta()}
- addEventListener('scroll',function sai(){if(scrollY>30){removeEventListener('scroll',sai);if(desenhando){gsap.killTweensOf(o);q0.classList.remove('fechada');fim()}}},{passive:true});
-}
-const asas=$('.asas');
+await respiro();
+const D5=proximos(5);
+$('#dias').append(...D5.map(x=>botao((x.hoje?'hoje':CURTO[x.sem])+'<b>'+x.dd+'</b>',()=>marca(x,''),{'class':'dia','data-v':x.data+'|','aria-label':DIAS[x.sem]+', '+x.data+', manhã ou tarde'})),
+ ...['manha','tarde'].flatMap(p=>D5.map((x,i)=>{if(p==='manha'&&x.semManha)return'';const b=botao(p==='manha'?'manhã':'tarde',()=>marca(x,p),{'data-v':x.data+'|'+p,'aria-label':DIAS[x.sem]+', '+x.data+', '+doPer(p)});b.style.gridColumn=i+1;b.style.gridRow=p==='manha'?2:3;if(x.semManha){b.style.gridRow='';b.classList.add('inteira')}
+  b.onpointerenter=e=>{if(e.pointerType==='mouse'){espia=p;luz()}};b.onpointerleave=()=>{espia='';luz()};return b})));
 
-gsap.registerPlugin(ScrollTrigger);
-ScrollTrigger.create({trigger:cena,start:'top top',end:'bottom bottom',onUpdate(x){if(!H.classList.contains('anima'))return;alvo=forma(x.progress);gsap.to(st,{s:alvo,duration:.55,ease:'power3.out',overwrite:true,onUpdate(){pinta();asas.style.opacity=Math.max(0,1-st.s*2.5)}})},onRefresh:mede});
+/* fechamento: a mesma frase, com seletores do próprio aparelho */
+function enche(){const s=(q,h,l)=>`<select data-q="${q}" aria-label="${l}">${h}</select>`,op=(v,t)=>`<option value="${v}">${t}</option>`;
+$('#resumo').innerHTML='Quero agendar '+s('proc',op('avaliacao','uma avaliação')+['rosto','corpo','cabelo'].map(g=>`<optgroup label="${g[0].toUpperCase()+g.slice(1)}">`+itens.filter(i=>i.reg===g).map(i=>op(i.n,i.n)).join('')+'</optgroup>').join(''),'Procedimento')+' para '+s('dia',op('','qual dia?')+op('livre','qualquer dia')+D5.flatMap(x=>['manha','tarde',''].filter(p=>!(p==='manha'&&x.semManha)).map(p=>op(x.data+'|'+p,DIAS[x.sem]+', '+x.data+(p?', '+doPer(p):'')))).join(''),'Dia de preferência');
+$$('[data-q]').forEach(e=>e.onchange=()=>{if(e.dataset.q==='proc'){E.proc=e.value;salva()}else{const[a,b]=e.value.split('|');E.dia=D5.find(x=>x.data===a)||null;E.per=b||'';E.livre=a==='livre'}
+ const n=E.dia||E.livre?3:E.proc?2:1;if(n===3&&!E.proc)E.proc='avaliacao';vai(n,false)})}
 
-/* entradas com peso */
-function entradas(){
- if(!H.classList.contains('anima'))return;
- $$('.cab,.passos li,.sobre>*,.local,details,#fim h2,#fim .balao,#fim .btn').forEach(el=>gsap.from(el,{y:34,opacity:0,duration:.8,ease:'back.out(1.5)',clearProps:'all',scrollTrigger:{trigger:el,start:'top 92%',once:true}}));
-}
+await respiro();
+/* ---------- busca ---------- */
+const lista=$('#lista'),q=$('#q'),simples=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const indice=itens.map(i=>simples(i.n+' '+i.k));let volta;
+function filtra(){const t=simples(q.value.trim()),ps=t.split(/\s+/);let n=0;itens.forEach((i,k)=>{const ok=t.length<2||ps.every(p=>indice[k].split(/[\s,]+/).some(w=>w.startsWith(p)));i.a.parentNode.hidden=!ok;n+=ok});$$('[data-g]',lista).forEach(g=>g.hidden=!$('li:not([hidden])',g));$('#nada').hidden=n>0}
+function abreLista(foco){volta=$(foco?'#buscar':'#todos');q.value='';filtra();lista.classList.add('aberta');lista.inert=false;[...$('main').children,$('header'),$('.pe'),barra].forEach(e=>{if(e!==lista)e.inert=true});H.style.overflow='hidden';(foco?q:$('#fechar')).focus({preventScroll:true})}
+function fechaLista(){lista.classList.remove('aberta');[...$('main').children,$('header'),$('.pe'),barra].forEach(e=>e.inert=false);lista.inert=true;H.style.overflow='';volta&&volta.focus({preventScroll:true})}
+lista.inert=true;q.oninput=filtra;$('#buscar').onclick=()=>abreLista(true);$('#todos').onclick=()=>abreLista(false);$('#fechar').onclick=fechaLista;
+lista.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();fechaLista()}if(e.key==='Enter'&&e.target===q){e.preventDefault();const i=itens.find(x=>!x.a.parentNode.hidden);if(i&&q.value.trim().length>1){fechaLista();escolhe(i.n)}}});
+itens.forEach(i=>i.a.addEventListener('click',e=>{e.preventDefault();fechaLista();escolhe(i.n)}));
+$('#nada-av').onclick=()=>{fechaLista();escolhe('avaliacao')};
+$('#barra-ir').onclick=()=>{scrollTo({top:0,behavior:vivo?'smooth':'auto'})};
 
-/* botão fixo do celular: só quando não há outro igual à vista */
-const fixo=$('.fixo'),vistos=new Set;
-const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vistos.add(e.target):vistos.delete(e.target));fx()},{rootMargin:'-60px 0px 0px 0px'});
-$$('main a.wa').filter(a=>!a.closest('#cena')).forEach(a=>io.observe(a));
-function fx(){const c=cena.getBoundingClientRect();const naCena=H.classList.contains('anima')?c.bottom>innerHeight*.7:$('.principal').getBoundingClientRect().bottom>0;fixo.classList.toggle('on',!naCena&&!vistos.size)}
-addEventListener('scroll',fx,{passive:true});
+/* ---------- volta de quem já veio ---------- */
+{const g=guarda.le();if(g&&itens.some(i=>i.n===g.proc)){E.chave=g.chave==='paciente'?'paciente':'nova';$('.denovo').hidden=false;$('#p1').textContent='Bom te ver de novo';
+ $('#denovo').textContent='De novo: '+g.proc+'?';$('#denovo').onclick=()=>escolhe(g.proc);
+ $('#limpar').onclick=()=>{guarda.poe(null);$('.denovo').hidden=true;$('#p1').textContent='O que vamos cuidar hoje?';E.proc='';chave('nova');$('#p1').focus({preventScroll:true});mede();cuida()}}}
 
-if(H.classList.contains('parado'))quadros[0].classList.remove('fechada');
+/* ---------- a cena: um fio só ---------- */
+await respiro();
+const S=new Proxy({},{get:(o,k)=>o[k]||(o[k]=amostra(FORMAS[k]))});
+const svg=$('#fio'),grupo=$('#grupo'),traco=$('#traco'),sombra=$('#sombra'),parado=$('#parado');
+grupo.remove();parado.remove();svg.append(grupo);
+let esc=null,em3d=false,vw,vh,deitado,cena='agenda',agendaAVista=true,tocou=false,raf=0,velho=0;
+const cx=Float32Array.from(S.rosto.x),cy=Float32Array.from(S.rosto.y),cw=Float32Array.from(S.rosto.w),fx=cx.slice(),fy=cy.slice(),fw=cw.slice(),ox=cx.slice(),oy=cy.slice(),ow=cw.slice();
+await respiro();
+let forma='rosto',m=1,rev=vivo?0:1,penaS=0,sujo=true,ondaT=9,ondaX=0,ondaY=0,brilho=null,br=0,mx=0,my=0;
+const P={x:0,y:0,s:0,a:1},V={x:0,y:0,s:0},A={x:0,y:0,s:0,a:1},pos={};
+const liso=t=>t<=0?0:t>=1?1:t*t*(3-2*t);
+function tece(n){if(n===forma)return;forma=n;fx.set(cx);fy.set(cy);fw.set(cw);m=vivo?0:1;if(!vivo){cx.set(S[n].x);cy.set(S[n].y);cw.set(S[n].w)}sujo=true;tece3d(n)}
+/* formas que não carregaram: nelas fica o traço, sozinho */
+const semForma=new Set;let dorme=0;
+function liga3d(v){em3d=v;H.classList.toggle('em3d',v);clearTimeout(dorme);if(esc)v?(fraca?respira(1100):esc.volta()):dorme=setTimeout(()=>esc.para(),400);sujo=true;gira()}
+function tece3d(n){if(!esc)return;if(semForma.has(n))return liga3d(false);esc.volta();const chegou=()=>{if(forma!==n||semForma.has(n))return;tem(n)?liga3d(true):setTimeout(chegou,80)};if(n==='borboleta')esc.borboleta.solta();else voando=0;liga3d(tem(n));chegou();esc.forma(n,{ms:fraca?500:n==='borboleta'?1300:1600}).catch(()=>{semForma.add(n);if(forma===n)liga3d(false)})}
+/* ENQUADRAMENTO, tudo num lugar só. escala = altura da figura em px; x e y = centro em px.
+   t: {vw,vh,ah: altura da primeira tela, h: altura do palco no celular} */
+const ENQ={
+ rosto:{pc:t=>({s:t.ah*1.3,x:t.vw*.785,y:t.ah*.62}),cel:t=>({s:Math.min(t.h*1.3,t.vw*1.3),x:t.vw*.7,y:58+t.h*.65})},
+ corpo:{pc:t=>({s:t.ah*.94,x:t.vw*.72,y:t.ah*.53}),cel:t=>({s:t.h*1.5,x:t.vw*.66,y:58+t.h*.69})},
+ cabelo:{pc:t=>({s:t.ah*1.03,x:t.vw*.8,y:t.ah*.6}),cel:t=>({s:t.h*1.1,x:t.vw*.75,y:58+t.h*.58})},
+ /* borboleta pousada: do centro até a ponta do corpo, em fração da altura; giro em repouso */
+ borboleta:{pe:[.09,.45],giro:.12}
+};
+const tem=n=>!!esc&&esc.pronta().includes(n);
+const tela3d=d.createElement('canvas');let voando=0,fraca=false,tam3d=[1,1];
+function leva3d(){const[cw,ch]=tam3d,est=tela3d.style,s=cena==='avaliacao'?seg.avaliacao:cena==='agenda'&&deitado?agenda:0;let r='';if(s){const c=caixa(s);r=`inset(${Math.max(0,c.top)|0}px 0 ${Math.max(0,ch-c.bottom)|0}px 0)`}
+ est.clipPath=svg.style.clipPath=r;if(!esc)return;est.setProperty('--a',A.a);
+ if(fraca&&em3d)respira(700);
+ if(forma==='borboleta'){if(!voando)esc.borboleta.pousa(pouso3d())}
+ else esc.enquadra({x:A.x/cw,y:A.y/ch,escala:A.s/ch})}
+function pouso3d(){const p=S.borboleta.n(556,1415),b=ENQ.borboleta,s=A.s;return{x:A.x+p[0]*s/1000-b.pe[0]*s,y:A.y+p[1]*s/1000-b.pe[1]*s,altura:s,giro:b.giro}}
+/* mensagem pronta: ela ocupa o palco livre, depois voa e pousa no canto do botão */
+function voa3d(){if(!esc||!vivo||!tem('borboleta')||fraca)return;const n=++voando;setTimeout(()=>{if(n!==voando||E.passo!==3||cena!=='agenda')return void(voando=0);alvo();const f=pouso3d();
+ esc.borboleta.voa(deitado?[{x:vw*.83,y:vh*.36,altura:vh*.62,giro:-.25},{x:vw*.8,y:vh*.3,altura:vh*.6,giro:.2},f]:[{x:vw*.68,y:f.y-20,altura:f.altura*.9,giro:-.3},f],{ms:deitado?2600:1700}).then(()=>{if(n===voando){voando=0;leva3d()}})},140)}
+/* placa fraca: figura parada na pose, que só acorda o tempo de uma troca */
+function respira(ms){esc.volta();clearTimeout(dorme);dorme=setTimeout(()=>esc.para(),ms)}
+function vigia(){let n=0;const t=setInterval(()=>{if(!em3d||d.hidden){n=0;return}n=esc.medida().ms>33.4?n+1:0;if(n>=4){fraca=true;clearInterval(t);H.classList.add('fraca');respira(300)}},500)}
+function acende(id){brilho=id;br=0;sujo=true;esc&&esc.acende(id);gira()}
+function toque(x,y){if(!vivo)return;const o=$('#onda');o.style.left=x+'px';o.style.top=y+'px';o.className='';void o.offsetWidth;o.className='vai';ondaX=(x-P.x)/P.s*1000;ondaY=(y-P.y)/P.s*1000;ondaT=0;esc&&esc.toque(x,y);gira()}
+const caixa=e=>e.getBoundingClientRect();
+let topoBalcao=0,altAgenda=600;
+function mede(){vw=H.clientWidth;const h=innerHeight;if(!vh||Math.abs(h-vh)>120||mede.w!==vw){vh=h;mede.w=vw}deitado=vw>=700&&vw>vh||vw>1024;
+ topoBalcao=caixa($('.balcao')).top+scrollY+16;altAgenda=agenda.offsetHeight;tam3d=[svg.clientWidth,svg.clientHeight];menu=null;sujo=true}
+/* onde a figura fica em cada cena, em pixels */
+function planta(x,y,s){const pe=S.borboleta.n(556,1415);A.s=s;A.x=x-pe[0]*s/1000;A.y=y-pe[1]*s/1000}
+function pousa(e,s){const c=caixa(e);planta(c.right+s*.42,c.bottom,s)}
+function alvo(){
+ const y=scrollY;let f=E.reg;A.a=1;
+ if(cena==='agenda'){
+  if(E.passo===3){f='borboleta';const b=caixa($('#enviar')),ms=caixa($('#mensagem')),pe=S.borboleta.n(556,1415);
+   A.s=deitado?Math.min(b.top+y-80,vh*.56):Math.max(150,Math.min(b.top-ms.bottom-14,vh*.5));H.style.setProperty('--m',Math.max(0,ms.bottom-8)+'px');
+   const tx=deitado?b.right-24:vw*.56;A.x=tx-pe[0]*A.s/1000;A.y=b.top+4-pe[1]*A.s/1000}
+  else{const q=ENQ[f][deitado?'pc':'cel']({vw,vh,ah:altAgenda,h:topoBalcao-40});A.s=q.s;A.x=q.x;A.y=q.y-y*(deitado?1:.6)}
+ }else if(cena==='avaliacao'){f='rosto';const c=caixa($('#avaliacao')),q=Math.max(0,Math.min(1,(vh-c.top)/(vh+c.height)));A.s=vh*(2.2+3.6*q);A.x=vw*(deitado?.62:.55)-S.rosto.n(400,560)[0]*A.s/1000;A.y=vh*.5-S.rosto.n(400,360+330*q)[1]*A.s/1000;A.a=.42;if(em3d){A.s=vh*(2+2.2*q);A.x=vw*(deitado?.7:.55)+.46*A.s/3.05;A.y=vh*.5+(.3-.9*q)*A.s/3.05;A.a=.4}}
+ else{f='borboleta';const m0=cena!=='vozes'?(deitado?Math.min(110,vh*.12):60):deitado?72:46;
+  if(cena==='agora'){const c=caixa($('#agora'));planta(vw*(deitado?.92:.8),c.bottom-(deitado?14:30),deitado?c.height*.86:vw*.36)}
+  else if(cena==='mapa'){const c=caixa($('#alfinete')),s=deitado?vh*.34:120,pe=S.borboleta.n(556,1415);A.s=s;A.x=c.left+c.width/2-pe[0]*s/1000;A.y=c.top+4-pe[1]*s/1000}
+  else if(cena==='thaysa'){const e=$('#t-th');deitado?pousa(e,m0):planta(vw*.9,caixa(e).bottom+40,40)}else{const c=caixa($('#t-vo'));planta(vw*(deitado?[.62,.75,.88]:[.62,.76,.9])[voz],Math.max(c.bottom,-200)+(deitado?18:10),m0)}}
+ tece(f);leva3d();return A}
+function cuida(){
+ const y=scrollY;agendaAVista=y<vh*.55;
+ let c='agenda';for(const s of SEC){if(caixa(s).top<vh*(s.id==='avaliacao'?.62:s.id==='thaysa'?.42:.68))c=s.dataset.cena}
+ cena=c;{const t=c!=='agenda'?'':E.passo<3||deitado?'agenda':'mensagem';if(t)H.dataset.tela=t;else delete H.dataset.tela}alvo();luz();
+ $('.pontos').style.visibility=y>vh*.1?'hidden':'';const f=caixa($('#fim .zap'));barra.classList.toggle('on',y>vh*.75&&!(f.top<vh&&f.bottom>0));
+ const t=caixa($('#thaysa')),ab=vivo?liso((vh*.78-t.top)/(vh*.62)):1;$('#thaysa').style.setProperty('--ab',(1-ab).toFixed(3));
+ if(vivo){const z=caixa(seg.vozes),preso=vh>=600,u=preso?Math.max(0,Math.min(.999,(vh*.45-z.top)/(z.height-vh*.55)))*3:0;voz=Math.floor(u);vozes.forEach(([b,ps],k)=>{const q=b.closest('blockquote');q.classList.toggle('on',!preso||k===voz);const r=preso?0:caixa(b),n=preso?(k<voz?99:k>voz?0:(u-voz)*1.8*ps.length+1):(vh*.86-r.top)/(vh*.38+r.height*.5)*ps.length;ps.forEach((p,i)=>p.classList.toggle('on',i<n))})}
+ if(vivo&&cena==='avaliacao')frasesAv.forEach((p,i)=>{const r=(caixa(p).top-(p._y||0)+p.offsetHeight/2-vh/2)/vh;p._y=r*(i%2?70:-46);p.style.transform=`translateY(${p._y.toFixed(1)}px)`});
+ gira()}
+let voz=0;const SEC=$$('[data-cena]'),frasesAv=$$('#avaliacao p');
+const vozes=$$('blockquote b').map(b=>{const t=b.textContent.split(' ');b.innerHTML=t.map(w=>'<i>'+w+'</i>').join(' ');return[b,$$('i',b)]});
+function gira(){if(!raf){velho=0;raf=requestAnimationFrame(quadro)}}
+function quadro(t){
+ raf=0;const dt=Math.min(.034,velho?(t-velho)/1000:.016);velho=t;let mexe=false;
+ const dx=deitado&&cena==='agenda'?mx*14:0,dy=deitado&&cena==='agenda'?my*10:0;
+ if(!P.s||!vivo){P.x=A.x;P.y=A.y;P.s=A.s;P.a=A.a}
+ else for(const k of['x','y','s']){const a=A[k]+(k==='x'?dx:k==='y'?dy:0),r=k==='s'?.004*a:.3,W=8.5;V[k]+=((a-P[k])*W*W-2*W*V[k])*dt;P[k]+=V[k]*dt;if(Math.abs(a-P[k])>r||Math.abs(V[k])>r*6)mexe=true;else{P[k]=a;V[k]=0}}
+ P.a+=(A.a-P.a)*(vivo?.12:1);
+ if(m<1){m=Math.min(1,m+dt/1.15);const b=S[forma];for(let i=0;i<NP;i++){const g=i/NP,u=liso(m*1.5-.5*g),s=Math.sin(u*Math.PI),r=Math.min(1,s*1.35);let x=fx[i]+(b.x[i]-fx[i])*u,y=fy[i]+(b.y[i]-fy[i])*u;cx[i]=x+(330*Math.sin(g*7.2+m*2.6)*(1-.35*g)-x)*r;cy[i]=y+(-470+940*g+70*Math.sin(g*15-m*3)-y)*r;cw[i]=(fw[i]+(b.w[i]-fw[i])*u)*(1-r*.8)+r*(.45+.35*Math.sin(g*20+m*6))}sujo=mexe=true}
+ if(rev<1){rev=Math.min(1,rev+dt/1.25);sujo=mexe=true}
+ if(ondaT<1.1){ondaT+=dt;sujo=mexe=true}
+ if(br<1){br=vivo?Math.min(1,br+dt/.45):1;sujo=mexe=true}
+ const pena=Math.max(1.5,Math.min(deitado?15:9,P.s*.0098))/(P.s/1000);if(Math.abs(pena-penaS)>pena*.06){penaS=pena;sujo=true}
+ if(sujo){sujo=false;ox.set(cx);oy.set(cy);ow.set(cw);
+  if(rev<1){const e=liso(rev)*NP*1.02;for(let i=0;i<NP;i++)ow[i]*=Math.max(0,Math.min(1,(e-i)/14))}
+  const pt=cena==='agenda'&&E.passo<3&&m>=1&&PONTOS[E.reg].find(p=>p[0]===brilho);
+  if(pt){const[ax,ay]=S[E.reg].n(pt[2],pt[3]);for(let i=0;i<NP;i++){const q=(cx[i]-ax)**2+(cy[i]-ay)**2;ow[i]*=1+1.1*br*Math.exp(-q/22000)}}
+  if(ondaT<1.1){const am=30*Math.exp(-ondaT*3.2);for(let i=0;i<NP;i++){const a=cx[i]-ondaX,b=cy[i]-ondaY,r=Math.hypot(a,b)||1,z=r-ondaT*1150,k=am*Math.exp(-z*z/16000);ox[i]+=a/r*k;oy[i]+=b/r*k;ow[i]*=1+k/22}}
+  if(!em3d){const c=contorno(ox,oy,ow,penaS,P.s>1500);traco.setAttribute('d',c);sombra.setAttribute('d',c)}}
+ if(!em3d)grupo.setAttribute('transform',`translate(${P.x.toFixed(2)} ${P.y.toFixed(2)}) scale(${(P.s/1000).toFixed(5)})`);grupo.style.opacity=P.a.toFixed(3);
+ if(cena==='agenda'&&E.passo<3&&!em3d)poePontos();
+ if(mexe)raf=requestAnimationFrame(quadro)}
+function poePontos(){const y=scrollY,o=y>vh*.1||m<.75||rev<.8?0:1;$$('.ponto').forEach((b,i)=>{const p=PONTOS[E.reg][i],n=S[E.reg].n(p[2],p[3]),x=P.x+n[0]*P.s/1000,z=P.y+n[1]*P.s/1000;poePonto(b,x,z,o)});rotulos()}
+function poePonto(b,x,y,v){const topo=deitado?76:64;x=Math.max(30,Math.min(vw-26,x));y=Math.max(topo,Math.min(deitado?vh-40:topoBalcao-6,y));const a=pos[b.dataset.id],k=b._k;if(k&&k[0]===!!v&&k[1]===scrollY&&Math.abs(a[0]-x)+Math.abs(a[1]-y)<.4)return;b._k=[!!v,scrollY];mexeu=true;pos[b.dataset.id]=[x,y];b.style.transform=`translate(${x.toFixed(1)}px,${(y+scrollY).toFixed(1)}px)`;b.style.opacity=v?1:0;b.style.pointerEvents=v?'':'none'}
+/* rótulos: tentam a direita, depois a esquerda, e por fim descem até não encostar em nada */
+let menu=null,mexeu=true,vezes=0;
+function rotulos(){if(!mexeu||vezes++%4)return;mexeu=false;const l=$$('.ponto').filter(b=>pos[b.dataset.id]).sort((a,b)=>pos[a.dataset.id][1]-pos[b.dataset.id][1]),postos=[];if(!menu){const r=caixa($('.regioes'));menu=[r.left,r.top+scrollY,r.right+6,r.bottom+scrollY]}
+ const bate=(a,q)=>a[0]<q[2]+6&&a[2]>q[0]-6&&a[1]<q[3]+4&&a[3]>q[1]-4,bolas=l.map(b=>{const[x,y]=pos[b.dataset.id];return[x-9,y-9,x+9,y+9,b]});
+ for(const b of l){const s=b.lastChild,w=b._w||(b._w=s.offsetWidth),h=b._h||(b._h=s.offsetHeight),[x,y]=pos[b.dataset.id];let achou=null;
+  for(const dy of[0,h+4,-h-4,2*h+8]){for(const lado of b._l?[-1,1]:[1,-1]){const x0=lado>0?x+12:x-12-w,a=[x0,y-h/2+dy,x0+w,y+h/2+dy];if(a[0]<8||a[2]>vw-8||a[1]<(deitado?70:56)||a[3]>(deitado?vh-8:topoBalcao+4)||bate(a,menu)||postos.some(q=>bate(a,q))||bolas.some(q=>q[4]!==b&&bate(a,q)))continue;achou=[a,lado,dy];break}if(achou)break}
+  if(!achou)achou=[[x+12,y-h/2,x+12+w,y+h/2],1,0];postos.push(achou[0]);b._l=achou[1]<0;s.style.setProperty('--dx',(achou[1]>0?0:-w-24).toFixed(0)+'px');s.style.setProperty('--dy',achou[2].toFixed(0)+'px')}}
 
-new ResizeObserver(()=>mede()).observe(palco);
-d.fonts.ready.then(()=>{mede();ScrollTrigger.refresh();abre();entradas();fx();window.__pronta=true});
+/* ---------- partida ---------- */
+barra.hidden=false;
+{const o=d.createElement('i');o.id='onda';d.body.append(o)}
+await respiro();regiao();await respiro();mede();
+(async()=>{for(const s of $$('.depois')){await new Promise(r=>self.requestIdleCallback?requestIdleCallback(r,{timeout:400}):setTimeout(r,16));s.classList.remove('depois');void s.offsetHeight}await respiro();cuida();await respiro();enche();pinta();await respiro();
+addEventListener('scroll',cuida,{passive:true});addEventListener('resize',()=>{mede();cuida()});
+if('IntersectionObserver'in window)new IntersectionObserver((l,o)=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.disconnect()}}),{threshold:.35}).observe($('.mapa'));
+if(vivo){
+ if(matchMedia('(hover:hover)').matches)addEventListener('pointermove',e=>{mx=e.clientX/vw*2-1;my=e.clientY/vh*2-1;$('#halo').style.opacity=1;$('#halo').style.transform=`translate(${e.clientX}px,${e.clientY}px)`;esc&&esc.olha(mx,my);if(cena==='agenda')gira()},{passive:true});
+ agenda.addEventListener('pointerdown',e=>{tocou=true;if(!e.target.closest('.balcao,.ponto'))toque(e.clientX,e.clientY)},{passive:true});
+ setTimeout(()=>{if(!tocou&&scrollY<40&&E.passo===1){const b=$('.ponto[aria-pressed=true]');b&&b.classList.add('chama');pos[E.ponto]&&toque(...pos[E.ponto])}},3000)}
+/* a escultura chega depois de a página já estar pronta para uso */
+const ARQ=['/assets/escultura/motor.js','/assets/escultura/rosto.js','/assets/escultura/corpo.js','/assets/escultura/cabelo.js','/assets/escultura/borboleta.js'];
+let ultimo=-1e4;for(const e of['pointerdown','keydown','input'])addEventListener(e,()=>ultimo=performance.now(),{passive:true,capture:true});
+if(vivo){const vem=()=>setTimeout(()=>{if(performance.now()-ultimo<1600)return vem();const calma=self.requestIdleCallback||(f=>setTimeout(f,1));calma(()=>{const s=d.createElement('script');s.src=ARQ[0];s.async=true;s.onload=()=>{tela3d.id='escultura';tela3d.setAttribute('aria-hidden','true');svg.after(tela3d);
+ self.Escultura.inicia(tela3d,{base:ARQ[0].replace(/[^/]*$/,'')}).then(e=>{esc=e;e.luz(H.dataset.luz);mede();alvo();e.enquadra({ja:true});
+  e.aoMover(l=>{if(!em3d)return;for(const p of l){const b=$('.ponto[data-id='+p.id+']');if(b)poePonto(b,p.x,p.y,p.visivel&&cena==='agenda')}rotulos()});
+  if(forma==='rosto')liga3d(true);else tece3d(forma);e.acende(brilho);cuida();vigia();
+  /* as outras formas vêm depois, uma por vez, quando não há nada a fazer */
+  (async()=>{for(const f of['borboleta','corpo','cabelo']){await new Promise(r=>calma(r,{timeout:2000}));await e.prepara(f).catch(()=>{})}})()}).catch(()=>{tela3d.remove()})};d.head.append(s)},{timeout:1500})},350);d.readyState==='complete'?vem():addEventListener('load',vem)}
+d.fonts.ready.then(()=>{mede();cuida();window.__pronta=true});
 })();
+};
+/* só depois da primeira pintura */
+{let ja=0;const vai=()=>{if(!ja){ja=1;setTimeout(liga)}};try{new PerformanceObserver((l,o)=>{if(l.getEntriesByName('first-contentful-paint').length){o.disconnect();vai()}}).observe({type:'paint',buffered:true})}catch(e){}setTimeout(vai,900)}
 </script>
 </body>
 </html>
