@@ -23,343 +23,292 @@
 <meta name="twitter:description" content="Clínica Thaysa Medeiros: estética facial, corporal e terapia capilar no Parque Atheneu, Goiânia. Agende sua avaliação pelo WhatsApp.">
 <meta name="twitter:image" content="https://clinica-thaysamedeiros.vercel.app/og-image.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Thaysa Medeiros - Estética, Beleza e Bem-estar","url":"https://clinica-thaysamedeiros.vercel.app/","image":"https://clinica-thaysamedeiros.vercel.app/og-image.jpg","telephone":"+5562985394226","address":{"@type":"PostalAddress","streetAddress":"Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3","addressLocality":"Goiânia","addressRegion":"GO","postalCode":"74893-020","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"18:00"}],"sameAs":["https://www.instagram.com/clinicathaysamedeiros/"]}</script>
-<meta name="theme-color" content="#2A0E1B">
+<meta name="theme-color" content="#FFFAF6">
 <link rel="preload" href="/assets/cg.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.className='js'</script>
 <style>
-@font-face{font-family:CG;src:url(/assets/cg.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Mr;src:url(/assets/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
-:root{--vinho:#2A0E1B;--fundo:#1E0913;--creme:#FFF3EC;--rosado:#EBCDD2;--ouro:#EBC283;--tinta:#241A1E;--suave:#674A55;--claro:#FFF6F0;--blush:#F4DEE5;--linha:rgba(235,194,131,.28);--miolo:72rem;--lado:max(1.25rem,calc(50% - var(--miolo)/2));--sai:cubic-bezier(.2,.7,.2,1)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{background:var(--vinho);scroll-behavior:smooth;scroll-padding-top:1rem;-webkit-text-size-adjust:100%}
-body{background:var(--fundo);color:var(--creme);font:400 1rem/1.5 Mr,Arial,sans-serif;overflow-x:clip;padding-bottom:5.5rem;-webkit-tap-highlight-color:transparent}
-h1,h2,h3,strong,legend{font-family:CG,Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.015em}
-h1{font-size:clamp(2.6rem,7vw,4.8rem);max-width:12ch}
-h2{font-size:clamp(2rem,4.5vw,3.4rem)}
-h3{font-size:1.35rem}
-ul{list-style:none}address,em{font-style:normal}a{color:inherit}button,input{font:inherit}[hidden]{display:none!important}
-.miolo{width:min(calc(100% - 2.5rem),var(--miolo));margin-inline:auto}
-.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-:focus-visible{outline:3px solid var(--creme);outline-offset:3px}a:focus-visible{border-radius:2px}
-label{cursor:pointer;touch-action:manipulation}
-#topo{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:5rem;padding-block:.5rem}
-.marca{display:flex;align-items:center;gap:.65rem;text-decoration:none;min-height:3rem}
-.marca img{width:auto;height:2.75rem}
-.marca strong{display:block;font:500 1.25rem/1.1 CG,Georgia,serif;white-space:nowrap}
-.marca em{display:block;margin-top:.2rem;color:var(--rosado);font-size:.82rem}
-#estado{max-width:12rem;color:var(--rosado);font-size:.85rem;font-weight:700;line-height:1.3;text-align:right}
-#estado.aberto::before{content:"";display:inline-block;width:.5rem;height:.5rem;margin-right:.35rem;border-radius:50%;background:#8ED6A2}
-#agenda{display:block}
-.booking{display:grid;grid-template-areas:"titulo" "regioes" "arte" "folha";gap:1.25rem;padding-block:1.5rem 3rem}
-.titulo{grid-area:titulo}.titulo p{max-width:32rem;margin-top:1rem;color:var(--rosado);font-size:1.05rem}
-.eyebrow{margin-bottom:.75rem!important;color:var(--ouro)!important;font-size:.75rem!important;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-.regioes{grid-area:regioes;display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;border:0;min-width:0}
-.regioes legend{grid-column:1/-1;margin-bottom:.65rem;color:var(--rosado);font:700 .9rem/1.3 Mr,Arial,sans-serif;letter-spacing:0}
-.regioes label{position:relative;min-width:0}
-.regioes input{position:absolute;inset:0;z-index:1;width:100%;height:100%;opacity:0;cursor:pointer}
-.regioes span{display:grid;place-items:center;min-height:3.25rem;padding:.4rem .25rem;border:1px solid var(--linha);border-radius:.35rem;color:var(--creme);font-weight:700;text-align:center;transition:background-color .18s,color .18s,border-color .18s,transform .18s}
-.regioes label:active span{transform:translateY(1px)}
-.regioes :checked+span{background:var(--ouro);border-color:var(--ouro);color:var(--tinta)}
-.regioes label:has(:focus-visible) span{outline:3px solid var(--creme);outline-offset:3px}
-.arte{grid-area:arte;position:relative;isolation:isolate;display:grid;place-items:center;min-height:21rem;height:38svh;max-height:27rem;overflow:hidden}
-.arte::before{content:"";position:absolute;z-index:-1;width:min(82%,22rem);aspect-ratio:1;border:1px solid var(--linha);border-radius:50%}
-.arte::after{content:"";position:absolute;z-index:-1;inset:20% 10%;background:radial-gradient(ellipse,rgba(235,194,131,.09),transparent 68%);pointer-events:none}
-.arte-linha{position:absolute;inset:0;width:100%;height:100%;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .35s var(--sai),transform .35s var(--sai),visibility .35s}
-.arte-linha.ativo{opacity:1;visibility:visible;transform:none}
-.traco{fill:none;stroke:var(--ouro);stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.traco path{stroke-dasharray:1;stroke-dashoffset:0}
-.ativo .traco path{animation:desenha .9s var(--sai) both}
-.traco .fino{opacity:.58;stroke-width:1}
-.zona{fill:var(--ouro);opacity:0;filter:blur(8px);transition:opacity .3s;pointer-events:none}
-.zona.on{opacity:.3}
-.folha{grid-area:folha;min-width:0}
-.js .folha{display:none}.js .folha.aberta{display:block}
-.folha>fieldset{border:0;min-width:0}
-.folha legend{margin-bottom:.35rem;font-size:1.55rem}
-.folha fieldset>p{margin-bottom:1rem;color:var(--rosado);font-size:.9rem}
-#lista{border-top:1px solid var(--linha)}
-#lista li{border-bottom:1px solid var(--linha)}
-#lista label{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.4rem;padding:.55rem .35rem}
-#lista input{position:absolute;inset:0;z-index:1;width:100%;height:100%;opacity:0;cursor:pointer}
-#lista b{font-family:Mr,Arial,sans-serif;font-size:1rem;font-weight:600;line-height:1.3;letter-spacing:0}
-#lista label:has(:focus-visible){outline:3px solid var(--creme);outline-offset:2px}
-#lista label:has(:checked){background:linear-gradient(90deg,rgba(235,194,131,.18),transparent)}
-.cx{flex:none;display:grid;place-items:center;width:1.5rem;height:1.5rem;border:1px solid var(--ouro);border-radius:50%}
-.cx svg{width:1rem;fill:none;stroke:var(--fundo);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:0}
-:checked~.cx{background:var(--ouro)}:checked~.cx svg{opacity:1}
-#mais{display:grid;gap:1.25rem;margin-top:1.5rem}
-#mais fieldset{border:0;min-width:0}
-#mais legend{margin-bottom:.65rem;font-size:1.25rem}
-#dias,.periodos,.primeira{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem}
-.primeira{grid-template-columns:1fr 1fr}
-#mais label{position:relative;height:100%}
-#mais input{position:absolute;inset:0;z-index:1;width:100%;height:100%;opacity:0;cursor:pointer}
-#mais span{display:grid;place-content:center;height:100%;min-height:3.1rem;padding:.3rem .2rem;border:1px solid var(--linha);border-radius:.3rem;color:var(--rosado);font-size:.85rem;font-weight:600;line-height:1.2;text-align:center}
-#mais :checked+span{background:var(--ouro);border-color:var(--ouro);color:var(--tinta)}
-#mais label:has(:focus-visible) span{outline:3px solid var(--creme);outline-offset:2px}
-#mais small{display:block;font-size:.72rem;font-weight:400}
-#barra{position:fixed;z-index:20;right:0;bottom:0;left:0;border-top:1px solid var(--linha);background:rgba(30,9,19,.97);padding:.6rem var(--lado) calc(.65rem + env(safe-area-inset-bottom))}
-#barra .miolo{display:flex;align-items:center;gap:1rem}
-#resumo{flex:1;min-width:0;overflow:hidden;color:var(--rosado);font-size:.85rem;font-weight:600;text-overflow:ellipsis;white-space:nowrap}
-#enviar{display:flex;flex:none;align-items:center;justify-content:center;gap:.55rem;min-height:3.3rem;padding:0 1.25rem;border-radius:.35rem;background:linear-gradient(100deg,#D9A75B,#FBE3B4 55%,#E2B36A);color:var(--tinta);font-weight:800;text-decoration:none}
-#enviar svg{width:1.35rem;fill:currentColor}
-#enviar:active{transform:translateY(1px)}
-.secao{padding-block:4rem}
-#como{background:var(--vinho)}
-#como ol{display:grid;gap:1.5rem;margin-top:2rem}
-#como li{padding-top:1rem;border-top:1px solid var(--linha);color:var(--rosado)}
-#como b{display:block;margin-bottom:.35rem;color:var(--creme);font-size:1.05rem}
-#thaysa{display:grid;gap:2rem;background:var(--blush);color:var(--tinta)}
-.retrato{max-width:28rem;margin-inline:auto}
-.retrato img{display:block;width:100%;height:auto;border-radius:10rem 10rem 0 0}
-#thaysa .crf{margin:.8rem 0;color:#744515;font-weight:800}
-#thaysa p:last-child{max-width:34rem;color:var(--suave);font-size:1.05rem}
-#vozes{background:var(--claro);color:var(--tinta)}
-#vozes>div{display:grid;gap:1rem;margin-top:2rem}
-blockquote{padding:1.35rem;border:1px solid #ead8ce;border-radius:.35rem;background:#fff;color:var(--suave)}
-blockquote footer{margin-top:.8rem;color:var(--tinta);font-weight:800}
-#fim{display:grid;gap:2.5rem;background:var(--claro);color:var(--tinta)}
-#perguntas h3{margin-top:1.5rem;padding-top:.8rem;border-top:1px solid #dfc9b8;font-size:1.2rem}
-#perguntas p{margin-top:.25rem;color:var(--suave)}
-.mapa{height:19rem;margin-top:1.25rem;overflow:hidden;border-radius:.35rem;background:#e5e3df}
-.mapa iframe{display:block;width:100%;height:100%;border:0}.js .mapa:not(.perto) iframe{display:none}
-#onde address{margin-top:1rem;color:var(--suave)}
-.rota{display:flex;align-items:center;justify-content:center;min-height:3.2rem;margin-top:1rem;padding:0 1.25rem;border:1px solid var(--tinta);border-radius:.35rem;font-weight:800;text-decoration:none}
-#pe{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.25rem;padding:.65rem var(--lado);background:var(--vinho);font-size:.9rem}
-#pe>*{display:flex;align-items:center;min-height:2.8rem}
-.js .revela{opacity:0;transform:translateY(1.25rem);transition:opacity .55s var(--sai),transform .55s var(--sai),clip-path .55s var(--sai)}
-.js .revela.clip{clip-path:inset(0 0 100% 0);transform:none}
-.js .revela.visto{opacity:1;transform:none;clip-path:inset(0)}
-@supports (animation-timeline:view()){
-.js .revela{animation:revela-sobe linear both;animation-duration:auto;animation-timeline:view();animation-range:entry 0% cover 38%;transition:none}
-.js .revela.clip{animation-name:revela-clip}
+@font-face{font-family:C;src:url(/assets/cg.woff2) format("woff2");font-display:swap}@font-face{font-family:M;src:url(/assets/manrope.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;background:#fffaf6;color:#4a2c36;font:15px/1.6 M,sans-serif;--rose:#d88e9b;--rust:#9c405d;--gold:#c49748;--wine:#351c26;--cream:#fffaf6;--surface:#fffdfb;--line:#ead9d6}
+button,a{cursor:pointer;color:inherit;font:inherit;text-decoration:none;background:none;border:none;padding:0;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+button:hover,a:hover{color:var(--rust)}header,nav,.bar,#thumbs,#filters,.row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{padding:12px 6vw;background:#fff;border-bottom:1px solid var(--line)}nav{gap:3vw;font-size:14px}
+.brand{display:inline-flex;flex:none}.brand-logo{display:block;width:clamp(190px,19vw,300px);height:auto}small,.tag{display:block;font:11px/1.6 M;letter-spacing:.18em;text-transform:uppercase;color:var(--rust)}
+.cta{background:var(--rust);color:white;border-radius:40px;padding:12px 22px;font-size:14px;box-shadow:0 8px 24px #9c405d24}.cta:hover{color:white;background:#7d3049}
+section{padding:6vw max(6vw,calc(50vw - 620px))}
+#cases,#sobre{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:7vw}
+#cases{padding-block:clamp(32px,5vh,72px);background:radial-gradient(ellipse at 86% 40%,#eddac8,transparent 57%)}
+h1,h2,h3,p{margin:0}h1,h2{font:clamp(48px,6.4vw,100px)/1 C;letter-spacing:-.045em;margin:18px 0}h2{font-size:clamp(42px,5vw,78px)}em{font-style:normal;color:var(--rust)}
+p{max-width:44ch;color:#70534a}#tabs{margin:28px 0 20px;border-top:1px solid var(--line)}
+#tabs button{width:100%;display:flex;gap:16px;justify-content:flex-start;font:clamp(21px,2vw,32px) C;padding:14px 10px;border:1px solid transparent;border-bottom-color:var(--line);text-align:left}
+#tabs button:before{content:attr(data-num);font:12px M;color:var(--rust)}#tabs button[aria-pressed=true]{color:var(--rust);border-color:var(--rust)}#tabs button[aria-pressed=true]:after{content:'→';margin-left:auto}
+.link{font-size:14px;text-decoration:underline;text-underline-offset:6px}
+figure{margin:0;min-width:0;justify-self:center;width:min(100%,58vh);position:relative}
+#zoom,.stage,#thumbs button{container-type:size;display:grid;place-items:center}
+#zoom{width:100%;height:min(58vh,39vw);position:relative}
+#photo{display:none}
+.pair{width:min(100cqw,calc((100cqh - var(--labels)) * var(--ratio)));display:flex;gap:1px;background:#f8ede3;border-radius:10px;overflow:hidden;--labels:24px}
+.stack{flex-direction:column;--labels:48px}
+.pane{flex:1;min-width:0}
+.shot{display:block;aspect-ratio:var(--aspect);background-repeat:no-repeat}
+.pane b{display:block;text-align:center;font:11px/24px M;text-transform:uppercase;letter-spacing:.17em;background:#57362d;color:white}
+.pane:last-child b{background:#81452f}
+.stage{width:94vw;height:75dvh}
+#zoom>span{position:absolute;right:8px;top:8px;width:40px;line-height:40px;font-size:23px;background:#fffc;border-radius:50%}
+.bar{margin:14px 0;gap:8px}#thumbs{gap:8px}#thumbs button{border-radius:8px;overflow:hidden;border:2px solid transparent;padding:2px}#thumbs button{width:54px;height:54px}#thumbs .pair{--labels:0px;border-radius:5px}#thumbs b{display:none}#thumbs [aria-pressed=true]{border-color:var(--rust)}
+#pick{color:var(--rust);font-size:14px}figcaption{font-size:12px;color:#73564b}
+#servicos{background:#fffdf9}#filters{justify-content:flex-start;margin:26px 0;gap:8px}#filters button{border:1px solid var(--line);border-radius:30px;padding:0 20px}#filters [aria-pressed=true]{background:#532f27;color:white}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:0 6vw}.row{border-top:1px solid var(--line);padding:22px 0}.row h3{font:28px C}.row p{font-size:14px;margin-top:4px}.row{position:relative}.row .link{position:relative;z-index:1;color:var(--rust)}
+.book{border:1px solid var(--line);border-radius:30px;padding:0 14px;white-space:nowrap;font-size:14px}
+.book:after{content:"";position:absolute;inset:0}
+.book:hover,.book:focus-visible{background:#532f27;color:white}
+@media(max-width:940px){#list{grid-template-columns:1fr}.row{gap:8px}.book{padding:0 10px;font-size:13px}}
+dialog{padding:0;border:none;background:transparent;max-width:96vw;max-height:96dvh}dialog::backdrop{background:#21100eee}dialog button{color:white;display:flex;margin:auto}
+@media(max-width:940px){nav{display:none}#cases{gap:4vw}#thumbs button{width:44px;height:44px}}
+@media(max-width:760px){
+header{padding:14px 4vw;gap:6px}.brand{font-size:21px}.brand small{font-size:7px}header .cta{padding:8px 11px;font-size:12px}
+section{padding:42px 5vw}#cases,#sobre,#list{display:block}#cases{padding-block:24px}h1{font-size:clamp(40px,11vw,64px);margin:6px 0 10px}.tag{font-size:10px}#intro p{font-size:13px}
+#tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;border:0;margin:15px 0}
+#tabs button{font:12px/1.25 M;border:1px solid var(--line);padding:6px;border-radius:10px;justify-content:center;text-align:center}#tabs button:before,#tabs button[aria-pressed=true]:after{display:none}#tabs button[aria-pressed=true]{background:#532f27;color:white}
+figure{margin:auto;width:min(100%,448px)}#zoom{height:min(90vw,448px)}#cases{display:flex;flex-direction:column;gap:0}#intro{width:100%;display:contents}#intro>*{width:100%}#intro .link{order:3;margin-top:14px}
+#pick{font-size:12px}#thumbs{gap:3px}#filters{gap:4px}#filters button{flex:1;padding:0 4px;font-size:13px}.row h3{font-size:24px}}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes rise{from{opacity:0;transform:translateY(16px)}}
+ @keyframes unveil{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+ @keyframes point{from{opacity:0;transform:translateX(-15px)}}
+ @keyframes select{50%{transform:scale(1.1)}}
+ h1,#intro p,#tabs button,.enter,dialog[open]{animation:rise .58s ease-out backwards}
+ #intro p{animation-delay:.09s}
+ #tabs button,.row.enter{animation-delay:calc(var(--i) * 65ms)}
+ #tabs [aria-pressed=true]:after{animation:point .4s ease-out}
+ #zoom .pane,.stage .pane{animation:unveil .55s cubic-bezier(.2,.75,.2,1) backwards}
+ #zoom .pane:last-child,.stage .pane:last-child{animation-delay:.13s}
+ 
+ button,a{transition:background-color .22s,color .22s,transform .22s,border-color .22s}
+ @media(hover:hover){.cta:hover,#thumbs button:hover{transform:translateY(-3px)}}
 }
-@keyframes revela-sobe{from{opacity:0;transform:translateY(1.25rem)}to{opacity:1;transform:none}}
-@keyframes revela-clip{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0)}}
-@keyframes desenha{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@media(min-width:600px){
- body{font-size:1.0625rem}
- #mais span{font-size:.95rem}
- #dias{grid-template-columns:repeat(6,1fr)}
- #resumo{font-size:.95rem}
- #enviar{min-height:3.5rem;padding-inline:1.75rem}
- #como ol,#vozes>div{grid-template-columns:repeat(3,1fr);gap:1.5rem}
- blockquote{padding:1.6rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#sobre{background:radial-gradient(ellipse at 85% 75%,#e6cab5,transparent 55%),#fbf7f1;padding-block:clamp(52px,6vw,94px);grid-template-columns:1.15fr 1fr;border-bottom:1px solid var(--line)}
+#sobre small:before{content:"";display:inline-block;width:32px;height:1px;background:currentColor;vertical-align:middle;margin-right:12px}
+#sobre h1{font-size:clamp(64px,7.8vw,114px);line-height:.89;margin:28px 0}
+#sobre p{font-size:17px;max-width:42ch}
+.actions{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;margin-top:32px}
+.portrait{width:min(94%,440px);position:relative;justify-self:center;animation-delay:.14s}
+#sobre .portrait img{width:100%;display:block;border-radius:4px 48% 4px 32%;margin:0}
+.portrait:before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid #ab795a;border-radius:4px 48% 4px 32%;pointer-events:none}
+.portrait:after{content:"TM";position:absolute;bottom:8%;left:-5%;display:grid;place-items:center;width:22%;aspect-ratio:1;border-radius:50%;background:#fbf7f1;color:var(--rust);font:clamp(30px,3.4vw,52px) C;letter-spacing:-.13em;text-indent:-.13em;outline:1px solid #cda98e;outline-offset:-6px}
+@media(max-width:760px){
+ #sobre{text-align:center;display:flex;flex-direction:column;gap:24px;padding:32px 5vw}
+ #sobre h1{font-size:clamp(50px,14vw,74px);margin:16px 0}
+ #sobre p{font-size:14px;max-width:38ch;margin:auto}
+ #sobre small{font-size:9px}#sobre small:before{display:none}
+ .portrait{order:-1;width:min(58vw,248px)}.portrait:before{inset:-8px -8px 8px 8px}
+ .actions{justify-content:center;margin-top:18px;gap:4px 14px}.actions a{font-size:13px}.actions .cta{padding:10px 14px}
 }
-@media(min-width:850px){
- #topo{min-height:6rem}
- .booking{grid-template-columns:minmax(0,1.08fr) minmax(20rem,.92fr);grid-template-areas:"titulo arte" "regioes arte" "folha arte";column-gap:3.5rem;align-items:start;padding-block:3rem 5rem}
- .arte{position:sticky;top:1rem;grid-row:1/4;height:calc(100svh - 14rem);min-height:min(34rem,calc(100svh - 14rem));max-height:42rem}
- .titulo p{margin-top:1.25rem}
- .regioes{gap:.65rem}.regioes span{min-height:3.6rem}
- .folha{padding-top:1rem}
- #lista{display:grid;grid-template-columns:1fr 1fr;column-gap:1.5rem}
- #lista li:last-child{grid-column:1/-1}
- #mais{grid-template-columns:1.4fr 1fr;gap:1.5rem}
- #mais fieldset:first-child{grid-row:1/3}
- #thaysa{grid-template-columns:minmax(0,.85fr) minmax(0,1fr);align-items:center;column-gap:4rem}
- .retrato{margin:0}
- #fim{grid-template-columns:1fr 1fr;column-gap:4rem}
- .mapa{height:22rem}
+#instagram{display:grid;grid-template-columns:1.1fr 3fr;align-items:center;gap:4vw;background:#fffdf9;border-bottom:1px solid var(--line)}
+#instagram h2{font-size:clamp(42px,4.6vw,72px);line-height:.98}
+.profile{gap:9px;font-size:14px;color:var(--rust);border-bottom:1px solid var(--line)}
+.profile:hover{border-color:currentColor}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5vw;min-width:0}
+.reels a{display:block;font:clamp(19px,1.7vw,26px)/1.2 C}
+.reels span{display:block;overflow:hidden;border-radius:16px;margin-bottom:14px;background:#eeded1}
+.reels img{display:block;width:100%;height:auto}
+.reels a:after{content:"↗";float:right;color:var(--rust);font:16px M}
+@media(prefers-reduced-motion:no-preference){
+ .reels img{transition:transform .5s ease}
+ .reels a:is(:hover,:focus-visible) img{transform:scale(1.04)}
+ .reels a:nth-child(2){animation-delay:.1s}.reels a:nth-child(3){animation-delay:.2s}
 }
-@media(max-width:420px){.marca em{display:none}#estado{font-size:.78rem}.miolo{width:min(calc(100% - 2rem),var(--miolo))}.arte{min-height:19rem}.regioes span{font-size:.92rem}#resumo{font-size:.78rem}#enviar{padding-inline:1rem}}
-@media(max-width:849px) and (max-height:700px){#topo{min-height:4rem}.booking{gap:.75rem;padding-top:.75rem}.titulo p:not(.eyebrow){display:none}.titulo .eyebrow{margin-bottom:.4rem}h1{font-size:2.25rem}.arte{height:10rem;min-height:9rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .revela{opacity:1;transform:none;clip-path:inset(0)}}
+@media(max-width:1100px){nav{gap:1.6vw;font-size:13px}#instagram{display:block}.reels{margin-top:22px}}
+@media(max-width:700px){
+ .reels{display:flex;overflow-x:auto;gap:16px;margin-inline:-5vw;padding:0 5vw 12px;scroll-snap-type:x mandatory;scroll-padding:5vw;scrollbar-color:#be9983 transparent;scrollbar-width:thin}
+ .reels a{flex:none;width:min(64vw,265px);scroll-snap-align:start;font-size:23px}
+}
+#agenda{background:#211815;color:#fff8f1;border-top:3px solid #d9aa8b;padding:38px max(6vw,calc(50vw - 632px)) 14px}
+.foot-grid{display:grid;grid-template-columns:1.35fr .86fr 1.18fr 1fr;gap:28px;align-items:start}
+#agenda h2{display:flex;align-items:center;gap:8px;color:#efbd9b;font:600 15px/1.6 M;margin:0 0 8px;letter-spacing:0}
+#agenda svg{width:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#agenda a{min-height:32px;width:fit-content;display:flex;justify-content:flex-start}
+#agenda a:hover,#agenda a:focus-visible{color:#efbd9b;text-decoration:underline;text-underline-offset:4px}
+#agenda .brand{display:block;font-size:32px;text-align:left}
+#agenda small{color:#efbd9b;letter-spacing:.32em}
+#agenda .registro{margin-top:16px;font-size:14px;color:#efbd9b}
+.credits{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:28px;padding-top:12px;border-top:1px solid #ffffff36;font-size:13px}
+@media(max-width:1100px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){
+ .foot-grid{grid-template-columns:1fr;gap:22px}
+ #agenda{padding-block:30px 18px}
+ #agenda a{min-height:44px}
+ #agenda h2{margin-bottom:4px}
+ .credits{flex-direction:column;gap:0;padding-top:20px;margin-top:18px}
+}
+/* Identidade visual Thaysa Medeiros */
+p{color:#70515b}
+section h1,section h2{color:#a67c32}section em{color:#c86880}
+#cases{background:radial-gradient(ellipse at 86% 40%,#f2dce2,transparent 57%),var(--cream)}
+.pair{background:#f8e9ec}.pane b{background:#5a3040}.pane:last-child b{background:var(--rust)}
+#servicos,#instagram{background:var(--surface)}
+#filters [aria-pressed=true],.book:hover,.book:focus-visible{background:var(--wine)}
+#tabs button[aria-pressed=true],#tabs button[aria-pressed=true]:hover{background:#e8b7c1;color:#211619;border-color:#e8b7c1}
+#tabs button[aria-pressed=true]:before{color:#5a343e}
+dialog::backdrop{background:#261118ee}
+#sobre{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 84% 76%,#f2dce2,transparent 56%),var(--cream);border-bottom-color:var(--line)}
+#sobre>*{position:relative;z-index:1}
+#sobre:before{content:"";position:absolute;z-index:0;width:min(38vw,430px);aspect-ratio:320/506;left:35%;top:4%;background:url(/assets/marca-emblema.webp) center/contain no-repeat;opacity:.07;transform:rotate(-7deg);pointer-events:none}
+.portrait:before{border-color:var(--gold)}
+.portrait:after{content:"";background:var(--cream) url(/assets/marca-emblema.webp) center/62% auto no-repeat;color:transparent;outline-color:#d8b46e}
+#instagram{border-bottom-color:var(--line)}.reels span{background:#f3e2e5}
+#agenda{background:#e8b7c1;color:#211619;border-top-color:var(--gold)}
+#agenda h2,#agenda small,#agenda .registro{color:#5a343e}
+#agenda a:hover,#agenda a:focus-visible{color:#7d3049}
+#agenda .credits{border-top-color:#5a343e38}
+.footer-brand{display:flex;align-items:center;gap:16px}.footer-mark{display:block;width:82px;height:auto;flex:none}.footer-brand .registro{margin-top:0;max-width:18ch}
+@media(prefers-reduced-motion:no-preference){
+ .brand-logo{transition:transform .35s ease,filter .35s ease}.brand:hover .brand-logo{transform:translateY(-2px);filter:saturate(1.08)}
+ #sobre:before{animation:brand-breathe 7s ease-in-out infinite alternate}@keyframes brand-breathe{to{opacity:.11;transform:rotate(-4deg) translateY(-8px)}}
+}
+@media(max-width:760px){header{padding:9px 4vw}.brand-logo{width:clamp(154px,45vw,188px)}#sobre:before{width:72vw;left:48%;top:18%;opacity:.045}.footer-brand{justify-content:center;text-align:left}.footer-mark{width:68px}}
+@media(max-width:370px){header .cta{font-size:0;padding:8px 12px}header .cta:before{content:"Agendar";font-size:12px}.brand-logo{width:150px}}
 </style>
 </head>
 <body>
-<header id="topo" class="miolo">
- <a class="marca" href="#agenda"><img src="/assets/marca.webp" width="66" height="100" alt=""><span><strong>Thaysa Medeiros</strong><em>Estética avançada em Goiânia</em></span></a>
- <p id="estado">Terça a sábado, 8h às 18h</p>
-</header>
-<main>
-<form id="agenda" onsubmit="return false">
- <div class="booking miolo">
-  <div class="titulo">
-   <p class="eyebrow">Agendamento</p>
-   <h1>O que vamos cuidar hoje?</h1>
-   <p>Marque o que deseja. A mensagem já vai pronta para o WhatsApp.</p>
-  </div>
-  <fieldset class="regioes">
-   <legend>Escolha uma região</legend>
-   <label><input type="radio" name="r" value="rosto"><span>Rosto</span></label>
-   <label><input type="radio" name="r" value="corpo"><span>Corpo</span></label>
-   <label><input type="radio" name="r" value="cabelo"><span>Cabelo</span></label>
-  </fieldset>
-  <div class="arte" aria-hidden="true">
-   <svg class="arte-linha ativo" data-r="rosto" viewBox="0 0 420 560">
-    <g class="traco">
-     <path pathLength="1" d="M281 91c-22-35-69-47-111-31-46 18-70 64-62 113 4 25 13 47 27 65-11 23-11 50-1 73 9 21 24 37 44 47"/>
-     <path pathLength="1" d="M281 91c-2 26 2 48 15 67 10 15 14 30 12 47-2 21-13 39-29 51"/>
-     <path pathLength="1" d="M286 176c7 22 4 45-8 65l-13 22c-3 6-1 10 7 11l15 2"/>
-     <path pathLength="1" d="M279 222c-6 21-1 42 14 58"/>
-     <path pathLength="1" d="M267 300c-4 24 0 47 12 68"/>
-     <path pathLength="1" d="M156 373c-25 18-50 42-66 73-14 27-20 58-19 92"/>
-     <path pathLength="1" d="M282 368c24 17 46 41 63 70 15 25 23 55 24 89"/>
-     <path pathLength="1" class="fino" d="M213 183c12-7 24-6 34 1-10 8-22 9-34-1z"/>
-     <path pathLength="1" class="fino" d="M270 267c8 4 16 3 23-2-9-4-16-3-23 2z"/>
-     <path pathLength="1" class="fino" d="M168 208c-17-9-26 1-23 17 3 15 13 23 25 19"/>
-     <path pathLength="1" class="fino" d="M158 132c-13 48-7 86 8 121 11 27 15 55 9 83"/>
-     <path pathLength="1" class="fino" d="M126 110c-16 46-12 85-1 123 9 31 9 64-2 94"/>
-    </g>
-    <g class="zonas">
-     <ellipse class="zona" data-z="expressao" cx="240" cy="180" rx="42" ry="34"/>
-     <ellipse class="zona" data-z="pele" cx="218" cy="238" rx="48" ry="43"/>
-     <ellipse class="zona" data-z="boca" cx="278" cy="265" rx="31" ry="23"/>
-     <ellipse class="zona" data-z="contorno" cx="225" cy="327" rx="50" ry="48"/>
-    </g>
-   </svg>
-   <svg class="arte-linha" data-r="corpo" viewBox="0 0 420 560">
-    <g class="traco">
-     <path pathLength="1" d="M210 44c-16 0-28 12-28 29s12 29 28 29 28-12 28-29-12-29-28-29z"/>
-     <path pathLength="1" d="M183 80c-20 12-31 32-35 57l-16 84c-3 17 2 29 15 30 10 1 17-7 21-22l9-36-7 93-18 126c-3 21 0 39 8 55l-8 58c-1 9 4 13 12 12 8-1 12-7 14-17l17-88 7-69 7 69 17 88c2 10 6 16 14 17 8 1 13-3 12-12l-8-58c8-16 11-34 8-55l-18-126-7-93 9 36c4 15 11 23 21 22 13-1 18-13 15-30l-16-84c-4-25-15-45-35-57"/>
-     <path pathLength="1" class="fino" d="M174 137c22 13 50 13 72 0"/>
-     <path pathLength="1" class="fino" d="M164 224c24 12 68 12 92 0"/>
-     <path pathLength="1" class="fino" d="M210 109v170"/>
-     <path pathLength="1" class="fino" d="M189 323c4 25 5 48 2 72"/>
-     <path pathLength="1" class="fino" d="M231 323c-4 25-5 48-2 72"/>
-    </g>
-    <g class="zonas">
-     <ellipse class="zona" data-z="colo" cx="210" cy="142" rx="64" ry="35"/>
-     <ellipse class="zona" data-z="abdomen" cx="210" cy="240" rx="55" ry="48"/>
-     <ellipse class="zona" data-z="pernas" cx="181" cy="407" rx="31" ry="88"/>
-     <ellipse class="zona" data-z="pernas" cx="239" cy="407" rx="31" ry="88"/>
-    </g>
-   </svg>
-   <svg class="arte-linha" data-r="cabelo" viewBox="0 0 420 560">
-    <g class="traco">
-     <path pathLength="1" d="M215 58c-50 0-88 35-89 88-1 32 7 59 3 92-5 51-25 92-17 139 7 40 31 67 65 79"/>
-     <path pathLength="1" d="M215 58c48 0 85 34 88 83 2 34-7 63-2 98 6 49 27 88 20 134-6 39-29 65-63 77"/>
-     <path pathLength="1" d="M145 104c-12 69 14 115 1 175-9 40-31 70-23 111"/>
-     <path pathLength="1" d="M283 103c13 66-14 116-1 176 9 39 30 68 23 109"/>
-     <path pathLength="1" class="fino" d="M174 93c-9 57 8 98-2 147-7 34-20 61-12 94"/>
-     <path pathLength="1" class="fino" d="M258 91c10 54-8 99 2 147 7 33 20 59 13 93"/>
-     <path pathLength="1" class="fino" d="M172 153c10-22 29-34 52-36"/>
-     <path pathLength="1" d="M249 119c18 9 29 25 30 46 1 19-5 36-15 50l-12 19c-3 6-1 10 7 11l14 2"/>
-     <path pathLength="1" d="M269 250c-5 17-2 32 8 46"/>
-     <path pathLength="1" class="fino" d="M256 271c7 3 13 2 18-2-7-3-12-3-18 2z"/>
-     <path pathLength="1" d="M190 390c-7 26-4 52 4 78"/>
-     <path pathLength="1" d="M251 390c7 26 4 52-4 78"/>
-    </g>
-    <g class="zonas"><ellipse class="zona" data-z="couro" cx="215" cy="119" rx="94" ry="69"/></g>
-   </svg>
-  </div>
-  <div class="folha" id="folha">
-   <fieldset>
-    <legend>Quais cuidados?</legend>
-    <p>Pode marcar mais de um.</p>
-    <ul id="lista">
-     <li data-r="rosto"><label><input type="checkbox" name="p" value="Limpeza de Pele" data-z="pele"><span><b>Limpeza de Pele</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto"><label><input type="checkbox" name="p" value="Toxina Botulínica" data-z="expressao"><span><b>Toxina Botulínica</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto"><label><input type="checkbox" name="p" value="Peeling Químico" data-z="pele"><span><b>Peeling Químico</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto"><label><input type="checkbox" name="p" value="Preenchimento Labial" data-z="boca"><span><b>Preenchimento Labial</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto"><label><input type="checkbox" name="p" value="Microagulhamento" data-z="pele"><span><b>Microagulhamento</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto"><label><input type="checkbox" name="p" value="Bigode Chinês" data-z="boca"><span><b>Bigode Chinês</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto"><label><input type="checkbox" name="p" value="Laser CO2 Fracionado" data-z="pele"><span><b>Laser CO2 Fracionado</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto"><label><input type="checkbox" name="p" value="Harmonização Facial" data-z="contorno"><span><b>Harmonização Facial</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="corpo"><label><input type="checkbox" name="p" value="Drenagem Linfática" data-z="pernas"><span><b>Drenagem Linfática</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="corpo"><label><input type="checkbox" name="p" value="Massagem Modeladora" data-z="abdomen pernas"><span><b>Massagem Modeladora</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="corpo"><label><input type="checkbox" name="p" value="Criolipólise" data-z="abdomen"><span><b>Criolipólise</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="corpo"><label><input type="checkbox" name="p" value="Radiofrequência Corporal" data-z="abdomen"><span><b>Radiofrequência Corporal</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="corpo"><label><input type="checkbox" name="p" value="PEIM para Vasinhos" data-z="pernas"><span><b>PEIM para Vasinhos</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="corpo"><label><input type="checkbox" name="p" value="Depilação a Laser" data-z="colo pernas"><span><b>Depilação a Laser</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto corpo"><label><input type="checkbox" name="p" value="Bioestimulador de Colágeno" data-z="contorno colo"><span><b>Bioestimulador de Colágeno</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto corpo"><label><input type="checkbox" name="p" value="Fios de PDO" data-z="contorno colo"><span><b>Fios de PDO</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="cabelo"><label><input type="checkbox" name="p" value="Terapia Capilar" data-z="couro"><span><b>Terapia Capilar</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-     <li data-r="rosto corpo cabelo"><label><input type="checkbox" name="p" value="avaliacao"><span><b>Não sei ainda, quero uma avaliação</b></span><i class="cx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></label></li>
-    </ul>
-   </fieldset>
-   <div id="mais" hidden>
-    <fieldset><legend>Quando prefere?</legend><div id="dias"></div><div class="periodos">
-     <label><input type="radio" name="h" value="" checked><span>Qualquer hora</span></label>
-     <label><input type="radio" name="h" value="de manhã"><span>Manhã</span></label>
-     <label><input type="radio" name="h" value="à tarde"><span>Tarde</span></label>
-    </div></fieldset>
-    <fieldset><legend>É sua primeira vez?</legend><div class="primeira">
-     <label><input type="radio" name="v" value="É a minha primeira vez."><span>Sim</span></label>
-     <label><input type="radio" name="v" value="Já sou paciente."><span>Já sou paciente</span></label>
-    </div></fieldset>
-   </div>
-  </div>
- </div>
- <div id="barra"><div class="miolo">
-  <p id="resumo" aria-live="polite">Nada marcado? Peça uma avaliação.</p>
-  <a id="enviar" target="_blank" rel="noopener" href="https://wa.me/5562985394226?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.7-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.5-1.8-3.1-3-.1-.2 0-.4.1-.5l.5-.7c.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1 1.9-.6 3 .9 2.6 3.1 4.7 5.9 5.7 1.6.5 2.5.2 3-.3.4-.4.6-1.2.5-1.3z"/></svg>Agendar no WhatsApp</a>
- </div></div>
-</form>
-<section id="como" class="secao"><div class="miolo">
- <h2 class="revela">Como funciona</h2>
- <ol><li class="revela"><b>Você manda a mensagem.</b>Ela já vai escrita, com o que você marcou.</li>
- <li class="revela"><b>A avaliação é só sua.</b>Thaysa analisa a sua necessidade e os seus objetivos.</li>
- <li class="revela"><b>Tudo é explicado antes.</b>O protocolo só começa depois que você entende cada etapa.</li></ol>
-</div></section>
-<section id="thaysa" class="secao miolo">
- <div class="retrato revela clip"><img src="/assets/thaysa.webp" width="506" height="640" loading="lazy" decoding="async" alt="Dra. Thaysa Medeiros na clínica"></div>
- <div class="revela"><h2>Dra. Thaysa Medeiros</h2><p class="crf">Farmacêutica Esteta, CRF-18203</p><p>Ela conduz os protocolos da clínica, com foco em naturalidade, técnica e bem-estar.</p></div>
+<header><a class="brand" href="#" aria-label="Thaysa Medeiros, voltar ao início"><img class="brand-logo" src="/assets/marca-horizontal.webp" width="1100" height="405" alt="Thaysa Medeiros — Estética, beleza e bem-estar"></a><nav><a href="#sobre">A doutora</a><a href="#servicos">Procedimentos</a><a href="#cases">Antes e depois</a><a href="#instagram">Instagram</a><a href="#onde">Localização</a></nav><a class="cta" id="review" href="#agenda">Agendar avaliação ↗</a></header>
+<section id="sobre">
+<div><small>Dra. Thaysa Medeiros, Farmacêutica Esteta</small>
+<h1>Dra. Thaysa<br><em>Medeiros</em></h1>
+<p>A Dra. Thaysa atua em estética facial, corporal e terapia capilar em Goiânia. Na consulta, ela escuta o que você quer mudar e explica as opções para o seu caso.</p>
+<div class="actions"><a href="#agenda" class="cta">Agendar avaliação ↗</a><a class="link" href="#servicos">Ver procedimentos ↓</a></div></div>
+<div class="portrait"><img src="/assets/thaysa.webp" alt="Dra. Thaysa Medeiros" fetchpriority="high"></div>
 </section>
-<section id="vozes" class="secao"><div class="miolo">
- <h2 class="revela">Quem já foi conta</h2>
- <div><blockquote class="revela"><p>Atendimento impecável e resultado acima das expectativas! A Dra. Thaysa é extremamente profissional e cuidadosa em cada detalhe. Ambiente acolhedor e muito bem estruturado. Super recomendo!</p><footer>Mirian, no Google</footer></blockquote>
- <blockquote class="revela"><p>Ótima clínica! A Dra. Thaysa transmite muita confiança e segurança. Os procedimentos são realizados com muito cuidado e profissionalismo. Saí completamente satisfeita e já marquei o retorno!</p><footer>Eloisa, no Google</footer></blockquote>
- <blockquote class="revela"><p>Profissional incrível! Muito dedicada, atenciosa e com um conhecimento técnico impressionante. Os resultados foram maravilhosos e o espaço é lindo. Já indiquei para várias amigas e todas adoraram!</p><footer>Geovana, no Google</footer></blockquote></div>
-</div></section>
-<section id="fim" class="secao miolo">
- <div id="perguntas" class="revela"><h2>Perguntas</h2>
-  <h3>Preciso de avaliação?</h3><p>Sim. Ela vem antes de qualquer protocolo.</p>
-  <h3>Posso marcar mais de um cuidado?</h3><p>Pode. Todos vão juntos na mesma mensagem.</p>
-  <h3>O horário já fica marcado?</h3><p>Ainda não. Você diz a preferência e a clínica confirma no WhatsApp.</p>
- </div>
- <div id="onde" class="revela"><h2>Onde fica</h2>
-  <div class="mapa"><iframe title="Mapa do Google: Clínica Thaysa Medeiros, Avenida Parque Atheneu, Goiânia" src="https://www.google.com/maps?q=Thaysa+Medeiros+Est%C3%A9tica+Beleza+e+Bem-estar+Goi%C3%A2nia+GO&amp;z=17&amp;hl=pt-BR&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-  <address>Avenida Parque Atheneu, Qd. 07, Lt. 23,<br>Unidade 301, Sala 3, Goiânia, GO<br>Terça a sábado, das 8h às 18h</address>
-  <a class="rota" href="https://www.google.com/maps/search/?api=1&amp;query=Thaysa+Medeiros+Est%C3%A9tica+Beleza+e+Bem-estar+Goi%C3%A2nia+GO" target="_blank" rel="noopener">Como chegar</a>
- </div>
+<section id="servicos"><small>Rosto, corpo e cabelo</small><h2>Procedimentos</h2><p>Escolha o procedimento para agendar pelo WhatsApp.</p>
+<div id="filters"></div><div id="list"></div></section>
+<section id="cases">
+<div id="intro"><span class="tag">Estética avançada · Goiânia</span><h2>Antes <em>&amp;</em> depois</h2>
+<p>Escolha um procedimento para ver três comparações de antes e depois.</p>
+<div id="tabs"></div><a href="#servicos" class="link">Ver os 17 procedimentos ↓</a></div>
+<figure><button id="zoom" aria-label="Ampliar comparação"><img id="photo" alt=""><span>⤢</span></button>
+<div class="bar"><div id="thumbs"></div><a id="pick" target="_blank" rel="noopener">Agendar ↗</a></div>
+<figcaption aria-live="polite"><strong id="caption"></strong> · Os resultados variam de pessoa para pessoa.</figcaption></figure></section>
+<dialog><div id="detail" style="color:white;text-align:center;font-size:13px"></div><button>Fechar ×</button><div class="stage"></div></dialog>
+<section id="instagram" aria-labelledby="ig-title">
+<div><small>Instagram</small><h2 id="ig-title">Na clínica <em>com a Dra. Thaysa</em></h2>
+<a class="profile" href="https://www.instagram.com/clinicathaysamedeiros/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="18" cy="6" r=".65"/></svg>@clinicathaysamedeiros ↗</a></div>
+<div class="reels">
+<a href="https://www.instagram.com/reel/DhGo4gwRULY/" target="_blank" rel="noopener" aria-label="Assistir no Instagram ao Reel sobre autocuidado"><span><img loading="lazy" src="/assets/DhGo4gwRULY.jpg" width="360" height="640" alt=""></span>Autocuidado</a>
+<a href="https://www.instagram.com/reel/Dbqmc6yx_e-/" target="_blank" rel="noopener" aria-label="Assistir no Instagram ao Reel sobre microagulhamento"><span><img loading="lazy" src="/assets/Dbqmc6yx_e-.jpg" width="360" height="640" alt=""></span>Microagulhamento</a>
+<a href="https://www.instagram.com/reel/De0Aln9x_ut/" target="_blank" rel="noopener" aria-label="Assistir no Instagram ao Reel sobre Botox"><span><img loading="lazy" src="/assets/De0Aln9x_ut.jpg" width="360" height="640" alt=""></span>Botox</a>
+</div>
 </section>
-</main>
-<footer id="pe"><span>© <span id="ano"></span> Thaysa Medeiros</span><a href="https://wa.me/5562985394226" target="_blank" rel="noopener">(62) 98539-4226</a><a href="https://www.instagram.com/clinicathaysamedeiros/" target="_blank" rel="noopener">Instagram</a><a href="https://narcizotech.com.br" target="_blank" rel="noopener">Desenvolvido por Narcizo Tech</a></footer>
-<script>(()=>{
-const d=document,$=s=>d.querySelector(s),$$=s=>[...d.querySelectorAll(s)],f=$('#agenda');
-const DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],DIA=864e5,dois=n=>String(n).padStart(2,'0');
-const g=()=>{const p={};new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=+x.value);return{t:Date.UTC(p.year,p.month-1,p.day),h:p.hour+p.minute/60}};
-const pascoa=a=>{const b=a%19,c=a/100|0,e=a%100,h=(19*b+c-(c>>2)-((c-((c+8)/25|0)+1)/3|0)+15)%30,l=(32+2*(c%4)+2*(e>>2)-h-e%4)%7,m=(b+11*h+22*l)/451|0,n=h+l-7*m+114;return Date.UTC(a,(n/31|0)-1,n%31+1)};
-const feriado=t=>{const x=new Date(t);return['1/1','21/4','1/5','7/9','12/10','2/11','15/11','20/11','25/12'].includes(x.getUTCDate()+'/'+(x.getUTCMonth()+1))||[-47,-2,60].includes(Math.round((t-pascoa(x.getUTCFullYear()))/DIA))};
-const sem=t=>new Date(t).getUTCDay(),abre=t=>sem(t)>1;
-const data=t=>{const x=new Date(t);return dois(x.getUTCDate())+'/'+dois(x.getUTCMonth()+1)};
-const estado=()=>{const{t,h}=g();if(abre(t)&&h<18){if(feriado(t))return'Feriado, confirme antes';return h<8?'Abre hoje às 8h':'Aberto agora, até 18h'}let i=1;while(!abre(t+i*DIA)||feriado(t+i*DIA))i++;return'Abre '+(i===1?'amanhã':DIAS[sem(t+i*DIA)]+(i>6?', '+data(t+i*DIA)+',':''))+' às 8h'};
-const mostra=()=>{const e=$('#estado'),t=estado();if(e.textContent!==t)e.textContent=t;e.classList.toggle('aberto',t.startsWith('Aberto'))};
-mostra();setInterval(mostra,60000);
-const a=g(),D=[];for(let i=a.h>=17.5?1:0;D.length<5;i++){const t=a.t+i*DIA;if(abre(t))D.push({t,hoje:!i,fer:feriado(t)})}
-$('#dias').innerHTML='<label><input type="radio" name="d" value="" checked><span>Tanto faz</span></label>'+D.map((x,i)=>`<label><input type="radio" name="d" value="${i}"><span>${x.hoje?'Hoje':DIAS[sem(x.t)][0].toUpperCase()+DIAS[sem(x.t)].slice(1)}<small>${data(x.t)}${x.fer?', feriado':''}</small></span></label>`).join('');
-const junta=l=>l.length<2?l.join(''):l.slice(0,-1).join(', ')+' e '+l.at(-1);
-let regiao='';
-function pinta(){
- const on=$$('[name=p]:checked'),n=on.map(x=>x.value).filter(v=>v!=='avaliacao'),av=on.length>n.length,x=D[f.d.value];
- const manha=f.h[1];manha.disabled=!!x&&x.hoje&&a.h>=12;if(manha.disabled&&manha.checked)f.h[0].checked=true;
- const q=[x&&DIAS[sem(x.t)]+', '+data(x.t),f.h.value].filter(Boolean).join(', ');
- const m=[n.length?'Olá! Quero agendar: '+junta(n)+'.':'Olá! Quero agendar uma avaliação.',n.length&&av?'Também quero uma avaliação.':'',q?'Prefiro '+q+'.':'',f.v.value].filter(Boolean).join(' ');
- $('#enviar').href='https://wa.me/5562985394226?text='+encodeURIComponent(m);
- const nomes=n.concat(av?['Avaliação']:[]);
- const quando=x?', '+(x.hoje?'hoje':DIAS[sem(x.t)])+(f.h.value?' '+f.h.value:''):'';
- $('#resumo').textContent=nomes.length?nomes[0]+(nomes.length>1?' e mais '+(nomes.length-1):'')+quando:'Nada marcado? Peça uma avaliação.';
- $('#mais').hidden=!on.length;
- const z=on.flatMap(e=>e.dataset.z.split(' '));
- $$('.zona').forEach(e=>e.classList.toggle('on',regiao===e.closest('svg').dataset.r&&z.includes(e.dataset.z)));
+<footer id="agenda">
+<div class="foot-grid">
+<div class="footer-brand"><img class="footer-mark" src="/assets/marca-emblema.webp" width="320" height="506" alt="Símbolo Thaysa Medeiros — Estética, beleza e bem-estar">
+<div class="registro">Farmacêutica Esteta<br>CRF-18203</div></div>
+<div><h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Atendimento</h2>
+Terça a sábado<br>Das 8h às 18h</div>
+<div id="onde"><h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22S4 14 4 10a8 8 0 1 1 16 0c0 4-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg>Onde</h2>
+Av. Parque Atheneu, Qd. 07, Lt. 23<br>Unidade 301, Sala 3<br>Goiânia, GO
+<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Thaysa+Medeiros+Estética+Beleza+e+Bem-estar+Goiânia+GO">Google Maps ↗</a></div>
+<div><h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V4h18v12H7z"/></svg>Contato</h2>
+<a id="wa" href="https://wa.me/5562985394226" target="_blank" rel="noopener">WhatsApp (62) 98539-4226</a>
+<a href="tel:+5562985394226">Ligar para a clínica</a>
+<a href="https://www.instagram.com/clinicathaysamedeiros/" target="_blank" rel="noopener">Instagram ↗</a></div>
+</div>
+<div class="credits"><span>© 2027 Thaysa Medeiros</span><a href="#">Voltar ao início ↑</a><a href="https://narcizotech.com.br" target="_blank" rel="noopener">Desenvolvido por Narcizo Tech</a></div>
+</footer>
+<script>
+const services=[["rosto", "Limpeza de Pele", "Cuidado facial para cravos e poros"], ["rosto", "Toxina Botul\u00ednica", "O botox, nas linhas de express\u00e3o"], ["rosto", "Peeling Qu\u00edmico", "Renova\u00e7\u00e3o da pele do rosto"], ["rosto", "Preenchimento Labial", "Forma e volume dos l\u00e1bios"], ["rosto", "Microagulhamento", "Microagulhas na pele do rosto"], ["rosto", "Bigode Chin\u00eas", "Preenchimento entre nariz e boca"], ["rosto", "Laser CO2 Fracionado", "Textura, marcas e renova\u00e7\u00e3o da pele"], ["rosto", "Harmoniza\u00e7\u00e3o Facial", "Equil\u00edbrio entre os tra\u00e7os"], ["corpo", "Drenagem Linf\u00e1tica", "Massagem suave do sistema linf\u00e1tico"], ["corpo", "Massagem Modeladora", "Massagem vigorosa para o contorno"], ["corpo", "Criolip\u00f3lise", "Frio controlado em gordura localizada"], ["corpo", "Radiofrequ\u00eancia Corporal", "Aquecimento para a firmeza da pele"], ["corpo", "PEIM para Vasinhos", "Inje\u00e7\u00f5es para microvasos"], ["corpo", "Depila\u00e7\u00e3o a Laser", "\u00c1rea combinada antes"], ["rosto corpo", "Bioestimulador de Col\u00e1geno", "Injet\u00e1vel que estimula o col\u00e1geno"], ["rosto corpo", "Fios de PDO", "Fios absorv\u00edveis para sustenta\u00e7\u00e3o"], ["cabelo", "Terapia Capilar", "Alta frequ\u00eancia, LED e mesoterapia"]];
+const $=s=>document.querySelector(s), ids=[1,3,5,12]
+let active=0
+function button(parent,label,action){
+ const b=document.createElement('button')
+ b.textContent=label;b.onclick=action;parent.append(b);return b
 }
-function escolhe(r){
- regiao=r;f.dataset.r=r;
- $$('.arte-linha').forEach(s=>s.classList.toggle('ativo',s.dataset.r===r));
- $$('#lista li').forEach(li=>li.hidden=!li.dataset.r.split(' ').includes(r));
- $('#folha').classList.add('aberta');pinta();
+function booking(name){
+ return 'https://wa.me/5562985394226?text='+encodeURIComponent(name
+  ? 'Olá! Tenho interesse em '+name+'. Quais horários estão disponíveis?'
+  : 'Olá! Gostaria de agendar uma avaliação.')
 }
-f.addEventListener('change',e=>{if(e.target.name==='r')escolhe(f.r.value);else pinta()});
-pinta();
-const mapa=$('.mapa');
-if('IntersectionObserver' in window){new IntersectionObserver((l,o)=>{if(l.some(x=>x.isIntersecting)){mapa.classList.add('perto');o.disconnect()}},{rootMargin:'500px 0px'}).observe(mapa)}
-else mapa.classList.add('perto');
-if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const o=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visto');o.unobserve(x.target)}}),{threshold:.12});$$('.revela').forEach(x=>o.observe(x))}else $$('.revela').forEach(x=>x.classList.add('visto'));
-$('#ano').textContent=new Date().getFullYear();
-})();
+document.querySelectorAll('#review,.actions .cta,#wa').forEach(link=>{
+ link.href=booking();link.target='_blank';link.rel='noopener'
+})
+function mark(selector,index){document.querySelectorAll(selector+' button').forEach((b,i)=>b.setAttribute('aria-pressed',index===i))}
+// Coordenadas de referência para enquadrar as duas áreas da mesma montagem.
+// Largura, altura, empilhado, origem antes/depois, largura e altura de cada vista.
+const frames=[
+ [250,250,0,4,5,127,5,119,228],[186,330,0,3,82,95,82,88,147],[250,250,0,4,5,127,5,119,228],
+ [250,286,1,1,2,1,147,248,132],[186,330,0,4,91,95,91,88,158],[250,207,0,4,3,127,3,120,201],
+ [250,275,1,13,53,13,167,224,81],[250,327,1,12,103,12,218,225,83],[250,276,1,4,46,4,180,242,73],
+ [186,330,1,4,34,73,201,105,94],[186,330,0,4,23,74,190,63,103],[186,330,0,5,117,96,117,86,73]
+]
+function comparison(i,j){
+ const [w,h,stack,x,y,u,v,pw,ph]=frames[3*i+j]
+ const pair=document.createElement('div')
+ pair.className=stack?'pair stack':'pair'
+ pair.style.setProperty('--aspect',pw/ph)
+ pair.style.setProperty('--ratio',pw/ph*(stack ? .5 : 2))
+ for(const [left,top,label] of [[x,y,'Antes'],[u,v,'Depois']]){
+  const pane=document.createElement('div')
+  pane.className='pane'
+  pane.innerHTML='<div class="shot"></div><b>'+label+'</b>'
+  const shot=pane.firstChild.style
+  shot.backgroundImage='url(/assets/caso'+i+'-'+j+'.jpg)'
+  shot.backgroundSize=(100*w/pw)+'% '+(100*h/ph)+'%'
+  shot.backgroundPosition=(100*left/(w-pw))+'% '+(100*top/(h-ph))+'%'
+  pair.append(pane)
+ }
+ return pair
+}
+function show(i,n=0){
+ active=i;mark('#tabs',i);mark('#thumbs',n)
+ const label=services[ids[i]][1]+' · Caso '+(n+1)+' de 3'+(i===3&&n?' · Paciente em tratamento':i===1&&n===1?' · Hidratação, contorno, leve volume e assimetria':'')
+ $('#caption').textContent=label
+ $('#photo').alt='Antes e depois · '+label
+ $('#photo').src='/assets/caso'+i+'-'+n+'.jpg'
+ $('#zoom .pair')?.remove()
+ $('#zoom').prepend(comparison(i,n))
+ $('#zoom').setAttribute('aria-label','Ampliar antes e depois de '+label)
+ document.querySelectorAll('#thumbs button').forEach((btn,j)=>btn.replaceChildren(comparison(i,j)))
+ $('#pick').href=booking(services[ids[i]][1])
+}
+ids.forEach((id,i)=>button($('#tabs'),services[id][1],()=>show(i)).dataset.num='0'+(i+1))
+document.querySelectorAll('#tabs button').forEach((b,i)=>b.style.setProperty('--i',i+2))
+for(let j=0;j<3;j++){
+ button($('#thumbs'),'',()=>show(active,j)).setAttribute('aria-label','Caso '+(j+1))
+}
+
+$('#zoom').onclick=()=>{
+ $('.stage').replaceChildren($('#zoom .pair').cloneNode(true))
+ $('dialog').setAttribute('aria-label',$('#caption').textContent)
+ $('#detail').textContent=$('#caption').textContent; $('dialog').showModal()
+}
+$('dialog button').onclick=()=>$('dialog').close()
+const reveal=new IntersectionObserver(entries=>{
+ for(const e of entries)if(e.isIntersecting){
+  e.target.classList.add('enter')
+  reveal.unobserve(e.target)
+ }
+})
+document.querySelectorAll('#instagram>div:first-child,.reels a,#cases>*,#servicos h2,#sobre>*,.foot-grid>*').forEach(el=>reveal.observe(el))
+function filter(area,k){
+ $('#list').querySelectorAll('.row').forEach(el=>reveal.unobserve(el))
+ mark('#filters',k);$('#list').replaceChildren()
+ services.forEach(([areas,name,desc],id)=>{
+ if(k&&!areas.includes(area))return
+ const row=document.createElement('div');row.className='row'
+ const info=document.createElement('div')
+ info.innerHTML='<h3>'+name+'</h3><p>'+desc+'</p>';row.append(info)
+ if(ids.includes(id))button(info,'Ver antes e depois ↗',()=>{show(ids.indexOf(id));$('#cases').scrollIntoView()}).className='link'
+ const book=document.createElement('a')
+ book.className='book';book.textContent='Agendar ↗'
+ book.href=booking(name);book.target='_blank';book.rel='noopener'
+ book.setAttribute('aria-label','Agendar '+name+' pelo WhatsApp')
+ row.append(book)
+ row.style.setProperty('--i',$('#list').childElementCount%4)
+ $('#list').append(row);reveal.observe(row)
+ })
+}
+;['Todos','Rosto','Corpo','Cabelo'].forEach((area,k)=>button($('#filters'),area,()=>filter(area.toLowerCase(),k)))
+show(0);filter('',0)
 </script>
 </body>
 </html>
